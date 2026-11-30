@@ -7909,6 +7909,21 @@
       "work": "The Soul of Man under Socialism (1891)",
       "source_id": "soul-of-man-under-socialism",
       "source": "https://www.gutenberg.org/ebooks/1017"
+    },
+    {
+      "concept": "choose-your-friends",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "If you dwell with a lame man, you will learn to limp.",
+      "thinker": "Traditionally attributed to Plutarch",
+      "voice": "plutarch",
+      "tradition": "greek-philosophy",
+      "era": "classical",
+      "work": "On the Education of Children 6, tr. F. C. Babbitt",
+      "source_id": "on-the-education-of-children",
+      "translation": "public-domain translation (F. C. Babbitt, Loeb 1927)",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_liberis_educandis*.html"
     }
   ]
 }

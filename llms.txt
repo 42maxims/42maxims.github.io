@@ -35,6 +35,7 @@ When citing, link the maxim page and quote the wording exactly as shown there, w
 - [Look to your own faults before judging others.](https://42maxims.com/maxims/examine-yourself-first/): 6 traditions, 7 quotes
 - [Welcome the stranger.](https://42maxims.com/maxims/welcome-the-stranger/): 6 traditions, 6 quotes
 - [Remember that you will die, and live well today.](https://42maxims.com/maxims/remember-death/): 6 traditions, 7 quotes
+- [Choose your companions wisely.](https://42maxims.com/maxims/choose-your-friends/): 6 traditions, 6 quotes
 - [Give thanks.](https://42maxims.com/maxims/gratitude/): 7 traditions, 8 quotes
 - [Everything passes; hold things lightly.](https://42maxims.com/maxims/everything-passes/): 7 traditions, 7 quotes
 - [Admit your mistakes and put them right.](https://42maxims.com/maxims/own-your-mistakes/): 6 traditions, 6 quotes
@@ -44,7 +45,6 @@ When citing, link the maxim page and quote the wording exactly as shown there, w
 - [Don't speak ill of people behind their backs.](https://42maxims.com/maxims/dont-backbite/): 7 traditions, 9 quotes
 - [Defend the widow, the orphan and the poor.](https://42maxims.com/maxims/defend-the-vulnerable/): 6 traditions, 11 quotes
 - [Let your actions match your words.](https://42maxims.com/maxims/actions-over-words/): 5 traditions, 6 quotes
-- [Choose your companions wisely.](https://42maxims.com/maxims/choose-your-friends/): 5 traditions, 5 quotes
 - [Honour your father and your mother.](https://42maxims.com/maxims/honour-your-parents/): 5 traditions, 7 quotes
 - [When you fall, get back up.](https://42maxims.com/maxims/get-back-up/): 5 traditions, 6 quotes
 - [Be humble; pride goes before a fall.](https://42maxims.com/maxims/humility/): 5 traditions, 5 quotes
