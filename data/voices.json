@@ -1260,5 +1260,18 @@
       "https://en.wikipedia.org/wiki/Oscar_Wilde",
       "https://www.britannica.com/biography/Oscar-Wilde"
     ]
+  },
+  "plutarch": {
+    "name": "Plutarch",
+    "kind": "person",
+    "dates": "c. 45–c. 120 CE",
+    "tradition": "greek-philosophy",
+    "period": "classical",
+    "summary": "Plutarch was a Greek Middle Platonist philosopher, biographer and essayist, born in Chaeronea in Boeotia and later a priest at the Temple of Apollo in Delphi. He is known for the Parallel Lives, a series of biographies of illustrious Greeks and Romans, and the Moralia, a collection of essays. Upon becoming a Roman citizen he was possibly named Lucius Mestrius Plutarchus.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Plutarch",
+      "https://plato.stanford.edu/entries/plutarch/"
+    ]
   }
 }

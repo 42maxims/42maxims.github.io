@@ -1705,5 +1705,19 @@
       "https://en.wikipedia.org/wiki/The_Soul_of_Man_Under_Socialism",
       "https://www.gutenberg.org/ebooks/1017"
     ]
+  },
+  "on-the-education-of-children": {
+    "title": "On the Education of Children (De liberis educandis)",
+    "voice": "plutarch",
+    "kind": "book",
+    "dates": "1st or 2nd century CE",
+    "tradition": "greek-philosophy",
+    "period": "classical",
+    "summary": "An essay on raising children, preserved as the first work in the collected Moralia under Plutarch's name. It is traditionally attributed to Plutarch; scholars generally believe he did not write it, though it may date from around his time. It is the only complete ancient Greek work on the education of children that has survived.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Moralia",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_liberis_educandis*.html"
+    ]
   }
 }

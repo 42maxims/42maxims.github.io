@@ -240,3 +240,9 @@
 
 - Owner approved switching the site from Plausible to Cloudflare Web Analytics (cookieless). Site tag `593e785287c548ad874b775083c64a56`. Hosting is GitHub Pages, so the site uses the JS beacon (`CF_BEACON_TOKEN` in `build.py`) rather than a Cloudflare automatic proxy injection. The beacon is emitted just before `</body>` on every page.
 - The Plausible script and custom-event stub are removed. No Content-Security-Policy is in place, so none was updated.
+
+## 2026-11-30: Plutarch, On the Education of Children 6 (branch `add-plutarch-choose-your-friends`)
+
+- Owner approved adding the line "If you dwell with a lame man, you will learn to limp." under choose-your-friends. Exact wording checked in F. C. Babbitt's Loeb Classical Library translation (1927, public domain) on LacusCurtius, section 6 of *On the Education of Children* (*De liberis educandis*). New voice `plutarch`, new source `on-the-education-of-children` (`kind: book`), tradition `greek-philosophy`, `rel: similar`, `ver: verified`.
+- The essay is preserved as the first work in Plutarch's *Moralia* and is traditionally attributed to him; scholars generally believe he did not write it, though it may date from around his time. The quote's `thinker` is "Traditionally attributed to Plutarch" and the source summary records this. In the original passage the author is discussing the choice of servants as companions for children; the proverb itself is about taking on the habits of those one lives with.
+- **The 42:** membership unchanged. choose-your-friends rises 23→14 (70.2→77.5) because the quote adds a sixth counted tradition (greek-philosophy). `scoring.py` is unchanged.
