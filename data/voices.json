@@ -1273,5 +1273,17 @@
       "https://en.wikipedia.org/wiki/Plutarch",
       "https://plato.stanford.edu/entries/plutarch/"
     ]
+  },
+  "leo-tolstoy": {
+    "name": "Leo Tolstoy",
+    "kind": "person",
+    "dates": "1828–1910",
+    "tradition": "russian-literature",
+    "period": "modern",
+    "summary": "Leo Tolstoy (Lev Nikolayevich Tolstoy) was a Russian novelist, born in 1828 at the family estate of Yasnaya Polyana, south of Moscow. He is best known for the novels War and Peace (1869) and Anna Karenina (1878). After a moral and spiritual crisis in the 1870s, described in his Confession (1882), he also wrote essays and pamphlets on moral and religious themes. He died in 1910.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+    ]
   }
 }

@@ -7924,6 +7924,21 @@
       "source_id": "on-the-education-of-children",
       "translation": "public-domain translation (F. C. Babbitt, Loeb 1927)",
       "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_liberis_educandis*.html"
+    },
+    {
+      "concept": "examine-yourself-first",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "everybody thinks of changing humanity, and nobody thinks of changing himself.",
+      "thinker": "Leo Tolstoy",
+      "voice": "leo-tolstoy",
+      "tradition": "russian-literature",
+      "era": "modern",
+      "work": "Pamphlets (1900), Some Social Remedies: Three Methods of Reform (From the Private MS. Diary), tr. Aylmer Maude (Free Age Press); the clause follows \"And yet in our world\" in the same sentence",
+      "source_id": "pamphlets",
+      "translation": "public-domain translation (Aylmer Maude, Free Age Press 1900)",
+      "source": "https://en.wikisource.org/wiki/Pamphlets_(Tolstoy)/Some_Social_Remedies/Three_Methods_of_Reform"
     }
   ]
 }
