@@ -1719,5 +1719,19 @@
       "https://en.wikipedia.org/wiki/Moralia",
       "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_liberis_educandis*.html"
     ]
+  },
+  "pamphlets": {
+    "title": "Pamphlets",
+    "voice": "leo-tolstoy",
+    "kind": "book",
+    "dates": "1900",
+    "tradition": "russian-literature",
+    "period": "modern",
+    "summary": "A volume of six pamphlets by Tolstoy, translated by Aylmer Maude and published by the Free Age Press at Christchurch, England, in 1900. It collects short writings on the personal Christian life, patriotism and government, war, God, religion and morality, and social remedies. \"Three Methods of Reform\", from Tolstoy's private diary, appears in the pamphlet Some Social Remedies.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikisource.org/wiki/Pamphlets_(Tolstoy)",
+      "https://en.wikisource.org/wiki/Pamphlets_(Tolstoy)/Some_Social_Remedies/Three_Methods_of_Reform"
+    ]
   }
 }
