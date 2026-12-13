@@ -239,7 +239,7 @@ Go deeper (further reading, not evidence):
 
 ## Remember that you will die, and live well today.
 
-https://42maxims.com/maxims/remember-death/ · Moral Rank 79.1 · 6 traditions · The 42
+https://42maxims.com/maxims/remember-death/ · Moral Rank 79.9 · 6 traditions · The 42
 
 Our days are numbered, and remembering it is not morbid but clarifying. Keeping death in view shrinks petty quarrels and turns us back towards what is good while we still can.
 
@@ -250,6 +250,7 @@ Our days are numbered, and remembering it is not morbid but clarifying. Keeping 
 - "As a dew-drop dangling on the top of a blade of Kusa-grass lasts but a short time, even so the life of men; Gautama, be careful all the while!" — Mahavira (Uttaradhyayana Sutra), Uttaradhyayana Sutra X.2, tr. Hermann Jacobi (Sacred Books of the East 45, 1895). Jainism; Ancient (before 200 BCE); relation: similar; verified. Translation: public-domain translation (Hermann Jacobi). Read it at: https://archive.sacred-texts.com/jai/sbe45/sbe4512.htm
 - "Whereas ye know not what shall be on the morrow. For what is your life? It is even a vapour, that appeareth for a little time, and then vanisheth away." — James, James 4:14 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=James+4%3A14&version=KJV
 - "… if thou shalt be afraid not because thou must some time cease to live, but if thou shalt fear never to have begun to live according to nature—then thou wilt be a man worthy of the universe which has produced thee." — Marcus Aurelius, Meditations, Book XII.1, tr. George Long (excerpt from the middle of a longer sentence). The popular line "It is not death that a man should fear, but he should fear never beginning to live" is a shortened paraphrase of this passage, usually dropping "according to nature".. Stoicism; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: public-domain translation (George Long). Read it at: https://www.gutenberg.org/ebooks/15877
+- "we do not suddenly fall on death, but advance towards it by slight degrees; we die every day. For every day a little of our life is taken from us; even when we are growing, our life is on the wane." — Seneca, Moral Letters to Lucilius, Letter 24 "On Despising Death", §§19–20, tr. Richard M. Gummere (Loeb, 1917); Seneca recalls the "well-known commonplace" that we die every day, then develops it; the quote begins mid-sentence. Stoicism; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: public-domain translation (Richard M. Gummere). Read it at: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_24
 
 Go deeper (further reading, not evidence):
 - Meditations, Marcus Aurelius; Book IV; public-domain translation (Meric Casaubon). The emperor's private notebook, which keeps returning to the shortness of life as a reason to act well today. https://www.gutenberg.org/ebooks/2680
@@ -468,6 +469,24 @@ Go deeper (further reading, not evidence):
 - Book of Proverbs, Hebrew wisdom writers; Chapter 24; King James Version (public domain). Among its sayings: a just man falls seven times and rises up again. https://www.biblegateway.com/passage/?search=Proverbs+24&version=KJV
 - The Citizen of the World (1762), Oliver Goldsmith; Vol. 1, Letter VII. Goldsmith's letters from an imagined Chinese philosopher in London; Letter VII holds the line about rising every time we fall. https://archive.org/details/bim_eighteenth-century_the-citizen-of-the-world_goldsmith-oliver_1762_1_0
 
+## Be patient; endure, and let things ripen.
+
+https://42maxims.com/maxims/patience/ · Moral Rank 67.1 · 6 traditions · The 42
+
+Much of what matters grows slowly and cannot be hurried. Patience is the quiet strength that holds steady through difficulty and waits for the right moment.
+
+- "O ye who believe! seek help with patience and with prayer, for God is with the patient." — The Qur'an, Qur'an 2:153 (Sura Al-Baqara, 'The Cow'), tr. J. M. Rodwell. Islam; Medieval (600 – 1500); relation: expresses; verified. Translation: public-domain translation (J. M. Rodwell). Read it at: https://www.gutenberg.org/ebooks/2800
+- "Nobody can be given a blessing better and greater than patience." — The Prophet Muhammad (narrated by Abu Sa'id Al-Khudri), Sahih al-Bukhari 1469. Islam; Medieval (600 – 1500); relation: expresses; verified. Translation: Muhsin Khan translation, as given on sunnah.com. Read it at: https://sunnah.com/bukhari:1469
+- "But let patience have her perfect work, that ye may be perfect and entire, wanting nothing." — James, James 1:4 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: expresses; verified. Translation: King James Version (public domain). Read it at: https://www.gutenberg.org/ebooks/10
+- "Better is the end of a thing than the beginning thereof: and the patient in spirit is better than the proud in spirit." — Qoheleth (the Preacher), Ecclesiastes 7:8 (KJV). Judaism; Ancient (before 200 BCE); relation: expresses; verified. Translation: King James Version (public domain). Read it at: https://www.gutenberg.org/ebooks/10
+- "Do not be desirous to have things done quickly; do not look at small advantages. Desire to have things done quickly prevents their being done thoroughly." — Confucius, Analects 13.17, tr. James Legge. Confucianism; Ancient (before 200 BCE); relation: similar; verified. Translation: public-domain translation (Legge). Read it at: https://www.gutenberg.org/ebooks/4094
+- "patience is bitter, yet it will yield sweet fruit." — Saadi, Gulistan, ch. I, story XVI, tr. James Ross (1823), in Persian Literature, vol. 2 (Colonial Press, 1900). Persian poetry & literature; Medieval (600 – 1500); relation: similar; verified. Translation: public-domain translation (James Ross). Read it at: https://www.gutenberg.org/ebooks/13060
+- "Nothing great, said Epictetus, is produced suddenly, since not even the grape or the fig is. If you say to me now that you want a fig, I will answer to you that it requires time: let it flower first, then put forth fruit, and then ripen." — Epictetus, Discourses, Book I, ch. 15 "What philosophy promises", tr. George Long (1877); a lecture written down by his pupil Arrian, so the text reports "said Epictetus". Stoicism; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: public-domain translation (George Long, 1877). Read it at: https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments/Book_1/Chapter_15
+
+Go deeper (further reading, not evidence):
+- Epistle of James, James; Chapter 1; King James Version (public domain). James opens by asking readers to let trials work patience in them, “that ye may be perfect and entire, wanting nothing”. https://www.biblegateway.com/passage/?search=James+1&version=KJV
+- Gulistan (The Rose Garden), Saadi; public-domain translation (James Ross, 1823), in Persian Literature, vol. 2. Saadi's Persian collection of short stories and maxims on conduct, rich in practical wisdom about restraint and good timing. https://www.gutenberg.org/ebooks/13060
+
 ## Be humble; pride goes before a fall.
 
 https://42maxims.com/maxims/humility/ · Moral Rank 66.9 · 5 traditions · The 42
@@ -669,23 +688,6 @@ Learning is not a stage we finish but a way of staying awake to the world. Tradi
 Go deeper (further reading, not evidence):
 - The Analects (Lunyu), Confucius; Book I (1.1) and Book II (2.15); public-domain translation (James Legge). The Analects open with the pleasure of learning and practising what one has learned. https://www.gutenberg.org/ebooks/4094
 - Book of Proverbs, Hebrew wisdom writers; Chapters 1–4; King James Version (public domain). The opening chapters of Proverbs: a father's repeated call to get wisdom and keep listening to instruction. https://www.biblegateway.com/passage/?search=Proverbs+1-4&version=KJV
-
-## Be patient; endure, and let things ripen.
-
-https://42maxims.com/maxims/patience/ · Moral Rank 60.3 · 5 traditions · The 42
-
-Much of what matters grows slowly and cannot be hurried. Patience is the quiet strength that holds steady through difficulty and waits for the right moment.
-
-- "O ye who believe! seek help with patience and with prayer, for God is with the patient." — The Qur'an, Qur'an 2:153 (Sura Al-Baqara, 'The Cow'), tr. J. M. Rodwell. Islam; Medieval (600 – 1500); relation: expresses; verified. Translation: public-domain translation (J. M. Rodwell). Read it at: https://www.gutenberg.org/ebooks/2800
-- "Nobody can be given a blessing better and greater than patience." — The Prophet Muhammad (narrated by Abu Sa'id Al-Khudri), Sahih al-Bukhari 1469. Islam; Medieval (600 – 1500); relation: expresses; verified. Translation: Muhsin Khan translation, as given on sunnah.com. Read it at: https://sunnah.com/bukhari:1469
-- "But let patience have her perfect work, that ye may be perfect and entire, wanting nothing." — James, James 1:4 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: expresses; verified. Translation: King James Version (public domain). Read it at: https://www.gutenberg.org/ebooks/10
-- "Better is the end of a thing than the beginning thereof: and the patient in spirit is better than the proud in spirit." — Qoheleth (the Preacher), Ecclesiastes 7:8 (KJV). Judaism; Ancient (before 200 BCE); relation: expresses; verified. Translation: King James Version (public domain). Read it at: https://www.gutenberg.org/ebooks/10
-- "Do not be desirous to have things done quickly; do not look at small advantages. Desire to have things done quickly prevents their being done thoroughly." — Confucius, Analects 13.17, tr. James Legge. Confucianism; Ancient (before 200 BCE); relation: similar; verified. Translation: public-domain translation (Legge). Read it at: https://www.gutenberg.org/ebooks/4094
-- "patience is bitter, yet it will yield sweet fruit." — Saadi, Gulistan, ch. I, story XVI, tr. James Ross (1823), in Persian Literature, vol. 2 (Colonial Press, 1900). Persian poetry & literature; Medieval (600 – 1500); relation: similar; verified. Translation: public-domain translation (James Ross). Read it at: https://www.gutenberg.org/ebooks/13060
-
-Go deeper (further reading, not evidence):
-- Epistle of James, James; Chapter 1; King James Version (public domain). James opens by asking readers to let trials work patience in them, “that ye may be perfect and entire, wanting nothing”. https://www.biblegateway.com/passage/?search=James+1&version=KJV
-- Gulistan (The Rose Garden), Saadi; public-domain translation (James Ross, 1823), in Persian Literature, vol. 2. Saadi's Persian collection of short stories and maxims on conduct, rich in practical wisdom about restraint and good timing. https://www.gutenberg.org/ebooks/13060
 
 ## Great things begin with small steps.
 
