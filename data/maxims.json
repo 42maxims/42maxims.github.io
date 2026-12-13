@@ -7939,6 +7939,36 @@
       "source_id": "pamphlets",
       "translation": "public-domain translation (Aylmer Maude, Free Age Press 1900)",
       "source": "https://en.wikisource.org/wiki/Pamphlets_(Tolstoy)/Some_Social_Remedies/Three_Methods_of_Reform"
+    },
+    {
+      "concept": "remember-death",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "we do not suddenly fall on death, but advance towards it by slight degrees; we die every day. For every day a little of our life is taken from us; even when we are growing, our life is on the wane.",
+      "thinker": "Seneca",
+      "voice": "seneca",
+      "tradition": "stoicism",
+      "era": "classical",
+      "work": "Moral Letters to Lucilius, Letter 24 \"On Despising Death\", §§19–20, tr. Richard M. Gummere (Loeb, 1917); Seneca recalls the \"well-known commonplace\" that we die every day, then develops it; the quote begins mid-sentence",
+      "source_id": "letters-to-lucilius",
+      "translation": "public-domain translation (Richard M. Gummere)",
+      "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_24"
+    },
+    {
+      "concept": "patience",
+      "rel": "similar",
+      "conf": 0.75,
+      "ver": "verified",
+      "text": "Nothing great, said Epictetus, is produced suddenly, since not even the grape or the fig is. If you say to me now that you want a fig, I will answer to you that it requires time: let it flower first, then put forth fruit, and then ripen.",
+      "thinker": "Epictetus",
+      "voice": "epictetus",
+      "tradition": "stoicism",
+      "era": "classical",
+      "work": "Discourses, Book I, ch. 15 \"What philosophy promises\", tr. George Long (1877); a lecture written down by his pupil Arrian, so the text reports \"said Epictetus\"",
+      "source_id": "discourses-of-epictetus",
+      "translation": "public-domain translation (George Long, 1877)",
+      "source": "https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments/Book_1/Chapter_15"
     }
   ]
 }
