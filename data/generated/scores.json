@@ -1,12 +1,12 @@
 {
  "golden-rule": {
-  "Q": 7.941,
-  "K": 6.721,
-  "T": 4.888,
+  "Q": 8.536,
+  "K": 7.316,
+  "T": 5.483,
   "R": 4,
-  "E": 25.447136591128746,
-  "traditions": 9,
-  "moral_rank": 96.8
+  "E": 27.40888463973166,
+  "traditions": 10,
+  "moral_rank": 100.0
  },
  "life-is-suffering": {
   "Q": 2.8,
@@ -15,7 +15,7 @@
   "R": 2,
   "E": 11.816664021441916,
   "traditions": 3,
-  "moral_rank": 44.9
+  "moral_rank": 43.1
  },
  "desire-is-the-root-of-suffering": {
   "Q": 4.3549999999999995,
@@ -24,16 +24,16 @@
   "R": 3,
   "E": 16.931793733443822,
   "traditions": 5,
-  "moral_rank": 64.4
+  "moral_rank": 61.8
  },
  "be-present": {
-  "Q": 4.119999999999999,
-  "K": 3.5599999999999996,
+  "Q": 4.609999999999999,
+  "K": 4.05,
   "T": 3.28,
   "R": 4,
-  "E": 19.359950665462737,
+  "E": 19.577011899284415,
   "traditions": 6,
-  "moral_rank": 73.6
+  "moral_rank": 71.4
  },
  "take-care-of-yourself": {
   "Q": 1.5699999999999998,
@@ -42,7 +42,7 @@
   "R": 2,
   "E": 9.906902307521294,
   "traditions": 3,
-  "moral_rank": 37.7
+  "moral_rank": 36.1
  },
  "embrace-the-struggle": {
   "Q": 3.235,
@@ -51,7 +51,7 @@
   "R": 3,
   "E": 15.871993902964512,
   "traditions": 5,
-  "moral_rank": 60.4
+  "moral_rank": 57.9
  },
  "leave-it-better": {
   "Q": 3.445,
@@ -60,7 +60,7 @@
   "R": 4,
   "E": 17.582850988292925,
   "traditions": 7,
-  "moral_rank": 66.9
+  "moral_rank": 64.2
  },
  "keep-it-simple": {
   "Q": 1.82,
@@ -69,7 +69,7 @@
   "R": 2,
   "E": 10.845810641273227,
   "traditions": 4,
-  "moral_rank": 41.2
+  "moral_rank": 39.6
  },
  "vital-few": {
   "Q": 1.25,
@@ -78,7 +78,7 @@
   "R": 2,
   "E": 8.678964204966224,
   "traditions": 4,
-  "moral_rank": 33.0
+  "moral_rank": 31.7
  },
  "peter-principle": {
   "Q": 1.63,
@@ -87,7 +87,7 @@
   "R": 2,
   "E": 10.133698379670044,
   "traditions": 3,
-  "moral_rank": 38.5
+  "moral_rank": 37.0
  },
  "happiness-and-expectations": {
   "Q": 2.449,
@@ -96,7 +96,7 @@
   "R": 3,
   "E": 13.915012447319658,
   "traditions": 6,
-  "moral_rank": 52.9
+  "moral_rank": 50.8
  },
  "mastery": {
   "Q": 3.235,
@@ -105,7 +105,7 @@
   "R": 3,
   "E": 14.874493902964513,
   "traditions": 5,
-  "moral_rank": 56.6
+  "moral_rank": 54.3
  },
  "pursue-meaning": {
   "Q": 4.029999999999999,
@@ -114,7 +114,7 @@
   "R": 4,
   "E": 19.162584506796552,
   "traditions": 6,
-  "moral_rank": 72.9
+  "moral_rank": 69.9
  },
  "growth-mindset": {
   "Q": 2.645,
@@ -123,7 +123,7 @@
   "R": 3,
   "E": 13.914701962189682,
   "traditions": 4,
-  "moral_rank": 52.9
+  "moral_rank": 50.8
  },
  "paradox-of-choice": {
   "Q": 1.21,
@@ -132,7 +132,7 @@
   "R": 2,
   "E": 8.522992515529662,
   "traditions": 3,
-  "moral_rank": 32.4
+  "moral_rank": 31.1
  },
  "a-time-for-everything": {
   "Q": 2.665,
@@ -141,7 +141,7 @@
   "R": 3,
   "E": 13.956311107070064,
   "traditions": 3,
-  "moral_rank": 53.1
+  "moral_rank": 50.9
  },
  "tell-the-truth": {
   "Q": 6.13,
@@ -150,16 +150,16 @@
   "R": 4,
   "E": 25.800194915054192,
   "traditions": 7,
-  "moral_rank": 98.1
+  "moral_rank": 94.1
  },
  "thoughts-shape-life": {
-  "Q": 4.196,
-  "K": 3.706,
-  "T": 3.125,
+  "Q": 4.7909999999999995,
+  "K": 4.301,
+  "T": 3.1599999999999997,
   "R": 3,
-  "E": 17.447986498941656,
+  "E": 17.810190230970452,
   "traditions": 7,
-  "moral_rank": 66.3
+  "moral_rank": 65.0
  },
  "moderation": {
   "Q": 3.78,
@@ -168,16 +168,16 @@
   "R": 2,
   "E": 16.566162756025722,
   "traditions": 5,
-  "moral_rank": 63.0
+  "moral_rank": 60.4
  },
  "overcome-hatred-with-love": {
-  "Q": 5.705,
-  "K": 5.145,
-  "T": 4.22,
+  "Q": 6.2299999999999995,
+  "K": 5.67,
+  "T": 4.745,
   "R": 4,
-  "E": 22.831112761176392,
-  "traditions": 6,
-  "moral_rank": 86.8
+  "E": 24.594415216128805,
+  "traditions": 7,
+  "moral_rank": 89.7
  },
  "know-yourself": {
   "Q": 2.915,
@@ -186,7 +186,7 @@
   "R": 1,
   "E": 12.987152437339153,
   "traditions": 5,
-  "moral_rank": 49.4
+  "moral_rank": 47.4
  },
  "humility": {
   "Q": 3.665,
@@ -195,7 +195,7 @@
   "R": 3,
   "E": 17.59950680620697,
   "traditions": 5,
-  "moral_rank": 66.9
+  "moral_rank": 64.2
  },
  "master-your-anger": {
   "Q": 6.739999999999999,
@@ -204,7 +204,7 @@
   "R": 4,
   "E": 24.72005268475107,
   "traditions": 8,
-  "moral_rank": 94.0
+  "moral_rank": 90.2
  },
  "remember-death": {
   "Q": 5.535,
@@ -213,7 +213,7 @@
   "R": 3,
   "E": 21.012643149395732,
   "traditions": 6,
-  "moral_rank": 79.9
+  "moral_rank": 76.7
  },
  "guard-your-tongue": {
   "Q": 6.654999999999999,
@@ -222,7 +222,7 @@
   "R": 4,
   "E": 24.803017100313365,
   "traditions": 8,
-  "moral_rank": 94.3
+  "moral_rank": 90.5
  },
  "gratitude": {
   "Q": 5.135,
@@ -231,7 +231,7 @@
   "R": 4,
   "E": 20.235063916887807,
   "traditions": 7,
-  "moral_rank": 76.9
+  "moral_rank": 73.8
  },
  "forgiveness": {
   "Q": 5.755,
@@ -240,7 +240,7 @@
   "R": 5,
   "E": 26.299241078591194,
   "traditions": 8,
-  "moral_rank": 100.0
+  "moral_rank": 96.0
  },
  "generosity": {
   "Q": 5.21,
@@ -249,7 +249,7 @@
   "R": 4,
   "E": 23.03870333804805,
   "traditions": 7,
-  "moral_rank": 87.6
+  "moral_rank": 84.1
  },
  "everything-passes": {
   "Q": 4.765,
@@ -258,7 +258,7 @@
   "R": 3,
   "E": 19.85719314901533,
   "traditions": 7,
-  "moral_rank": 75.5
+  "moral_rank": 72.4
  },
  "courage": {
   "Q": 5.005,
@@ -267,7 +267,7 @@
   "R": 4,
   "E": 22.734778187651656,
   "traditions": 7,
-  "moral_rank": 86.4
+  "moral_rank": 82.9
  },
  "patience": {
   "Q": 5.0249999999999995,
@@ -276,7 +276,7 @@
   "R": 3,
   "E": 17.650068656522706,
   "traditions": 6,
-  "moral_rank": 67.1
+  "moral_rank": 64.4
  },
  "small-beginnings": {
   "Q": 3.2199999999999998,
@@ -285,7 +285,7 @@
   "R": 3,
   "E": 15.031770972540556,
   "traditions": 4,
-  "moral_rank": 57.2
+  "moral_rank": 54.8
  },
  "examine-yourself-first": {
   "Q": 5.535,
@@ -294,7 +294,7 @@
   "R": 4,
   "E": 22.46014314939573,
   "traditions": 6,
-  "moral_rank": 85.4
+  "moral_rank": 81.9
  },
  "choose-your-friends": {
   "Q": 4.72,
@@ -303,7 +303,7 @@
   "R": 3,
   "E": 20.38652490363175,
   "traditions": 6,
-  "moral_rank": 77.5
+  "moral_rank": 74.4
  },
  "welcome-the-stranger": {
   "Q": 4.72,
@@ -312,7 +312,7 @@
   "R": 4,
   "E": 21.376524903631747,
   "traditions": 6,
-  "moral_rank": 81.3
+  "moral_rank": 78.0
  },
  "honour-your-parents": {
   "Q": 4.8149999999999995,
@@ -321,16 +321,16 @@
   "R": 3,
   "E": 18.39010422027917,
   "traditions": 5,
-  "moral_rank": 69.9
+  "moral_rank": 67.1
  },
  "actions-over-words": {
-  "Q": 4.65,
-  "K": 4.65,
-  "T": 3.395,
+  "Q": 5.21,
+  "K": 5.21,
+  "T": 3.955,
   "R": 3,
-  "E": 18.573041410443132,
-  "traditions": 5,
-  "moral_rank": 70.6
+  "E": 20.473703338048054,
+  "traditions": 6,
+  "moral_rank": 74.7
  },
  "keep-learning": {
   "Q": 4.485,
@@ -339,7 +339,7 @@
   "R": 3,
   "E": 15.865576671143463,
   "traditions": 4,
-  "moral_rank": 60.3
+  "moral_rank": 57.9
  },
  "listen-first": {
   "Q": 3.82,
@@ -348,16 +348,16 @@
   "R": 3,
   "E": 16.457255956631716,
   "traditions": 4,
-  "moral_rank": 62.6
+  "moral_rank": 60.0
  },
  "justice": {
-  "Q": 3.87,
-  "K": 3.87,
+  "Q": 4.359999999999999,
+  "K": 4.359999999999999,
   "T": 2.215,
   "R": 3,
-  "E": 14.695325494385099,
+  "E": 14.91202527686482,
   "traditions": 4,
-  "moral_rank": 55.9
+  "moral_rank": 54.4
  },
  "be-merciful": {
   "Q": 5.699999999999999,
@@ -366,7 +366,7 @@
   "R": 5,
   "E": 24.149574803659583,
   "traditions": 7,
-  "moral_rank": 91.8
+  "moral_rank": 88.1
  },
  "be-a-peacemaker": {
   "Q": 4.87,
@@ -375,7 +375,7 @@
   "R": 3,
   "E": 16.951662282911396,
   "traditions": 6,
-  "moral_rank": 64.5
+  "moral_rank": 61.8
  },
  "do-no-harm": {
   "Q": 3.8,
@@ -384,7 +384,7 @@
   "R": 2,
   "E": 17.07797478687564,
   "traditions": 5,
-  "moral_rank": 64.9
+  "moral_rank": 62.3
  },
  "keep-your-word": {
   "Q": 3.77,
@@ -393,16 +393,16 @@
   "R": 3,
   "E": 16.68899508879501,
   "traditions": 5,
-  "moral_rank": 63.5
+  "moral_rank": 60.9
  },
  "be-still": {
-  "Q": 3.75,
-  "K": 3.75,
+  "Q": 4.2749999999999995,
+  "K": 4.2749999999999995,
   "T": 3.2699999999999996,
   "R": 4,
-  "E": 19.304636291150256,
+  "E": 19.54058599217566,
   "traditions": 6,
-  "moral_rank": 73.4
+  "moral_rank": 71.3
  },
  "own-your-mistakes": {
   "Q": 3.795,
@@ -411,7 +411,7 @@
   "R": 4,
   "E": 19.378149682213216,
   "traditions": 6,
-  "moral_rank": 73.7
+  "moral_rank": 70.7
  },
  "get-back-up": {
   "Q": 3.675,
@@ -420,7 +420,7 @@
   "R": 4,
   "E": 18.01675811400873,
   "traditions": 5,
-  "moral_rank": 68.5
+  "moral_rank": 65.7
  },
  "matthew-effect": {
   "Q": 2.0,
@@ -429,7 +429,7 @@
   "R": 1,
   "E": 6.947421136838262,
   "traditions": 2,
-  "moral_rank": 26.4
+  "moral_rank": 25.3
  },
  "be-kind-to-animals": {
   "Q": 3.125,
@@ -438,7 +438,7 @@
   "R": 2,
   "E": 13.092332972753013,
   "traditions": 4,
-  "moral_rank": 49.8
+  "moral_rank": 47.8
  },
  "rise-to-your-work": {
   "Q": 3.0349999999999997,
@@ -447,7 +447,7 @@
   "R": 2,
   "E": 12.710719573977139,
   "traditions": 4,
-  "moral_rank": 48.3
+  "moral_rank": 46.4
  },
  "you-reap-what-you-sow": {
   "Q": 3.1899999999999995,
@@ -456,7 +456,7 @@
   "R": 4,
   "E": 17.36375784388322,
   "traditions": 5,
-  "moral_rank": 66.0
+  "moral_rank": 63.4
  },
  "deal-honestly-in-trade": {
   "Q": 2.6149999999999998,
@@ -465,7 +465,7 @@
   "R": 2,
   "E": 10.964688018490351,
   "traditions": 3,
-  "moral_rank": 41.7
+  "moral_rank": 40.0
  },
  "seek-counsel": {
   "Q": 6.289999999999999,
@@ -474,7 +474,7 @@
   "R": 4,
   "E": 22.297557384745495,
   "traditions": 8,
-  "moral_rank": 84.8
+  "moral_rank": 81.4
  },
  "dont-backbite": {
   "Q": 5.095,
@@ -483,7 +483,7 @@
   "R": 3,
   "E": 19.117022706837922,
   "traditions": 7,
-  "moral_rank": 72.7
+  "moral_rank": 69.7
  },
  "defend-the-vulnerable": {
   "Q": 6.83,
@@ -492,6 +492,6 @@
   "R": 3,
   "E": 18.946959315112494,
   "traditions": 6,
-  "moral_rank": 72.0
+  "moral_rank": 69.1
  }
 }
