@@ -7926,6 +7926,21 @@
       "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_liberis_educandis*.html"
     },
     {
+      "concept": "choose-your-friends",
+      "rel": "similar",
+      "conf": 0.85,
+      "ver": "verified",
+      "text": "Associate with those who will make a better man of you.",
+      "thinker": "Seneca",
+      "voice": "seneca",
+      "tradition": "stoicism",
+      "era": "classical",
+      "work": "Moral Letters to Lucilius, Letter 7 \"On Crowds\", §8, tr. Richard M. Gummere (Loeb, 1917)",
+      "source_id": "letters-to-lucilius",
+      "translation": "public-domain translation (Richard M. Gummere)",
+      "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7"
+    },
+    {
       "concept": "examine-yourself-first",
       "rel": "similar",
       "conf": 0.8,
@@ -8029,6 +8044,21 @@
       "source_id": "meditations",
       "translation": "public-domain translation (George Long)",
       "source": "https://www.gutenberg.org/ebooks/15877"
+    },
+    {
+      "concept": "overcome-hatred-with-love",
+      "rel": "expresses",
+      "conf": 0.9,
+      "ver": "verified",
+      "text": "to recompense injury with kindness.",
+      "thinker": "Laozi",
+      "voice": "laozi",
+      "tradition": "taoism",
+      "era": "axial",
+      "work": "Tao Te Ching, ch. 63, tr. James Legge; the closing clause of §1, which describes the way of the Tao, so the quote keeps the source's lowercase opening",
+      "source_id": "tao-te-ching",
+      "translation": "public-domain translation (Legge)",
+      "source": "https://www.gutenberg.org/ebooks/216"
     },
     {
       "concept": "thoughts-shape-life",
