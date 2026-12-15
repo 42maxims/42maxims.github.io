@@ -209,7 +209,11 @@ def blurb(text, n=155):
     t = " ".join(re.sub(r"<[^>]+>", " ", html.unescape(text)).split())
     if len(t) <= n:
         return t
-    return t[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:.—-") + "…"
+    cut = t[:n - 1]
+    head = cut.rsplit(" ", 1)[0]
+    if len(head) < n // 2:  # no word spaces near the end (Japanese, or Chinese past the maxim line): cut at the limit
+        head = cut
+    return head.rstrip(" ,;:.—-、，。") + "…"
 
 
 def ld(obj):

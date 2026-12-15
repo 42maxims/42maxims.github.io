@@ -159,7 +159,9 @@ def main():
         if key in verses:
             continue
         refresh = "--refresh" in sys.argv or "--recheck" in sys.argv
-        e = {} if refresh else dict(old["verses"].get(key, {}))
+        prev = dict(old["verses"].get(key, {}))
+        # Languages with no edition here (ar, de, ru come from scripts/fetch_bible_ebible.py) keep their entries on --refresh.
+        e = {l: x for l, x in prev.items() if not VERSIONS.get(l)} if refresh else prev
         for lang, editions in VERSIONS.items():
             if lang in e:
                 continue
@@ -178,7 +180,7 @@ def main():
     eds = "; ".join(f"{l}: " + ", ".join(e["name"] for e in v) for l, v in VERSIONS.items() if v)
     doc = {"_about": (f"Public-domain Bible translations shown beside the verified KJV text on translated pages ({eds}). Whole verses "
                       "as published, fetched by scripts/fetch_bible_pd.py with each URL recorded and cross-checked against "
-                      "getbible.net where it has the same edition. Keyed by the KJV reference at the start of a quote's work field. "
+                      "getbible.net where it has the same edition; Arabic, German and Russian by scripts/fetch_bible_ebible.py from eBible.org. Keyed by the KJV reference at the start of a quote's work field. "
                       "Never edit by hand."),
            "verses": dict(sorted(verses.items()))}
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
