@@ -1775,5 +1775,61 @@
       "https://en.wikipedia.org/wiki/The_Winter%27s_Tale",
       "https://www.gutenberg.org/ebooks/1539"
     ]
+  },
+  "hamlet": {
+    "title": "Hamlet",
+    "voice": "william-shakespeare",
+    "kind": "book",
+    "dates": "c. 1599–1601",
+    "tradition": "english-poetry",
+    "period": "early-modern",
+    "summary": "A tragedy by William Shakespeare, first printed in the early 1600s. In Act 1, Scene 3, the courtier Polonius sends his son Laertes abroad with a string of fatherly precepts, among them a warning about borrowing and lending.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Hamlet",
+      "https://www.gutenberg.org/ebooks/1524"
+    ]
+  },
+  "way-to-wealth": {
+    "title": "The Way to Wealth",
+    "voice": "benjamin-franklin",
+    "kind": "article",
+    "dates": "1758",
+    "tradition": "enlightenment",
+    "period": "early-modern",
+    "summary": "Benjamin Franklin's 1758 preface to Poor Richard Improved, in which an old man called Father Abraham strings together the thrifty sayings of Poor Richard, the fictional almanac-maker. It is often printed on its own, and its sayings are mostly proverbs Franklin gathered rather than coined himself.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/The_Way_to_Wealth",
+      "https://www.gutenberg.org/ebooks/40236"
+    ]
+  },
+  "that-we-ought-not-to-borrow": {
+    "title": "That We Ought Not to Borrow (De vitando aere alieno)",
+    "voice": "plutarch",
+    "kind": "article",
+    "dates": "c. 100 CE",
+    "tradition": "greek-philosophy",
+    "period": "classical",
+    "summary": "A short essay in Plutarch's Moralia that warns against running into debt, with examples and anecdotes. Plutarch argues that people borrow to keep up appearances and so sell their freedom to the money-lender.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Moralia",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_vitando_aere_alieno*.html"
+    ]
+  },
+  "the-square-deal": {
+    "title": "The Square Deal (Labor Day address, Syracuse, 1903)",
+    "voice": "theodore-roosevelt",
+    "kind": "talk",
+    "dates": "7 September 1903",
+    "tradition": "american-statecraft",
+    "period": "modern",
+    "summary": "A speech President Theodore Roosevelt gave on Labor Day 1903 at the fair of the New York State Agricultural Association in Syracuse. It argues that every citizen is owed a fair chance and that honest work is the common duty of all.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikisource.org/wiki/The_Square_Deal",
+      "https://www.theodorerooseveltcenter.org/quote/far-and-away-the-best-prize-that-life-offers-is-the-chance-to-work-hard-at-work-worth-doing/"
+    ]
   }
 }
