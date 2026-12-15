@@ -343,3 +343,7 @@
 - **Embed page:** `/embed/` is a bare card without site header, footer or analytics, and is `noindex`. Four existing tests that require site chrome, analytics or verification tags on every page skip it.
 - Widget links open in a new tab, since the widget usually sits inside another site. No cookies, storage, tracking or third-party requests.
 - No scoring or content changes.
+
+## 2026-12-15: Stories, batch 3: maxims ranked 16–26 (branch `feat/maxim-stories-3`)
+
+- **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `actions-over-words`, `gratitude`, `everything-passes`, `be-present`, `be-still`, `own-your-mistakes`, `pursue-meaning`, `dont-backbite`, `defend-the-vulnerable`, `honour-your-parents`, `mastery`. Same rules and validation as batch 1: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
