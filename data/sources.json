@@ -622,19 +622,6 @@
       "https://en.wikipedia.org/wiki/The_Paradox_of_Choice"
     ]
   },
-  "monastic-routine-video": {
-    "title": "Why You Should Wake Up And Eat At The Same Time Everyday (Improvement Pill, YouTube)",
-    "voice": "buddhist-monastic-routine",
-    "kind": "talk",
-    "dates": "unknown",
-    "tradition": "popular",
-    "period": "contemporary",
-    "summary": "A video on the self-improvement YouTube channel Improvement Pill, noted in the project's seed notes as the origin of this popular summary of monastic daily routine. Its contents have not yet been checked against a Buddhist text, so the quote is labelled unverified.",
-    "confidence": "uncertain",
-    "refs": [
-      "https://youtu.be/OevzUnEY5KQ"
-    ]
-  },
   "bhagavad-gita": {
     "title": "Bhagavad Gita",
     "voice": "krishna",
@@ -1830,6 +1817,20 @@
     "refs": [
       "https://en.wikisource.org/wiki/The_Square_Deal",
       "https://www.theodorerooseveltcenter.org/quote/far-and-away-the-best-prize-that-life-offers-is-the-chance-to-work-hard-at-work-worth-doing/"
+    ]
+  },
+  "majjhima-nikaya": {
+    "title": "Majjhima Nikaya (Middle Discourses)",
+    "voice": "the-buddha",
+    "kind": "scripture",
+    "dates": "oral tradition from c. 5th century BCE; written down c. 1st century BCE",
+    "tradition": "buddhism",
+    "period": "axial",
+    "summary": "The second of the five collections of discourses in the Pali Canon, 152 discourses of middle length ascribed to the Buddha and his chief disciples. It includes the Bhaddāli Sutta (MN 65), in which the Buddha commends eating once a day.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Majjhima_Nikaya",
+      "https://suttacentral.net/mn"
     ]
   }
 }
