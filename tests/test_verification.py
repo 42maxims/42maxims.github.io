@@ -25,7 +25,8 @@ class Verification(unittest.TestCase):
 
     def test_every_page_has_tag_once_in_head(self):
         files = [f for f in glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True)
-                 if "/.git/" not in f and "/node_modules/" not in f]
+                 if "/.git/" not in f and "/node_modules/" not in f
+                 and os.path.relpath(f, ROOT) != "embed/index.html"]  # embed frame: noindex, no verification tags
         self.assertTrue(files)
         for f in files:
             h = open(f).read()

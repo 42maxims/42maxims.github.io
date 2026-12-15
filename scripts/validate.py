@@ -313,11 +313,81 @@ def validate(root=ROOT):
     return errors, warnings
 
 
+def check_daily(root):
+    """Generated daily-maxim files (build.py): daily.json schedule, feed.xml, widget.js, embed and anywhere pages.
+    Skipped before the first build. Run build.py first for a full check."""
+    import datetime
+    import xml.etree.ElementTree as ET
+    errors = []
+    dj = os.path.join(root, "daily.json")
+    if not os.path.exists(dj):
+        return errors
+    try:
+        with open(dj, encoding="utf-8") as f:
+            d = json.load(f)
+        maxims, days = d["maxims"], d["schedule"]["days"]
+        n = len(maxims)
+        if not n or d["rotation"]["count"] != n:
+            errors.append("daily.json: rotation.count must equal the number of maxims")
+        if [m.get("index") for m in maxims] != list(range(n)):
+            errors.append("daily.json: maxims must carry index 0..n-1 in list order")
+        if [m["slug"] for m in maxims] != sorted(m["slug"] for m in maxims):
+            errors.append("daily.json: maxims must be sorted by slug (same order as the Maxim of the Day list)")
+        keys = sorted(days)
+        if not keys:
+            errors.append("daily.json: schedule.days is empty")
+        else:
+            first, last = datetime.date.fromisoformat(keys[0]), datetime.date.fromisoformat(keys[-1])
+            if (last - first).days + 1 != len(keys):
+                errors.append("daily.json: schedule.days must cover every date from schedule.from to schedule.through")
+            if d["schedule"]["from"] != keys[0] or d["schedule"]["through"] != keys[-1]:
+                errors.append("daily.json: schedule.from/through must match the first and last dates in schedule.days")
+        for k, i in days.items():
+            day = datetime.date.fromisoformat(k)
+            if not isinstance(i, int) or not 0 <= i < n:
+                errors.append(f"daily.json: schedule index for {k} is out of range")
+            elif i != (day - datetime.date(1970, 1, 1)).days % n:
+                errors.append(f"daily.json: schedule index for {k} does not follow the Maxim of the Day rule")
+        for m in maxims:
+            for f in ("slug", "maxim", "url", "quote"):
+                if not m.get(f):
+                    errors.append(f"daily.json: maxim {m.get('slug')} is missing '{f}'")
+            if not os.path.isdir(os.path.join(root, "maxims", m.get("slug", ""))):
+                errors.append(f"daily.json: maxim {m.get('slug')} has no page under maxims/")
+    except (ValueError, KeyError, TypeError) as e:
+        errors.append(f"daily.json: cannot read it ({e!r}); rerun python3 build.py")
+    fx = os.path.join(root, "feed.xml")
+    try:
+        ch = ET.parse(fx).getroot().find("channel")
+        items = ch.findall("item")
+        if not items:
+            errors.append("feed.xml: no items")
+        for it in items:
+            for f in ("title", "link", "guid", "pubDate", "description"):
+                if it.find(f) is None:
+                    errors.append(f"feed.xml: an item is missing <{f}>")
+                    break
+    except (OSError, ET.ParseError) as e:
+        errors.append(f"feed.xml: missing or not well-formed XML ({e}); rerun python3 build.py")
+    for rel in ("widget.js", "embed/index.html", "anywhere/index.html"):
+        if not os.path.exists(os.path.join(root, rel)):
+            errors.append(f"{rel}: missing; rerun python3 build.py")
+    wj = os.path.join(root, "widget.js")
+    if os.path.exists(wj):
+        with open(wj, encoding="utf-8") as f:
+            js = f.read()
+        for bad in ("document.cookie", "localStorage", "document.write"):
+            if bad in js:
+                errors.append(f"widget.js: must not use {bad}")
+    return errors
+
+
 def main(argv):
     root = ROOT
     if len(argv) > 2 and argv[1] == "--root":
         root = argv[2]
     errors, warnings = validate(root)
+    errors = errors + check_daily(root)
     for w in warnings:
         print("warning:", w)
     for e in errors:
