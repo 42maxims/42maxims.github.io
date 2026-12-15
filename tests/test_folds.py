@@ -174,6 +174,7 @@ class Deterministic(unittest.TestCase):
             for f in ("build.py", "scoring.py"):
                 shutil.copy(os.path.join(ROOT, f), tmp)
             shutil.copytree(os.path.join(ROOT, "data"), os.path.join(tmp, "data"))
+            shutil.copytree(os.path.join(ROOT, "lean"), os.path.join(tmp, "lean"), ignore=shutil.ignore_patterns(".lake"))  # /formal/ reads lean/
             with open(os.path.join(tmp, "data", "maxims.json"), "w", encoding="utf-8") as f:
                 json.dump(data, f, ensure_ascii=False)
             subprocess.run([sys.executable, os.path.join(tmp, "build.py")], check=True, capture_output=True)

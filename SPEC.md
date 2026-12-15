@@ -69,7 +69,8 @@ The long-term feel is a mix of Wikipedia (sourced, neutral, readable), Obsidian 
    - **Go deeper** (optional): books that teach how to live the maxim (title, author, optional chapter, a 1–2 sentence note in our own words, and a "Read free ↗" link to a public-domain text or "More info ↗" to Open Library), then any plain links. Display only; books never affect Moral Rank.
 3. **Voices** (`/voices/` and `/voices/<slug>/`): who said it. Kind (person, collective, scripture, traditional or legendary figure), dates, tradition, period, a 2–3 sentence factual summary, references, a caution note when `confidence` is `thin` or `uncertain`, and every quote by that voice.
 4. **Sources** (`/sources/<slug>/` and `/sources/`): which work it is from. One source per book whatever the chapter or translation (each Bible book, each hadith or Pali collection, each Plato dialogue is one source). Same layout as voices, plus a link to the source's voice.
-5. **Method** (`/method/`): the Moral Rank equation, a plain-words bullet for each term, the time periods with dates, the verification-label legend, and the translation policy.
+5. **Method** (`/method/`): the Moral Rank equation, a plain-words bullet for each term, the time periods with dates, the verification-label legend, and the translation policy. It links to the formal proofs.
+5a. **Formal proofs** (`/formal/`): plain-English summary of the Lean 4 formalization (see section 5.6), with every theorem linked to its source line on GitHub, and a disclaimer that it formalizes logical structure, not moral truth. Maxims in the deontic model carry a small "Formalized in Lean" link under their score.
 6. **About** (`/about/`): what the project is, how to contribute, licence.
 7. **Themes** (`/themes/` and `/themes/<slug>/`): a small, hand-curated set of topics (anger and conflict, speech, kindness, justice, work, contentment, family and community, worry and calm, humility, hardship and mortality) defined in `data/themes.json` (theme slug → `title`, `intro`, `maxims`). Each page has an intro in our own words, then every listed maxim strongest-supported first with one sample quote (its seed) and full citation. A maxim may sit in several themes; maxim pages link back to their themes. Themes stay honest: a theme is only added when the maxims on it really address it, and intros make no claims the quotes don't support.
 8. **Traditions** (`/traditions/` and `/traditions/<slug>/`): every tradition with at least one quote, the maxims it supports (strongest-supported first, with that tradition's strongest quote for each) and its `derives_from` note. Pages for traditions supporting fewer than 2 maxims are `noindex` until they fill out. Tradition names on maxim pages link here.
@@ -221,6 +222,13 @@ MoralRank(c) = 100 × r_c / max(r)
 **Maxim B: "Time is the only thing truly ours"**, 7 verified Seneca quotes (all `expresses`, conf 0.9): ln(7.3) = 1.988 · √0.9 = 0.949 · 3T = 2.7 · 1.5R = 1.5 → **E(B) = 7.137**, about 2.8× lower than A because it rests on one voice.
 
 **Propagation example [Planned; not yet a test]:** the A and B evidence values above are unit-tested; this part is illustrative. With C "Do no harm" at E = 12.0 and a `complements` link C↔A (conf 0.9), β = 0.2 gives Moral Rank A 100.0, C 71.8, B 30.8.
+
+### 5.6 Formal checks in Lean 4 [Built]
+The `lean/` Lake project (Lean and Mathlib `v4.36.0`) formalizes:
+- **The ranking procedure** (issue #21): the evidence score, Moral Rank, the order (higher Moral Rank, then higher T, then higher K, then data-file order) and The 42. It proves their documented properties, and proves by counterexample that the `derives_from` discount can make adding a quote lower E. `lean/scripts/check_against_python.py` checks that the Lean model and `scoring.py` agree on the real data.
+- **A deontic prototype** of ten person-to-person maxims: conditional derivations from the golden rule (each with an explicit bridging assumption), conflict results where unconditioned readings contradict each other, and consistency results shown by explicit models.
+
+It checks logical structure, not moral truth. Details: `lean/README.md`, DECISIONS.md.
 
 ### 5.5 Guardrails
 - [Built] A maxim needs at least 2 traditions with a scoring quote, and no hold flag, to enter The 42; others appear under Emerging.

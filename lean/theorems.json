@@ -1,0 +1,489 @@
+{
+ "about": "Machine-readable list of the Lean 4 theorems in this repository. Generated pages (/formal/) and tests read it; every name must be a theorem in the named file. It formalizes logical structure, not moral truth.",
+ "kinds": {
+  "property": "A property of the Moral Rank procedure, proved for all inputs.",
+  "counterexample": "A concrete case proving that a tempting general claim is false.",
+  "derivation": "A conditional derivation: the maxim follows from the golden rule only together with the listed bridging assumptions.",
+  "limit": "Shows what does NOT follow: a model where the premises hold and the conclusion fails.",
+  "conflict": "Shows that unconditioned readings of maxims contradict each other (no choice satisfies them all, i.e. they prove False).",
+  "consistency": "Shows that a set of norms can all be met, by an explicit, finite model."
+ },
+ "assumptions": {
+  "no-one-wants-deceit": "No one wants to be deceived.",
+  "no-one-wants-backbiting": "No one wants to be spoken ill of behind their back.",
+  "no-one-wants-harm": "No one wants to be harmed.",
+  "no-one-wants-broken-promises": "No one wants promises made to them broken.",
+  "no-one-wants-retaliation": "No one wants to be retaliated against, even after doing wrong.",
+  "everyone-wants-help": "Everyone wants to be helped, even after doing wrong.",
+  "lies-harm": "Modelling choice: a lie harms (it misleads) and a hurtful truth harms (it hurts).",
+  "confidence-nonnegative": "Every quote's confidence is at least 0 (scripts/validate.py checks 0 to 1)."
+ },
+ "theorems": [
+  {
+   "name": "Q_mono",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "Adding a quote never lowers Q, the weighted number of quotes.",
+   "group": "ranking",
+   "assumptions": [
+    "confidence-nonnegative"
+   ],
+   "maxims": []
+  },
+  {
+   "name": "K_mono",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "Adding a quote never lowers K, the weighted number of thinkers.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "R_mono",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "Adding a quote never lowers R, the number of time periods.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "evidence_nonneg",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "The evidence score E is never negative.",
+   "group": "ranking",
+   "assumptions": [
+    "confidence-nonnegative"
+   ],
+   "maxims": []
+  },
+  {
+   "name": "evidence_mono",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "Adding a quote cannot lower E unless its tradition is an ancestor (through derives_from) of a tradition already on the maxim and did not support the maxim before.",
+   "group": "ranking",
+   "assumptions": [
+    "confidence-nonnegative"
+   ],
+   "maxims": []
+  },
+  {
+   "name": "evidence_mono_of_independent",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "Adding a quote from a tradition with no derives_from link to the maxim's traditions never lowers E.",
+   "group": "ranking",
+   "assumptions": [
+    "confidence-nonnegative"
+   ],
+   "maxims": []
+  },
+  {
+   "name": "evidence_mono_of_supported",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "Adding a quote from a tradition that already supports the maxim never lowers E.",
+   "group": "ranking",
+   "assumptions": [
+    "confidence-nonnegative"
+   ],
+   "maxims": []
+  },
+  {
+   "name": "adding_quote_can_lower_evidence",
+   "file": "lean/Maxims/Ranking/Counterexample.lean",
+   "kind": "counterexample",
+   "statement": "Adding a quote CAN lower E: a weak Greek-philosophy quote added to a maxim backed by a Stoic quote halves Stoicism's weight (Stoicism derives from Greek philosophy), and E falls.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "not_evidence_always_mono",
+   "file": "lean/Maxims/Ranking/Counterexample.lean",
+   "kind": "counterexample",
+   "statement": "So the general claim \"adding a quote never lowers a maxim's score\" is false.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "evidence_lt_of_T_lt",
+   "file": "lean/Maxims/Ranking/Theorems.lean",
+   "kind": "property",
+   "statement": "With equal Q, K and R, the maxim with more independent-tradition weight T has the higher E. (This holds for T, not for the plain count of traditions.)",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "moralRank_mem_Icc",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "Every Moral Rank is between 0 and 100.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "moralRank_top",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "The maxim with the highest E scores exactly 100.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "moralRank_le_iff",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "Rescaling to 100 keeps the order of E: one Moral Rank is at most another exactly when its E is.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "moralRank_eq_iff",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "Rescaling to 100 keeps ties: equal Moral Rank exactly when equal E.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "pagerank_fixed_point",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "With no links between maxims, the normalised evidence is a fixed point of scoring.moral_rank's iteration, so Moral Rank is 100 × E / max E.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "moralRank_scale",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "Dividing every E by the same positive total does not change any Moral Rank.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "before_trans",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "The ranking rule (higher Moral Rank, then higher T, then higher K, then earlier in data/maxims.json) is transitive ...",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "before_irrefl",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "... irreflexive ...",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "before_total",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "... and total, so the final order never has ties.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "ranking_unique",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "The ranking is deterministic: two orderings of the same maxims that both follow the rule are identical.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "mem_the42",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "Every maxim in The 42 is in the ranking, has at least 2 traditions and is not on hold.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "the42_length_eq_42_iff",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "The 42 has exactly 42 maxims if and only if at least 42 maxims qualify.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "the42_cut",
+   "file": "lean/Maxims/Ranking/Order.lean",
+   "kind": "property",
+   "statement": "No qualifying maxim left out of The 42 is ranked above a maxim inside it.",
+   "group": "ranking",
+   "maxims": [],
+   "assumptions": []
+  },
+  {
+   "name": "tellTheTruth_of_goldenRule",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "derivation",
+   "statement": "Golden rule (negative form) + \"no one wants to be deceived\" ⟹ don't lie.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule",
+    "tell-the-truth"
+   ],
+   "assumptions": [
+    "no-one-wants-deceit"
+   ]
+  },
+  {
+   "name": "dontBackbite_of_goldenRule",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "derivation",
+   "statement": "Golden rule (negative form) + \"no one wants to be spoken ill of behind their back\" ⟹ don't backbite.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule",
+    "dont-backbite"
+   ],
+   "assumptions": [
+    "no-one-wants-backbiting"
+   ]
+  },
+  {
+   "name": "doNoHarm_of_goldenRule",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "derivation",
+   "statement": "Golden rule (negative form) + \"no one wants to be harmed\" ⟹ do no harm.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule",
+    "do-no-harm"
+   ],
+   "assumptions": [
+    "no-one-wants-harm"
+   ]
+  },
+  {
+   "name": "keepYourWord_of_goldenRule",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "derivation",
+   "statement": "Golden rule (negative form) + \"no one wants promises to them broken\" ⟹ keep your word.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule",
+    "keep-your-word"
+   ],
+   "assumptions": [
+    "no-one-wants-broken-promises"
+   ]
+  },
+  {
+   "name": "overcomeHatredWithLove_of_goldenRule",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "derivation",
+   "statement": "Both forms of the golden rule + \"no one wants retaliation\" + \"everyone wants help\" ⟹ towards anyone who has wronged you, don't retaliate and do good.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule",
+    "overcome-hatred-with-love"
+   ],
+   "assumptions": [
+    "no-one-wants-retaliation",
+    "everyone-wants-help"
+   ]
+  },
+  {
+   "name": "golden_rule_alone_entails_none",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "limit",
+   "statement": "The golden rule alone entails none of these: in a model where nobody minds anything, both forms hold but lying, backbiting, harm and broken promises are all allowed.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule",
+    "tell-the-truth",
+    "dont-backbite",
+    "do-no-harm",
+    "keep-your-word"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "golden_rule_mixed_wishes_conflict",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "conflict",
+   "statement": "If someone both wants and does not want the same act done to them, the two forms of the golden rule make it obligatory and forbidden at once: a contradiction.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "deontic_model_consistent",
+   "file": "lean/Maxims/Deontic/GoldenRule.lean",
+   "kind": "consistency",
+   "statement": "The golden rule (both forms), all the bridging assumptions and the five derived maxims hold together in an explicit two-person model.",
+   "group": "deontic",
+   "maxims": [
+    "golden-rule",
+    "tell-the-truth",
+    "dont-backbite",
+    "do-no-harm",
+    "keep-your-word",
+    "overcome-hatred-with-love"
+   ],
+   "assumptions": [
+    "no-one-wants-deceit",
+    "no-one-wants-backbiting",
+    "no-one-wants-harm",
+    "no-one-wants-broken-promises",
+    "no-one-wants-retaliation",
+    "everyone-wants-help"
+   ]
+  },
+  {
+   "name": "truthful_vs_kind_conflict",
+   "file": "lean/Maxims/Deontic/Speech.lean",
+   "kind": "conflict",
+   "statement": "\"Always answer truthfully\" and \"always speak kindly\" cannot both be met when the only true answer hurts.",
+   "group": "deontic",
+   "maxims": [
+    "tell-the-truth",
+    "guard-your-tongue"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "truthful_vs_harmless_conflict",
+   "file": "lean/Maxims/Deontic/Speech.lean",
+   "kind": "conflict",
+   "statement": "\"Always answer truthfully\" and \"never cause harm\" cannot both be met when the only true answer hurts.",
+   "group": "deontic",
+   "maxims": [
+    "tell-the-truth",
+    "do-no-harm"
+   ],
+   "assumptions": [
+    "lies-harm"
+   ]
+  },
+  {
+   "name": "site_wording_consistent",
+   "file": "lean/Maxims/Deontic/Speech.lean",
+   "kind": "consistency",
+   "statement": "As worded on this site (\"or at least don't lie\", \"or keep silent\"), tell-the-truth, guard-your-tongue and do-no-harm never conflict when silence is harmless: silence meets all three.",
+   "group": "deontic",
+   "maxims": [
+    "tell-the-truth",
+    "guard-your-tongue",
+    "do-no-harm"
+   ],
+   "assumptions": [
+    "lies-harm"
+   ]
+  },
+  {
+   "name": "do_no_harm_unsatisfiable_when_warning_needed",
+   "file": "lean/Maxims/Deontic/Speech.lean",
+   "kind": "conflict",
+   "statement": "When a warning is needed and the only true warning hurts, every reply causes some harm, so \"do no harm\" read as an absolute cannot be met.",
+   "group": "deontic",
+   "maxims": [
+    "do-no-harm"
+   ],
+   "assumptions": [
+    "lies-harm"
+   ]
+  },
+  {
+   "name": "warning_conflict",
+   "file": "lean/Maxims/Deontic/Speech.lean",
+   "kind": "conflict",
+   "statement": "In that case \"don't lie\", \"speak kindly or keep silent\" and \"warn when needed\" cannot all be met.",
+   "group": "deontic",
+   "maxims": [
+    "tell-the-truth",
+    "guard-your-tongue",
+    "do-no-harm"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "prioritised_consistent",
+   "file": "lean/Maxims/Deontic/Speech.lean",
+   "kind": "consistency",
+   "statement": "With an explicit boundary (never lie; warn when needed; otherwise speak kindly or keep silent) the norms can be met in every situation. The priority order is our modelling choice, not a proof that it is right.",
+   "group": "deontic",
+   "maxims": [
+    "tell-the-truth",
+    "guard-your-tongue",
+    "do-no-harm"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "forgive_vs_justice_conflict",
+   "file": "lean/Maxims/Deontic/Justice.lean",
+   "kind": "conflict",
+   "statement": "\"Forgive\" read as letting the whole matter go and \"do what is just\" read as putting every wrong right contradict each other.",
+   "group": "deontic",
+   "maxims": [
+    "forgiveness",
+    "justice"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "forgive_vs_defend_conflict",
+   "file": "lean/Maxims/Deontic/Justice.lean",
+   "kind": "conflict",
+   "statement": "Letting the whole matter go also contradicts defending the widow, the orphan and the poor when the person wronged is vulnerable.",
+   "group": "deontic",
+   "maxims": [
+    "forgiveness",
+    "defend-the-vulnerable"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "mercy_and_justice_consistent",
+   "file": "lean/Maxims/Deontic/Justice.lean",
+   "kind": "consistency",
+   "statement": "Forgiving personally (no revenge, no grudge), doing what is just (redress) and defending the vulnerable can all be met together, in every case.",
+   "group": "deontic",
+   "maxims": [
+    "forgiveness",
+    "justice",
+    "defend-the-vulnerable"
+   ],
+   "assumptions": []
+  },
+  {
+   "name": "boundary_is_redress",
+   "file": "lean/Maxims/Deontic/Justice.lean",
+   "kind": "property",
+   "statement": "The only difference between the two readings of forgiveness is the claim to redress.",
+   "group": "deontic",
+   "maxims": [
+    "forgiveness",
+    "justice"
+   ],
+   "assumptions": []
+  }
+ ]
+}

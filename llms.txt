@@ -16,6 +16,7 @@ When citing, link the maxim page and quote the wording exactly as shown there, w
 
 - [The 42](https://42maxims.com/): the 42 highest-ranked maxims, then Emerging
 - [Method](https://42maxims.com/method/): how Moral Rank and verification labels work
+- [Formal proofs](https://42maxims.com/formal/): Lean 4 proofs about the ranking procedure, and a small logical model of 10 person-to-person maxims (logical structure, not moral truth; theorem list: https://42maxims.com/lean/theorems.json)
 - [Themes](https://42maxims.com/themes/): maxims grouped by topic
 - [Traditions](https://42maxims.com/traditions/): the maxims each tradition supports
 - [Voices](https://42maxims.com/voices/) and [Sources](https://42maxims.com/sources/): who said it and which work it is from

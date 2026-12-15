@@ -1,0 +1,55 @@
+name: lean
+# Builds the Lean 4 formalization in lean/ (every proof is checked; a sorry or any warning fails),
+# audits the axioms used, and checks the Lean model against scoring.py on the real data.
+on:
+  push:
+    branches: [master]
+    paths: ["lean/**", "scoring.py", "data/maxims.json", ".github/workflows/lean.yml"]
+  pull_request:
+    paths: ["lean/**", "scoring.py", "data/maxims.json", ".github/workflows/lean.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: No sorry, admit or axiom in the sources
+        run: |
+          if grep -rnE '\bsorry\b|\badmit\b|^\s*axiom\b' --include=*.lean Maxims Main.lean Maxims.lean; then
+            echo "Found sorry, admit or axiom"; exit 1
+          fi
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Cache Lean toolchain, Mathlib downloads and our build
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.elan/toolchains
+            ~/.cache/mathlib
+            lean/.lake/build
+          key: lean-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain', 'lean/lake-manifest.json') }}-${{ hashFiles('lean/**/*.lean') }}
+          restore-keys: |
+            lean-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain', 'lean/lake-manifest.json') }}-
+      - name: Fetch dependencies and prebuilt Mathlib
+        run: lake exe cache get
+      - name: Build (checks every proof)
+        run: lake build
+      - name: Axioms audit (fails on sorryAx)
+        run: |
+          lake env lean Audit.lean | tee /tmp/axioms.txt
+          if grep -q sorryAx /tmp/axioms.txt; then exit 1; fi
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Lean model agrees with scoring.py on data/maxims.json
+        run: |
+          lake exe scores ../data/maxims.json > /tmp/lean-scores.json
+          python scripts/check_against_python.py /tmp/lean-scores.json

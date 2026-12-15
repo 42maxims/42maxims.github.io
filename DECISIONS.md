@@ -365,3 +365,16 @@
 ## 2026-12-15: Stories, batch 6: maxims ranked 49–58 (branch `feat/maxim-stories-6`)
 
 - **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `mind-your-own-business`, `rise-to-your-work`, `life-is-suffering`, `deal-honestly-in-trade`, `keep-it-simple`, `peter-principle`, `take-care-of-yourself`, `vital-few`, `paradox-of-choice`, `matthew-effect`. Same rules and validation as before: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
+
+## 2026-12-15: Lean 4 formalization (branch `lean-formal`, issue #21)
+
+- **Requested by the owner** as the next piece of work after the stories; built and merged overnight on that instruction, with the choices below made by the maintainers.
+- **One PR for both parts:** the ranking (closes #21) and the deontic prototype. They share the Lake project, the `/formal/` page and CI.
+- **Folder and toolchain:** `lean/` (not `proofs/` as the issue draft said, to match the task), Lean `v4.36.0` with Mathlib `v4.36.0`. Mathlib is used because the proofs need real numbers, logs and square roots; prebuilt Mathlib (`lake exe cache get`) keeps CI short. The build treats warnings, including `sorry`, as errors, and `Audit.lean` lists the axioms used.
+- **Tie-break:** the model uses the data-file position as the last tie-break, because `build.py` sorts by `(-MR, -T, -K)` with Python's stable sort. The task description said "slug tie-break", but that is not what the code does; changing it would be a scoring change needing owner approval.
+- **No false monotonicity:** adding a quote never lowers Q, K or R, and it never lowers E unless it newly triggers the `derives_from` discount. A counterexample is proved, showing that E can fall.
+- **Differential test:** the same generic definitions run over `Float`, mirroring Python 3.12+'s compensated `sum()`, and are compared bit for bit with `scoring.py`. Only the double-precision run uses that summation; over the reals it is the exact sum.
+- **Deontic model:** no `axiom` declarations; each maxim is a definition over a `structure` of models. Maxims, by slug: `golden-rule`, `tell-the-truth`, `dont-backbite`, `do-no-harm`, `keep-your-word`, `overcome-hatred-with-love`, `guard-your-tongue`, `forgiveness`, `justice`, `defend-the-vulnerable`. Derivations from the golden rule state their bridging assumptions, and it is proved that the golden rule alone entails none of them.
+- **Modelling choices in the conflict files:** a lie and a hurtful truth both count as harm; the priority "never lie, then warn when needed, then speak kindly or keep silent"; forgiveness read as a personal stance (no revenge, no grudge) that leaves redress to justice. These are shown to be consistent, not claimed to be the right ones.
+- **Site:** a new `/formal/` page, "Formalized in Lean" links on the ten modelled maxim pages, a Method section, and short lines in `llms.txt` and `llms-full.txt`. No JSON-LD change, to keep structured data free of claims. The page and tests treat the wording as checking logical structure, not moral truth.
+- `scoring.py`, the constants, `data/` and all scores are unchanged.

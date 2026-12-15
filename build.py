@@ -8,6 +8,8 @@ D = json.load(open(os.path.join(ROOT, "data/maxims.json")))
 VOICES = json.load(open(os.path.join(ROOT, "data/voices.json")))
 SOURCES = json.load(open(os.path.join(ROOT, "data/sources.json")))
 THEMES = json.load(open(os.path.join(ROOT, "data/themes.json")))  # theme slug -> {title, intro, maxims}; SPEC §10
+FORMAL = json.load(open(os.path.join(ROOT, "lean/theorems.json"), encoding="utf-8"))  # Lean theorem list; SPEC §5.6, /formal/
+FORMAL_MAXIMS = {s for t in FORMAL["theorems"] for s in t["maxims"]}  # maxims in the Lean deontic model get a "Formalized in Lean" link
 TR = D["traditions"]
 esc = html.escape
 TOP_N = 42
@@ -722,7 +724,9 @@ for c in D["concepts"]:
         body += f'<h2>Related expressions</h2><ul class="quotes">{items}</ul>'
     body += (f'<h2>Score</h2><p>Moral Rank <strong>{MR[c["slug"]]:.1f}</strong> · Evidence E = {b["E"]:.2f}</p>'
              + f'<p class="formula"><code>E = ln(1+{b["Q"]:.2f}) + √{b["K"]:.2f} + 3·{b["T"]:.2f} + 1.5·{b["R"]} = {b["E"]:.2f}</code></p>'
-             + '<p class="howto"><small><a href="../../method/">How this is scored</a></small></p>')
+             + '<p class="howto"><small><a href="../../method/">How this is scored</a>'
+             + (f' · <a class="formal-link" href="../../formal/#{c["slug"]}">Formalized in Lean</a>' if c["slug"] in FORMAL_MAXIMS else "")
+             + '</small></p>')
     body += go_deeper(c)
     path = f"maxims/{c['slug']}/"
     shown = ([qs[si]] if qs else []) + rest  # page order: seed first
@@ -1055,11 +1059,77 @@ write("method/index.html", page("Method — 42 Maxims", f"""<h1>How Moral Rank w
 {score_terms()}
 <p>The score measures <em>convergence</em>, not truth or moral worth. We never rank traditions or thinkers, only ideas.
 Full details are in <a href="https://github.com/42maxims/42maxims.github.io/blob/master/SPEC.md">the spec</a>.</p>
+<h2>Formally checked</h2><p>The scoring and ranking procedure is also written in the proof language Lean 4, and its key properties are machine-checked: every Moral Rank lies between 0 and 100, the order is total and deterministic, The 42 is exactly the top qualifying maxims, and adding a quote cannot lower a score except through the shared-ancestry discount (which can, and that is proved too). A test checks that the Lean model gives the same scores and order as this site's code. <a href="../formal/">See the proofs</a>. This checks the procedure, not the wisdom of any maxim.</p>
 <h2>Time periods</h2><p>Each quote is placed in one period by when it was written or first recorded:</p><ul>{PERIODS}</ul>
 <h2>Verification labels</h2><dl class="legend">{legend}</dl>
 <p>Translations of non-English texts are public-domain or credited translations. Where we make our own, they are AI-assisted and labelled as such.</p>""", 1,
  "method/", "How Moral Rank works: each maxim is scored on how many quotes, thinkers, independent traditions and time periods express it, with verification labels explained.",
  crumbs=[]))
+
+# ---- /formal/: the Lean 4 formalization in lean/ (SPEC §5.6); theorem list from lean/theorems.json ----
+REPO_BLOB = "https://github.com/42maxims/42maxims.github.io/blob/master/"
+FORMAL_KIND = {"property": "Proved", "counterexample": "Counterexample", "derivation": "Conditional derivation",
+               "limit": "Does not follow", "conflict": "Conflict (proves False)", "consistency": "Consistent (explicit model)"}
+
+
+def theorem_line(t):
+    """Line of `theorem <name>` in its Lean file, for the GitHub link; fails the build if the theorem is missing."""
+    with open(os.path.join(ROOT, t["file"]), encoding="utf-8") as f:
+        for n, line in enumerate(f, 1):
+            if re.match(rf"theorem {re.escape(t['name'])}\b", line):
+                return n
+    raise ValueError(f"lean/theorems.json: theorem {t['name']} not found in {t['file']}")
+
+
+def formal_item(t):
+    asm = "; ".join(FORMAL["assumptions"][a] for a in t["assumptions"])
+    return (f'<li><strong>{FORMAL_KIND[t["kind"]]}:</strong> {esc(t["statement"])} '
+            f'<a href="{REPO_BLOB}{t["file"]}#L{theorem_line(t)}"><code>{esc(t["name"])}</code></a>'
+            + (f'<br><small>Assumes: {esc(asm)}</small>' if asm else "") + "</li>")
+
+
+def formal_page():
+    ranking = [t for t in FORMAL["theorems"] if t["group"] == "ranking"]
+    deontic = [t for t in FORMAL["theorems"] if t["group"] == "deontic"]
+    used = {a for t in deontic for a in t["assumptions"]}
+    sections = "".join(
+        f'<section id="{c["slug"]}" class="formal-maxim"><h3><a href="../maxims/{c["slug"]}/">{esc(c["maxim"])}</a></h3>'
+        f'<ul>{"".join(formal_item(t) for t in deontic if c["slug"] in t["maxims"])}</ul></section>'
+        for c in order if c["slug"] in FORMAL_MAXIMS)
+    body = f"""<h1>Formal proofs in Lean 4</h1>
+<p class="note"><strong>What this is, and what it is not.</strong> These proofs check <em>logical structure</em>: how the Moral Rank is computed, and what follows from what when a few maxims are written as precise rules. They do not prove that any maxim is true, wise or good. Moral Rank measures how widely traditions agree on an idea, not whether the idea is right.</p>
+<p>Lean 4 is a proof assistant: a computer program checks every step of every proof, so a proof either holds or the build fails. Everything here lives in the <a href="https://github.com/42maxims/42maxims.github.io/tree/master/lean">lean/ folder</a> of this site's repository, with a plain-language <a href="{REPO_BLOB}lean/README.md">README</a>. It has two parts: proofs about the ranking procedure, and a small logical model of {len(FORMAL_MAXIMS)} person-to-person maxims. There are no unproved steps (<code>sorry</code>) and no added axioms. The full list is also available as data: <a href="../lean/theorems.json">theorems.json</a>.</p>
+<h2 id="ranking">Part A: the ranking procedure</h2>
+<p>The evidence score, Moral Rank, the sort order and the choice of The 42 are written in Lean exactly as <a href="../method/">the Method page</a> and the site's code describe them, and these properties are proved for every possible input, not just today's data. The same Lean code also runs on the real data file, and an automatic test checks that it gives the same scores (to the last bit), the same order and the same 42 as the site's Python code.</p>
+<ul class="formal">{"".join(formal_item(t) for t in ranking)}</ul>
+<h2 id="deontic">Part B: what follows from what</h2>
+<p>A few maxims about how we treat each other are written as precise rules in a small model of people, acts and duties. Three kinds of result come out of it:</p>
+<ul><li><strong>Conditional derivations.</strong> The golden rule leads to honesty, kindness in speech and doing no harm only together with an extra assumption about what people want, such as "no one wants to be deceived". The golden rule alone does not prove them, and that is proved too.</li>
+<li><strong>Conflicts.</strong> Read without conditions, some maxims contradict each other: "always answer truthfully" against "always speak kindly", or "forgive" against "do what is just". Lean proves that no choice can satisfy them all.</li>
+<li><strong>Consistency.</strong> With the boundary made explicit, by the site's own wording ("or at least don't lie", "or keep silent") or by a stated priority, the same maxims can all be met. Lean shows this by building a concrete example.</li></ul>
+<p>Every maxim is written as a definition, not an axiom, so a bad assumption cannot make the whole system inconsistent. The readings and priorities are our modelling choices: they make the structure visible, they do not settle what is right. Only person-to-person rules are modelled; inner attitudes such as "everything passes" or "be patient" are left out on purpose.</p>
+<h3 id="assumptions">Bridging assumptions</h3>
+<ul>{"".join(f"<li>{esc(FORMAL['assumptions'][a])}</li>" for a in FORMAL["assumptions"] if a in used)}</ul>
+<h3>The maxims in the model</h3>
+{sections}
+<h2 id="not-claimed">What is not claimed</h2>
+<ul><li>That any maxim is true, or that one tradition's version is better than another's.</li>
+<li>That a high Moral Rank means a maxim is right: the proofs are about how the score is computed.</li>
+<li>That the golden rule alone implies honesty or kindness: it does only with the assumptions listed.</li>
+<li>That the priorities used to resolve conflicts are the correct ones: they are one consistent choice, shown to be possible.</li>
+<li>That the Lean model and the Python code can never drift apart: the comparison test runs on every change to the scoring code or the data.</li></ul>
+<h2 id="check">Check it yourself</h2>
+<pre><code>cd lean
+lake exe cache get   # download prebuilt Mathlib
+lake build           # checks every proof
+lake exe scores ../data/maxims.json &gt; /tmp/lean-scores.json
+python3 scripts/check_against_python.py /tmp/lean-scores.json</code></pre>"""
+    write("formal/index.html", page("Formal proofs in Lean 4 — 42 Maxims", body, 1, "formal/",
+          "Lean 4 proofs about how the 42 Maxims ranking works, and a small logical model of person-to-person maxims: derivations, conflicts and consistency. Logical structure, not moral truth.",
+          crumbs=[]))
+
+
+formal_page()
 
 write("about/index.html", page("About — 42 Maxims", """<h1>About</h1>
 <p>A maxim is a short, memorable rule for how to live. Each one here gathers the quotes, from many thinkers, traditions and periods, that express the same idea.</p>
@@ -1322,6 +1392,7 @@ llms = (f"# {SITE_NAME}\n\n> {ABOUT_MD}\n\n{CITE_MD}\n\n## Data\n\n"
         + "".join(f"- [{f}]({SITE_URL}/{f}): {d}\n" for f, d in DATA_FILES)
         + f"- [llms-full.txt]({SITE_URL}/llms-full.txt): every maxim with all its quotes and citations as plain text\n\n## Key pages\n\n"
         f"- [The 42]({SITE_URL}/): the 42 highest-ranked maxims, then Emerging\n- [Method]({SITE_URL}/method/): how Moral Rank and verification labels work\n"
+        f"- [Formal proofs]({SITE_URL}/formal/): Lean 4 proofs about the ranking procedure, and a small logical model of {len(FORMAL_MAXIMS)} person-to-person maxims (logical structure, not moral truth; theorem list: {SITE_URL}/lean/theorems.json)\n"
         f"- [Themes]({SITE_URL}/themes/): maxims grouped by topic\n- [Traditions]({SITE_URL}/traditions/): the maxims each tradition supports\n"
         f"- [Voices]({SITE_URL}/voices/) and [Sources]({SITE_URL}/sources/): who said it and which work it is from\n\n## The 42\n\n"
         + "\n".join(md_line(c) for c in main) + "\n\n## Themes\n\n"
@@ -1343,7 +1414,8 @@ def full_book(bk):
     return f'- {"; ".join(parts)}.' + (f' {bk["why"]}' if bk.get("why") else "") + (f' {bk["url"]}' if bk.get("url") else "")
 
 
-full = f"# {SITE_NAME}: every maxim and quote\n\n> {ABOUT_MD}\n\n{CITE_MD}\n\nMaxims appear in Moral Rank order (The 42 first, then Emerging).\n"
+full = (f"# {SITE_NAME}: every maxim and quote\n\n> {ABOUT_MD}\n\n{CITE_MD}\n\nMaxims appear in Moral Rank order (The 42 first, then Emerging). "
+        f"The ranking procedure is formally checked in Lean 4 ({SITE_URL}/formal/); that checks the procedure, not the truth of any maxim.\n")
 for c in main + emerging:
     qs = quotes_by.get(c["slug"], [])
     full += (f'\n## {c["maxim"]}\n\n{SITE_URL}/maxims/{c["slug"]}/ · Moral Rank {MR[c["slug"]]:.1f} · {plural(BD[c["slug"]]["traditions"], "tradition")}'
