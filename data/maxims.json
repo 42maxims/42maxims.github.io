@@ -1565,6 +1565,12 @@
           "translation": "King James Version (public domain)"
         }
       ]
+    },
+    {
+      "slug": "cheerfulness",
+      "maxim": "Keep a cheerful heart.",
+      "summary": "A merry heart is its own medicine: it lightens the load, steadies us in hard times and warms the people around us. Cheerfulness is not pretending that nothing hurts, but meeting the day, and whoever is in it, with good humour and hope.",
+      "links": []
     }
   ],
   "quotes": [
@@ -8104,6 +8110,126 @@
       "source_id": "letters-to-lucilius",
       "translation": "public-domain translation (Richard M. Gummere)",
       "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "expresses",
+      "conf": 0.9,
+      "ver": "verified",
+      "text": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones.",
+      "thinker": "Book of Proverbs",
+      "voice": "hebrew-wisdom-writers",
+      "tradition": "judaism",
+      "era": "axial",
+      "work": "Proverbs 17:22 (KJV)",
+      "source_id": "proverbs",
+      "source": "https://www.biblegateway.com/passage/?search=Proverbs+17%3A22&version=KJV",
+      "translation": "King James Version (public domain)"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "similar",
+      "conf": 0.85,
+      "ver": "verified",
+      "text": "Be cheerful also, and seek not external help nor the tranquillity which others give.",
+      "thinker": "Marcus Aurelius",
+      "voice": "marcus-aurelius",
+      "tradition": "stoicism",
+      "era": "classical",
+      "work": "Meditations III.5, tr. George Long",
+      "source_id": "meditations",
+      "source": "https://www.gutenberg.org/ebooks/15877",
+      "translation": "public-domain translation (George Long)"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "be of good cheer; I have overcome the world.",
+      "thinker": "Jesus",
+      "voice": "jesus",
+      "tradition": "christianity",
+      "era": "classical",
+      "work": "John 16:33 (KJV); final clause",
+      "source_id": "gospel-of-john",
+      "source": "https://www.biblegateway.com/passage/?search=John+16%3A33&version=KJV",
+      "translation": "King James Version (public domain)"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance.",
+      "thinker": "The Prophet Muhammad",
+      "voice": "muhammad",
+      "tradition": "islam",
+      "era": "medieval",
+      "work": "Sahih Muslim 2626",
+      "source_id": "sahih-muslim",
+      "source": "https://sunnah.com/muslim:2626",
+      "translation": "Abdul Hamid Siddiqui translation, as given on sunnah.com"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "Admirable indeed was the virtue of Hui! With a single bamboo dish of rice, a single gourd dish of drink, and living in his mean narrow lane, while others could not have endured the distress, he did not allow his joy to be affected by it. Admirable indeed was the virtue of Hui!",
+      "thinker": "Confucius",
+      "voice": "confucius",
+      "tradition": "confucianism",
+      "era": "axial",
+      "work": "Analects 6.9 (Yong Ye), tr. James Legge",
+      "source_id": "analects",
+      "source": "https://www.gutenberg.org/cache/epub/4094/pg4094.txt",
+      "translation": "public-domain translation (Legge)"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "expresses",
+      "conf": 0.95,
+      "ver": "verified",
+      "text": "So if cheerfulness knocks at our door, we should throw it wide open, for it never comes inopportunely; instead of that, we often make scruples about letting it in.",
+      "thinker": "Arthur Schopenhauer",
+      "voice": "arthur-schopenhauer",
+      "tradition": "german-philosophy",
+      "era": "modern",
+      "work": "The Wisdom of Life (Aphorismen zur Lebensweisheit, 1851), ch. II \"Personality, or What a Man Is\", tr. T. Bailey Saunders",
+      "source_id": "wisdom-of-life",
+      "source": "https://www.gutenberg.org/ebooks/10741",
+      "translation": "public-domain translation (T. Bailey Saunders)"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "similar",
+      "conf": 0.75,
+      "ver": "verified",
+      "text": "A merry heart goes all the day, Your sad tires in a mile-a.",
+      "thinker": "William Shakespeare",
+      "voice": "william-shakespeare",
+      "tradition": "english-poetry",
+      "era": "early-modern",
+      "work": "The Winter's Tale, Act 4, Scene 3 (Autolycus's song); line breaks removed",
+      "source_id": "winters-tale",
+      "source": "https://www.gutenberg.org/ebooks/1539",
+      "translation": "public domain"
+    },
+    {
+      "concept": "cheerfulness",
+      "rel": "similar",
+      "conf": 0.85,
+      "ver": "verified",
+      "text": "When thou meetest with misfortune face it with thy best smile : for there is nothing like a smile to enable a man to hold his own against it.",
+      "thinker": "Tiruvalluvar",
+      "voice": "tiruvalluvar",
+      "tradition": "tamil-ethics",
+      "era": "classical",
+      "work": "Tirukkural, kural 621 (ch. 63), tr. V. V. S. Aiyar (1916)",
+      "source_id": "tirukkural",
+      "source": "https://en.wikisource.org/wiki/Page:The_Kural_or_The_Maxims_Of_Tiruvalluvar.pdf/190",
+      "translation": "public-domain translation (V. V. S. Aiyar, 1916)"
     }
   ]
 }

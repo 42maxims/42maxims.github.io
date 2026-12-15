@@ -16,6 +16,7 @@ _Owner: the maintainers (from 14 Oct 2026). Update after every PR._
 - [#2](https://github.com/42maxims/42maxims.github.io/issues/2) Sort options for The 42 and Emerging
 - [#3](https://github.com/42maxims/42maxims.github.io/issues/3) Closer second-tradition source for 80/20 (vital few)
 - [#4](https://github.com/42maxims/42maxims.github.io/issues/4) Firm up probable and unverified quotes
+- [#21](https://github.com/42maxims/42maxims.github.io/issues/21) Formal Lean 4 proof of the ranking
 
 ## Later
 - [#5](https://github.com/42maxims/42maxims.github.io/issues/5) Domain 42maxims.com (live 2026-10-16)

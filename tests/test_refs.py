@@ -4,8 +4,8 @@ import html, json, os, re, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "data", "maxims.json")))
 ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
-# The only concept that has no good video yet (nothing found that fits). Remove it from here when one is added.
-NO_VIDEO = set()
+# Concepts that have no good video yet (nothing found that fits). Remove a slug from here when one is added.
+NO_VIDEO = {"cheerfulness"}
 
 
 def page(*parts):
