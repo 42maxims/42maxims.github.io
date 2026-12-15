@@ -114,17 +114,28 @@ def alternates(SITE_URL, base):
     return out + f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{base}">'
 
 
+# Closes the language menu whenever an option is chosen (the current language just closes it), on a click outside it, on Escape,
+# and when the page is shown again from the back-forward cache, which otherwise restores it still open. Navigation itself is a plain link.
+LANGS_JS = ("(function(){var d=document.currentScript.parentNode.querySelector('details');if(!d)return;"
+            "function c(){d.removeAttribute('open')}"
+            "d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;"
+            "if(a.getAttribute('aria-current')==='page'){e.preventDefault();d.querySelector('summary').focus()}c()});"
+            "document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))c()});"
+            "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){c();d.querySelector('summary').focus()}});"
+            "window.addEventListener('pageshow',c);window.addEventListener('pagehide',c)})();")
+
+
 def switcher(lang, base, COVERED):
     """Language menu, top right of the header: a native <details> disclosure (keyboard-usable, no JS) listing the same page in
     each language when it exists, else that language's home page. Root-relative URLs."""
     links = []
     for l in ["en"] + LANGS:
-        target = base if base is not None and base in COVERED else ""
+        target = base if base is not None and (base in COVERED or l == lang) else ""  # the current language is this very page
         cur = ' aria-current="page"' if l == lang else ""
         links.append(f'<li><a href="/{prefixed(l, target)}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}"{cur}>{ENDONYM[l]}</a></li>')
     label = t(lang, "langs.aria")
     return (f'<nav class="langs" aria-label="{label}"><details class="langs-menu"><summary><span class="vh">{label}: </span>'
-            f'<span lang="{HREFLANG[lang]}">{ENDONYM[lang]}</span></summary><ul>{"".join(links)}</ul></details></nav>')
+            f'<span lang="{HREFLANG[lang]}">{ENDONYM[lang]}</span></summary><ul>{"".join(links)}</ul></details><script>{LANGS_JS}</script></nav>')
 
 
 def nav(lang, up, base, cur, NAV):
