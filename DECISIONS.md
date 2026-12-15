@@ -346,9 +346,9 @@
 
 ## 2026-12-15: Stories, batch 2: maxims ranked 6–15 (branch `feat/maxim-stories-2`)
 
-- **Awaiting owner approval.** Ten new stories for `guard-your-tongue`, `master-your-anger`, `be-merciful`, `generosity`, `courage`, `examine-yourself-first`, `seek-counsel`, `choose-your-friends`, `welcome-the-stranger` and `remember-death`, the maxims ranked 6–15 by Moral Rank on 15 Dec 2026. Nothing else changes: same rules and validation as batch 1 (DECISIONS entry above), no new quotes, `scoring.py` and all scores unchanged. Each batch is reviewed by the owner in its own PR and is not merged until approved.
+- **Approved by the owner on 15 Dec 2026 and merged.** Ten new stories for `guard-your-tongue`, `master-your-anger`, `be-merciful`, `generosity`, `courage`, `examine-yourself-first`, `seek-counsel`, `choose-your-friends`, `welcome-the-stranger` and `remember-death`, the maxims ranked 6–15 by Moral Rank on 15 Dec 2026. Nothing else changes: same rules and validation as batch 1 (DECISIONS entry above), no new quotes, `scoring.py` and all scores unchanged. The owner later approved merging further batches without per-batch review (see below).
 - **Accuracy:** every quotation is word for word from the maxim's own verified quotes and the paragraph names who said it; descriptions of who a speaker was or when a text was written are limited to what the dataset's `work` and `tradition` fields say. Bible text is KJV. Quotes with an editorial gap use … inside the quotation marks (for example the Karaniya Metta Sutta).
-- **Not done:** the remaining maxims have no story yet; they will follow in batches once the owner has approved this one.
+- **Not done here:** the remaining maxims were covered in later batches (below).
 
 ## 2026-12-15: Stories, batch 3: maxims ranked 16–26 (branch `feat/maxim-stories-3`)
 
