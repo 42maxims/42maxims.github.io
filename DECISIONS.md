@@ -346,9 +346,25 @@
 
 ## 2026-12-15: Stories, batch 2: maxims ranked 6–15 (branch `feat/maxim-stories-2`)
 
-- **Awaiting owner approval.** Ten new stories for `guard-your-tongue`, `master-your-anger`, `be-merciful`, `generosity`, `courage`, `examine-yourself-first`, `seek-counsel`, `choose-your-friends`, `welcome-the-stranger` and `remember-death`, the maxims ranked 6–15 by Moral Rank on 15 Dec 2026. Nothing else changes: same rules and validation as batch 1 (DECISIONS entry above), no new quotes, `scoring.py` and all scores unchanged. Each batch is reviewed by the owner in its own PR and is not merged until approved.
+- **Approved by the owner on 15 Dec 2026 and merged.** Ten new stories for `guard-your-tongue`, `master-your-anger`, `be-merciful`, `generosity`, `courage`, `examine-yourself-first`, `seek-counsel`, `choose-your-friends`, `welcome-the-stranger` and `remember-death`, the maxims ranked 6–15 by Moral Rank on 15 Dec 2026. Nothing else changes: same rules and validation as batch 1 (DECISIONS entry above), no new quotes, `scoring.py` and all scores unchanged. The owner later approved merging further batches without per-batch review (see below).
 - **Accuracy:** every quotation is word for word from the maxim's own verified quotes and the paragraph names who said it; descriptions of who a speaker was or when a text was written are limited to what the dataset's `work` and `tradition` fields say. Bible text is KJV. Quotes with an editorial gap use … inside the quotation marks (for example the Karaniya Metta Sutta).
-- **Not done:** the remaining maxims have no story yet; they will follow in batches once the owner has approved this one.
+- **Not done here:** the remaining maxims were covered in later batches (below).
+
+## 2026-12-15: Stories, batch 3: maxims ranked 16–26 (branch `feat/maxim-stories-3`)
+
+- **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `actions-over-words`, `gratitude`, `everything-passes`, `be-present`, `be-still`, `own-your-mistakes`, `pursue-meaning`, `dont-backbite`, `defend-the-vulnerable`, `honour-your-parents`, `mastery`. Same rules and validation as batch 1: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
+
+## 2026-12-15: Stories, batch 4: maxims ranked 27–37 (branch `feat/maxim-stories-4`)
+
+- **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `get-back-up`, `thoughts-shape-life`, `patience`, `humility`, `leave-it-better`, `you-reap-what-you-sow`, `do-no-harm`, `desire-is-the-root-of-suffering`, `be-a-peacemaker`, `keep-your-word`, `moderation`. Same rules and validation as before: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
+
+## 2026-12-15: Stories, batch 5: maxims ranked 38–48 (branch `feat/maxim-stories-5`)
+
+- **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `listen-first`, `embrace-the-struggle`, `keep-learning`, `small-beginnings`, `justice`, `avoid-debt`, `a-time-for-everything`, `happiness-and-expectations`, `growth-mindset`, `be-kind-to-animals`, `know-yourself`. Same rules and validation as before: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
+
+## 2026-12-15: Stories, batch 6: maxims ranked 49–58 (branch `feat/maxim-stories-6`)
+
+- **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `mind-your-own-business`, `rise-to-your-work`, `life-is-suffering`, `deal-honestly-in-trade`, `keep-it-simple`, `peter-principle`, `take-care-of-yourself`, `vital-few`, `paradox-of-choice`, `matthew-effect`. Same rules and validation as before: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
 
 ## 2026-12-15: Lean 4 formalization (branch `lean-formal`, issue #21)
 
