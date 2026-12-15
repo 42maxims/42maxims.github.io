@@ -361,3 +361,7 @@
 ## 2026-12-15: Stories, batch 5: maxims ranked 38–48 (branch `feat/maxim-stories-5`)
 
 - **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `listen-first`, `embrace-the-struggle`, `keep-learning`, `small-beginnings`, `justice`, `avoid-debt`, `a-time-for-everything`, `happiness-and-expectations`, `growth-mindset`, `be-kind-to-animals`, `know-yourself`. Same rules and validation as before: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
+
+## 2026-12-15: Stories, batch 6: maxims ranked 49–58 (branch `feat/maxim-stories-6`)
+
+- **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `mind-your-own-business`, `rise-to-your-work`, `life-is-suffering`, `deal-honestly-in-trade`, `keep-it-simple`, `peter-principle`, `take-care-of-yourself`, `vital-few`, `paradox-of-choice`, `matthew-effect`. Same rules and validation as before: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
