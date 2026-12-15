@@ -115,13 +115,16 @@ def alternates(SITE_URL, base):
 
 
 def switcher(lang, base, COVERED):
-    """Language links: the same page in each language when it exists, else that language's home page. Root-relative URLs."""
+    """Language menu, top right of the header: a native <details> disclosure (keyboard-usable, no JS) listing the same page in
+    each language when it exists, else that language's home page. Root-relative URLs."""
     links = []
     for l in ["en"] + LANGS:
         target = base if base is not None and base in COVERED else ""
         cur = ' aria-current="page"' if l == lang else ""
-        links.append(f'<a href="/{prefixed(l, target)}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}"{cur}>{ENDONYM[l]}</a>')
-    return f'<nav class="langs" aria-label="{t(lang, "langs.aria")}">{"".join(links)}</nav>'
+        links.append(f'<li><a href="/{prefixed(l, target)}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}"{cur}>{ENDONYM[l]}</a></li>')
+    label = t(lang, "langs.aria")
+    return (f'<nav class="langs" aria-label="{label}"><details class="langs-menu"><summary><span class="vh">{label}: </span>'
+            f'<span lang="{HREFLANG[lang]}">{ENDONYM[lang]}</span></summary><ul>{"".join(links)}</ul></details></nav>')
 
 
 def nav(lang, up, base, cur, NAV):
