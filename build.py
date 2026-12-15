@@ -75,6 +75,8 @@ td.s::before{content:"Moral Rank "}}
 .cite{margin-top:.75rem;font-size:.9rem;color:var(--muted)}.cite em{color:var(--fg)}
 .summary{font-size:1.05rem}
 .story{margin:2rem 0;padding:0 0 0 1.25rem;border-left:4px solid var(--accent-soft)}.story h2{margin-top:0}.story p{font-size:1.05rem;line-height:1.7;max-width:42rem}
+.story-more summary{display:inline-block;cursor:pointer;margin:.25rem 0 1rem;padding:.4rem 1rem;background:var(--card);color:var(--accent);border:1px solid var(--accent-soft);border-radius:1rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem}
+.story-more summary:hover{text-decoration:underline}.story-more summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.story-more[open] summary{margin-bottom:1.25rem}
 .quotes{list-style:none;padding:0;margin:1rem 0;max-height:36rem;overflow-y:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .quotes li{padding:1.1rem .25rem;border-bottom:1px solid var(--line)}.quotes li:last-child{border-bottom:0}
 .quotes blockquote{margin:0 0 .4rem}
@@ -685,8 +687,10 @@ def book_ld(bk):
 
 def story_block(story):
     """The optional `story` of a concept (SPEC 3.1): plain paragraphs under a small heading; validate.py checks every quotation."""
-    paras = "".join(f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", story) if p.strip())
-    return f'<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>{paras}</section>'
+    paras = [f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", story) if p.strip()]
+    # heading + first paragraph as a teaser; the rest sits in a native <details> (no JavaScript, full text stays in the HTML)
+    more = (f'<details class="story-more"><summary>Read the full story</summary>{"".join(paras[1:])}</details>' if len(paras) > 1 else "")
+    return f'<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>{paras[0]}{more}</section>'
 
 
 for c in D["concepts"]:
