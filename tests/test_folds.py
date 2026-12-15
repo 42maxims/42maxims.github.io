@@ -52,7 +52,7 @@ def expected(c, qs):
 
 def related(h):
     """Parse the Related expressions list into [(tradition, visible text or None, [folded texts], summary or None)]."""
-    sec = h.split("<h2>Related expressions</h2>", 1)[1].split("<h2>Score</h2>", 1)[0]
+    sec = h.split("<h2>Other voices</h2>", 1)[1].split("<h2>Score</h2>", 1)[0]
     out, fold = [], None
     for m in ITEM.finditer(sec):
         if m.group(1) is not None:
@@ -171,7 +171,7 @@ class Deterministic(unittest.TestCase):
         cls.rev = rev
         for data in (D, rev):
             tmp = tempfile.mkdtemp(); cls.dirs.append(tmp)
-            for f in ("build.py", "scoring.py"):
+            for f in ("build.py", "scoring.py", "i18n.py"):
                 shutil.copy(os.path.join(ROOT, f), tmp)
             shutil.copytree(os.path.join(ROOT, "data"), os.path.join(tmp, "data"))
             shutil.copytree(os.path.join(ROOT, "lean"), os.path.join(tmp, "lean"), ignore=shutil.ignore_patterns(".lake"))  # /formal/ reads lean/

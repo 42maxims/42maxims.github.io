@@ -7,7 +7,8 @@ NAV_LINK = re.compile(r'<a href="[^"]*maxim-of-the-day/"' + CUR + r' aria-label=
 
 def pages():
     for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("tests", "tools", "data", "__pycache__")]
+        dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("tests", "tools", "data", "__pycache__")
+                   and not (base == ROOT and d in ("es", "fr", "zh"))]  # translated nav: tests/test_i18n.py
         for f in files:
             if f.endswith(".html") and f != "404.html" and os.path.relpath(os.path.join(base, f), ROOT) != "embed/index.html":  # embed frame has no site chrome
                 yield os.path.join(base, f)

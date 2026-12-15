@@ -67,7 +67,7 @@ class Build(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tmp = tempfile.mkdtemp()
-        for f in ("build.py", "scoring.py"):
+        for f in ("build.py", "scoring.py", "i18n.py"):
             shutil.copy(os.path.join(ROOT, f), cls.tmp)
         shutil.copytree(os.path.join(ROOT, "data"), os.path.join(cls.tmp, "data"))
         shutil.copytree(os.path.join(ROOT, "lean"), os.path.join(cls.tmp, "lean"), ignore=shutil.ignore_patterns(".lake"))  # /formal/ reads lean/

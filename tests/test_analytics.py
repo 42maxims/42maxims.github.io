@@ -8,7 +8,7 @@ SNIPPET = "<!-- Cloudflare Web Analytics --><script defer src='https://static.cl
 
 def build(token):
     tmp = tempfile.mkdtemp()
-    for f in ("build.py", "scoring.py"):
+    for f in ("build.py", "scoring.py", "i18n.py"):
         shutil.copy(os.path.join(ROOT, f), tmp)
     shutil.copytree(os.path.join(ROOT, "data"), os.path.join(tmp, "data"))
     shutil.copytree(os.path.join(ROOT, "lean"), os.path.join(tmp, "lean"), ignore=shutil.ignore_patterns(".lake"))  # /formal/ reads lean/

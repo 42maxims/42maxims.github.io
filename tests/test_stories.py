@@ -107,7 +107,7 @@ class StoryPage(unittest.TestCase):
         for c in WITH:
             h = self.page(c["slug"])
             self.assertEqual(h.count('class="story"'), 1)
-            self.assertIn("<h2 id=\"story-h\">The story</h2>", h)
+            self.assertIn("<h2 id=\"story-h\">Story</h2>", h)
             sec = re.findall(r'<section class="story".*?</section>', h, re.S)[0]
             paras = [html.unescape(p) for p in re.findall(r"<p>(.*?)</p>", sec, re.S)]
             self.assertEqual(paras, c["story"].split("\n\n"))
@@ -118,7 +118,7 @@ class StoryPage(unittest.TestCase):
             sec = re.findall(r'<section class="story".*?</section>', h, re.S)[0]
             paras = c["story"].split("\n\n")
             # heading, first paragraph, then one closed <details> holding every other paragraph
-            m = re.fullmatch(r'<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>(<p>.*?</p>)'
+            m = re.fullmatch(r'<section class="story" aria-labelledby="story-h"><h2 id="story-h">Story</h2>(<p>.*?</p>)'
                              r'<details class="story-more"><summary>Read the full story</summary>(.*)</details></section>', sec, re.S)
             self.assertIsNotNone(m, c["slug"])
             self.assertEqual(html.unescape(m.group(1)), f"<p>{paras[0]}</p>")
@@ -156,8 +156,8 @@ class StoryPage(unittest.TestCase):
     def test_story_comes_before_related_expressions(self):
         for c in WITH:
             h = self.page(c["slug"])
-            if "Related expressions" in h:
-                self.assertLess(h.index('class="story"'), h.index("Related expressions"))
+            if "<h2>Other voices</h2>" in h:
+                self.assertLess(h.index('class="story"'), h.index("<h2>Other voices</h2>"))
 
     def test_maxims_without_a_story_have_no_story_section(self):
         for c in D["concepts"]:

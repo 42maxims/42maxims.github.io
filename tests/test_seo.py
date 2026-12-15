@@ -53,7 +53,7 @@ class Seo(unittest.TestCase):
         titles = {}
         for k, p in PAGES.items():
             with self.subTest(page=k):
-                self.assertEqual(p.lang, "en")
+                self.assertEqual(p.lang, {"es": "es", "fr": "fr", "zh": "zh-Hans"}.get(k.split("/")[0], "en"))  # translated mirrors: tests/test_i18n.py
                 self.assertTrue(p.title.strip())
                 titles.setdefault(p.title, []).append(k)
         for t, ks in titles.items():

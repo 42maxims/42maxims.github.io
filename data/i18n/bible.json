@@ -1,0 +1,2367 @@
+{
+ "_about": "Public-domain Bible translations shown beside the verified KJV text on translated pages: Reina-Valera 1909 (es), Louis Segond 1910 (fr) and the Chinese Union Version 1919 in simplified characters (zh). Whole verses as published, fetched from Bible Gateway by scripts/fetch_bible_pd.py; es and fr cross-checked against getbible.net. Keyed by the KJV reference at the start of a quote's work field. Never edit by hand.",
+ "verses": {
+  "1 Corinthians 15:33": {
+   "es": {
+    "text": "No erréis: las malas conversaciones corrompen las buenas costumbres.",
+    "ref": "1 Corintios 15:33",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A33&version=RVA"
+   },
+   "fr": {
+    "text": "Ne vous y trompez pas: les mauvaises compagnies corrompent les bonnes moeurs.",
+    "ref": "1 Corinthiens 15:33",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A33&version=LSG"
+   },
+   "zh": {
+    "text": "你们不要自欺；滥交是败坏善行。",
+    "ref": "歌林多前書15:33",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A33&version=CUVS"
+   }
+  },
+  "1 Corinthians 9:25": {
+   "es": {
+    "text": "Y todo aquel que lucha, de todo se abstiene: y ellos, á la verdad, para recibir una corona corruptible; mas nosotros, incorruptible.",
+    "ref": "1 Corintios 9:25",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+9%3A25&version=RVA"
+   },
+   "fr": {
+    "text": "Tous ceux qui combattent s'imposent toute espèce d'abstinences, et ils le font pour obtenir une couronne corruptible; mais nous, faisons-le pour une couronne incorruptible.",
+    "ref": "1 Corinthiens 9:25",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+9%3A25&version=LSG"
+   },
+   "zh": {
+    "text": "凡较力争胜的，诸事都有节制，他们不过是要得能坏的冠冕；我们却是要得不能坏的冠冕。",
+    "ref": "歌林多前書9:25",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+9%3A25&version=CUVS"
+   }
+  },
+  "1 Thessalonians 4:11": {
+   "es": {
+    "text": "Y que procuréis tener quietud, y hacer vuestros negocios, y obréis de vuestras manos de la manera que os hemos mandado;",
+    "ref": "1 Tesalonicenses 4:11",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+4%3A11&version=RVA"
+   },
+   "fr": {
+    "text": "et à mettre votre honneur à vivre tranquilles, à vous occuper de vos propres affaires, et à travailler de vos mains, comme nous vous l'avons recommandé,",
+    "ref": "1 Thessaloniciens 4:11",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+4%3A11&version=LSG"
+   },
+   "zh": {
+    "text": "又要立志作安静人，办自己的事，亲手做工，正如我们从前所吩咐你们的，",
+    "ref": "帖撒羅尼迦前書4:11",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+4%3A11&version=CUVS"
+   }
+  },
+  "1 Thessalonians 5:18": {
+   "es": {
+    "text": "Dad gracias en todo; porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.",
+    "ref": "1 Tesalonicenses 5:18",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+5%3A18&version=RVA"
+   },
+   "fr": {
+    "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus Christ.",
+    "ref": "1 Thessaloniciens 5:18",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+5%3A18&version=LSG"
+   },
+   "zh": {
+    "text": "凡事谢恩；因为这是神在基督耶稣里向你们所定的旨意。",
+    "ref": "帖撒羅尼迦前書5:18",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+5%3A18&version=CUVS"
+   }
+  },
+  "1 Timothy 6:10": {
+   "es": {
+    "text": "Porque el amor del dinero es la raíz de todos los males: el cual codiciando algunos, se descaminaron de la fe, y fueron traspasados de muchos dolores.",
+    "ref": "1 Timoteo 6:10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=RVA"
+   },
+   "fr": {
+    "text": "Car l'amour de l'argent est une racine de tous les maux; et quelques-uns, en étant possédés, se sont égarés loin de la foi, et se sont jetés eux-mêmes dans bien des tourments.",
+    "ref": "1 Timothée 6:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "贪财是万恶之根。有人贪恋钱财，就被引诱离了真道，用许多愁苦把自己刺透了。",
+    "ref": "提摩太前書6:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=1+Timothy+6%3A10&version=CUVS"
+   }
+  },
+  "2 Corinthians 13:5": {
+   "es": {
+    "text": "Examinaos á vosotros mismos si estáis en fe; probaos á vosotros mismos. ¿No os conocéis á vosotros mismos, que Jesucristo está en vosotros? si ya no sois reprobados.",
+    "ref": "2 Corintios 13:5",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+13%3A5&version=RVA"
+   },
+   "fr": {
+    "text": "Examinez-vous vous mêmes, pour savoir si vous êtes dans la foi; éprouvez-vous vous-mêmes. Ne reconnaissez-vous pas que Jésus Christ est en vous? à moins peut-être que vous ne soyez réprouvés.",
+    "ref": "2 Corinthiens 13:5",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+13%3A5&version=LSG"
+   },
+   "zh": {
+    "text": "你们总要自己省察有信心没有，也要自己试验。岂不知你们若不是可弃绝的，就有耶稣基督在你们心里麽？",
+    "ref": "歌林多後書13:5",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+13%3A5&version=CUVS"
+   }
+  },
+  "2 Corinthians 4:18": {
+   "es": {
+    "text": "No mirando nosotros á las cosas que se ven, sino á las que no se ven: porque las cosas que se ven son temporales, mas las que no se ven son eternas.",
+    "ref": "2 Corintios 4:18",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+4%3A18&version=RVA"
+   },
+   "fr": {
+    "text": "un poids éternel de gloire, parce que nous regardons, non point aux choses visibles, mais à celles qui sont invisibles; car les choses visibles sont passagères, et les invisibles sont éternelles.",
+    "ref": "2 Corinthiens 4:18",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+4%3A18&version=LSG"
+   },
+   "zh": {
+    "text": "原来我们不是顾念所见的，乃是顾念所不见的；因为所见的是暂时的，所不见的是永远的。",
+    "ref": "歌林多後書4:18",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+4%3A18&version=CUVS"
+   }
+  },
+  "2 Corinthians 4:8-9": {
+   "es": {
+    "text": "Estando atribulados en todo, mas no angustiados; en apuros, mas no desesperamos; Perseguidos, mas no desamparados; abatidos, mas no perecemos;",
+    "ref": "2 Corintios 4:8-9",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+4%3A8-9&version=RVA"
+   },
+   "fr": {
+    "text": "Nous sommes pressés de toute manière, mais non réduits à l'extrémité; dans la détresse, mais non dans le désespoir; persécutés, mais non abandonnés; abattus, mais non perdus;",
+    "ref": "2 Corinthiens 4:8-9",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+4%3A8-9&version=LSG"
+   },
+   "zh": {
+    "text": "我们四面受敌，却不被困住；心里作难，却不至失望；遭逼迫，却不被丢弃；打倒了，却不至死亡。",
+    "ref": "歌林多後書4:8-9",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+4%3A8-9&version=CUVS"
+   }
+  },
+  "2 Timothy 1:7": {
+   "es": {
+    "text": "Porque no nos ha dado Dios el espíritu de temor, sino el de fortaleza, y de amor, y de templanza.",
+    "ref": "2 Timoteo 1:7",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=2+Timothy+1%3A7&version=RVA"
+   },
+   "fr": {
+    "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+    "ref": "2 Timothée 1:7",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=2+Timothy+1%3A7&version=LSG"
+   },
+   "zh": {
+    "text": "因为神赐给我们，不是胆怯的心，乃是刚强、仁爱、谨守的心。",
+    "ref": "提摩太後書1:7",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=2+Timothy+1%3A7&version=CUVS"
+   }
+  },
+  "Acts 20:35": {
+   "es": {
+    "text": "En todo os he enseñado que, trabajando así, es necesario sobrellevar á los enfermos, y tener presente las palabras del Señor Jesús, el cual dijo: Más bienaventurada cosa es dar que recibir.",
+    "ref": "Hechos 20:35",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+20%3A35&version=RVA"
+   },
+   "fr": {
+    "text": "Je vous ai montré de toutes manières que c'est en travaillant ainsi qu'il faut soutenir les faibles, et se rappeler les paroles du Seigneur, qui a dit lui-même: Il y a plus de bonheur à donner qu'à recevoir.",
+    "ref": "Actes 20:35",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+20%3A35&version=LSG"
+   },
+   "zh": {
+    "text": "我凡事给你们作榜样，叫你们知道应当这样劳苦，扶助软弱的人，又当记念主耶稣的话，说：施比受更为有福。",
+    "ref": "使徒行傳20:35",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Acts+20%3A35&version=CUVS"
+   }
+  },
+  "Colossians 3:23": {
+   "es": {
+    "text": "Y todo lo que hagáis, hacedlo de ánimo, como al Señor, y no á los hombres;",
+    "ref": "Colosenses 3:23",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Colossians+3%3A23&version=RVA"
+   },
+   "fr": {
+    "text": "Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes,",
+    "ref": "Colossiens 3:23",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Colossians+3%3A23&version=LSG"
+   },
+   "zh": {
+    "text": "无论做甚麽，都要从心里做，像是给主做的，不是给人做的，",
+    "ref": "歌羅西書3:23",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Colossians+3%3A23&version=CUVS"
+   }
+  },
+  "Deuteronomy 16:20": {
+   "es": {
+    "text": "La justicia, la justicia seguirás, porque vivas y heredes la tierra que Jehová tu Dios te da.",
+    "ref": "Deuteronomio 16:20",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+16%3A20&version=RVA"
+   },
+   "fr": {
+    "text": "Tu suivras ponctuellement la justice, afin que tu vives et que tu possèdes le pays que l'Éternel, ton Dieu, te donne.",
+    "ref": "Deutéronome 16:20",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+16%3A20&version=LSG"
+   },
+   "zh": {
+    "text": "你要追求至公至义，好叫你存活，承受耶和华─你神所赐你的地。",
+    "ref": "申命記16:20",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+16%3A20&version=CUVS"
+   }
+  },
+  "Deuteronomy 25:4": {
+   "es": {
+    "text": "No pondrás bozal al buey cuando trillare.",
+    "ref": "Deuteronomio 25:4",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+25%3A4&version=RVA"
+   },
+   "fr": {
+    "text": "Tu n'emmuselleras point le boeuf, quand il foulera le grain.",
+    "ref": "Deutéronome 25:4",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+25%3A4&version=LSG"
+   },
+   "zh": {
+    "text": "牛在场上踹谷的时候，不可笼住他的嘴。",
+    "ref": "申命記25:4",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+25%3A4&version=CUVS"
+   }
+  },
+  "Ecclesiastes 1:4": {
+   "es": {
+    "text": "Generación va, y generación viene: mas la tierra siempre permanece.",
+    "ref": "Eclesiastés 1:4",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A4&version=RVA"
+   },
+   "fr": {
+    "text": "Une génération s'en va, une autre vient, et la terre subsiste toujours.",
+    "ref": "Ecclésiaste 1:4",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A4&version=LSG"
+   },
+   "zh": {
+    "text": "一代过去，一代又来，地却永远长存。",
+    "ref": "傳道書1:4",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A4&version=CUVS"
+   }
+  },
+  "Ecclesiastes 3:1": {
+   "es": {
+    "text": "PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su tiempo:",
+    "ref": "Eclesiastés 3:1",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+3%3A1&version=RVA"
+   },
+   "fr": {
+    "text": "Il y a un temps pour tout, un temps pour toute chose sous les cieux:",
+    "ref": "Ecclésiaste 3:1",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+3%3A1&version=LSG"
+   },
+   "zh": {
+    "text": "凡事都有定期，天下万务都有定时。",
+    "ref": "傳道書3:1",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+3%3A1&version=CUVS"
+   }
+  },
+  "Ecclesiastes 4:6": {
+   "es": {
+    "text": "Mas vale el un puño lleno con descanso, que ambos puños llenos con trabajo y aflicción de espíritu.",
+    "ref": "Eclesiastés 4:6",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A6&version=RVA"
+   },
+   "fr": {
+    "text": "Mieux vaut une main pleine avec repos, que les deux mains pleines avec travail et poursuite du vent.",
+    "ref": "Ecclésiaste 4:6",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A6&version=LSG"
+   },
+   "zh": {
+    "text": "满了一把，得享安静，强如满了两把，劳碌捕风。",
+    "ref": "傳道書4:6",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A6&version=CUVS"
+   }
+  },
+  "Ecclesiastes 5:5": {
+   "es": {
+    "text": "Mejor es que no prometas, que no que prometas y no pagues.",
+    "ref": "Eclesiastés 5:5",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+5%3A5&version=RVA"
+   },
+   "fr": {
+    "text": "Mieux vaut pour toi ne point faire de voeu, que d'en faire un et de ne pas l'accomplir.",
+    "ref": "Ecclésiaste 5:5",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+5%3A5&version=LSG"
+   },
+   "zh": {
+    "text": "你许愿不还，不如不许。",
+    "ref": "傳道書5:5",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+5%3A5&version=CUVS"
+   }
+  },
+  "Ecclesiastes 6:9": {
+   "es": {
+    "text": "Más vale vista de ojos que deseo que pasa. Y también esto es vanidad y aflicción de espíritu.",
+    "ref": "Eclesiastés 6:9",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+6%3A9&version=RVA"
+   },
+   "fr": {
+    "text": "Ce que les yeux voient est préférable à l'agitation des désirs: c'est encore là une vanité et la poursuite du vent.",
+    "ref": "Ecclésiaste 6:9",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+6%3A9&version=LSG"
+   },
+   "zh": {
+    "text": "眼睛所看的比心里妄想的倒好。这也是虚空，也是捕风。",
+    "ref": "傳道書6:9",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+6%3A9&version=CUVS"
+   }
+  },
+  "Ecclesiastes 7:16": {
+   "es": {
+    "text": "No seas demasiado justo, ni seas sabio con exceso: ¿por qué te destruirás?",
+    "ref": "Eclesiastés 7:16",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+7%3A16&version=RVA"
+   },
+   "fr": {
+    "text": "Ne sois pas juste à l'excès, et ne te montre pas trop sage: pourquoi te détruirais-tu?",
+    "ref": "Ecclésiaste 7:16",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+7%3A16&version=LSG"
+   },
+   "zh": {
+    "text": "不要行义过分，也不要过於自逞智慧，何必自取败亡呢？",
+    "ref": "傳道書7:16",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+7%3A16&version=CUVS"
+   }
+  },
+  "Ecclesiastes 7:8": {
+   "es": {
+    "text": "Mejor es el fin del negocio que su principio: mejor es el sufrido de espíritu que el altivo de espíritu.",
+    "ref": "Eclesiastés 7:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+7%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "Mieux vaut la fin d'une chose que son commencement; mieux vaut un esprit patient qu'un esprit hautain.",
+    "ref": "Ecclésiaste 7:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+7%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "事情的终局强如事情的起头；存心忍耐的，胜过居心骄傲的。",
+    "ref": "傳道書7:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+7%3A8&version=CUVS"
+   }
+  },
+  "Ecclesiastes 9:10": {
+   "es": {
+    "text": "Todo lo que te viniere á la mano para hacer, hazlo según tus fuerzas; porque en el sepulcro, adonde tú vas, no hay obra, ni industria, ni ciencia, ni sabiduría.",
+    "ref": "Eclesiastés 9:10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+9%3A10&version=RVA"
+   },
+   "fr": {
+    "text": "Tout ce que ta main trouve à faire avec ta force, fais-le; car il n'y a ni oeuvre, ni pensée, ni science, ni sagesse, dans le séjour des morts, où tu vas.",
+    "ref": "Ecclésiaste 9:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+9%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "凡你手所当做的事要尽力去做；因为在你所必去的阴间没有工作，没有谋算，没有知识，也没有智慧。",
+    "ref": "傳道書9:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ecclesiastes+9%3A10&version=CUVS"
+   }
+  },
+  "Ephesians 4:25": {
+   "es": {
+    "text": "Por lo cual, dejada la mentira, hablad verdad cada uno con su prójimo; porque somos miembros los unos de los otros.",
+    "ref": "Efesios 4:25",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ephesians+4%3A25&version=RVA"
+   },
+   "fr": {
+    "text": "C'est pourquoi, renoncez au mensonge, et que chacun de vous parle selon la vérité à son prochain; car nous sommes membres les uns des autres.",
+    "ref": "Éphésiens 4:25",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ephesians+4%3A25&version=LSG"
+   },
+   "zh": {
+    "text": "所以你们要弃绝谎言，各人与邻舍说实话，因为我们是互相为肢体。",
+    "ref": "以弗所書4:25",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ephesians+4%3A25&version=CUVS"
+   }
+  },
+  "Ephesians 5:29": {
+   "es": {
+    "text": "Porque ninguno aborreció jamás á su propia carne, antes la sustenta y regala, como también Cristo á la iglesia;",
+    "ref": "Efesios 5:29",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A29&version=RVA"
+   },
+   "fr": {
+    "text": "Car jamais personne n'a haï sa propre chair; mais il la nourrit et en prend soin, comme Christ le fait pour l'Église,",
+    "ref": "Éphésiens 5:29",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A29&version=LSG"
+   },
+   "zh": {
+    "text": "从来没有人恨恶自己的身子，总是保养顾惜，正像基督待教会一样，",
+    "ref": "以弗所書5:29",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A29&version=CUVS"
+   }
+  },
+  "Exodus 20:12": {
+   "es": {
+    "text": "Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.",
+    "ref": "Éxodo 20:12",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A12&version=RVA"
+   },
+   "fr": {
+    "text": "Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l'Éternel, ton Dieu, te donne.",
+    "ref": "Exode 20:12",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A12&version=LSG"
+   },
+   "zh": {
+    "text": "当孝敬父母，使你的日子在耶和华─你神所赐你的地上得以长久。",
+    "ref": "出埃及記20:12",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A12&version=CUVS"
+   }
+  },
+  "Exodus 20:9-10": {
+   "es": {
+    "text": "Seis días trabajarás, y harás toda tu obra; Mas el séptimo día será reposo para Jehová tu Dios: no hagas en él obra alguna, tú, ni tu hijo, ni tu hija, ni tu siervo, ni tu criada, ni tu bestia, ni tu extranjero que está dentro de tus puertas:",
+    "ref": "Éxodo 20:9-10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A9-10&version=RVA"
+   },
+   "fr": {
+    "text": "Tu travailleras six jours, et tu feras tout ton ouvrage. Mais le septième jour est le jour du repos de l'Éternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes.",
+    "ref": "Exode 20:9-10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A9-10&version=LSG"
+   },
+   "zh": {
+    "text": "六日要劳碌做你一切的工，但第七日是向耶和华─你神当守的安息日。这一日你和你的儿女、仆婢、牲畜，并你城里寄居的客旅，无论何工都不可做；",
+    "ref": "出埃及記20:9-10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A9-10&version=CUVS"
+   }
+  },
+  "Exodus 22:22": {
+   "es": {
+    "text": "A ninguna viuda ni huérfano afligiréis.",
+    "ref": "Éxodo 22:22",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+22%3A22&version=RVA"
+   },
+   "fr": {
+    "text": "Tu n'affligeras point la veuve, ni l'orphelin.",
+    "ref": "Exode 22:22",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+22%3A22&version=LSG"
+   },
+   "zh": {
+    "text": "不可苦待寡妇和孤儿；",
+    "ref": "出埃及記22:22",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Exodus+22%3A22&version=CUVS"
+   }
+  },
+  "Galatians 6:4": {
+   "es": {
+    "text": "Así que cada uno examine su obra, y entonces tendrá gloria sólo respecto de sí mismo, y no en otro.",
+    "ref": "Gálatas 6:4",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A4&version=RVA"
+   },
+   "fr": {
+    "text": "Que chacun examine ses propres oeuvres, et alors il aura sujet de se glorifier pour lui seul, et non par rapport à autrui;",
+    "ref": "Galates 6:4",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A4&version=LSG"
+   },
+   "zh": {
+    "text": "各人应当察验自己的行为；这样，他所夸的就专在自己，不在别人了，",
+    "ref": "加拉太書6:4",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A4&version=CUVS"
+   }
+  },
+  "Galatians 6:7": {
+   "es": {
+    "text": "No os engañeis: Dios no puede ser burlado: que todo lo que el hombre sembrare, eso también segará.",
+    "ref": "Gálatas 6:7",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A7&version=RVA"
+   },
+   "fr": {
+    "text": "Ne vous y trompez pas: on ne se moque pas de Dieu. Ce qu'un homme aura semé, il le moissonnera aussi.",
+    "ref": "Galates 6:7",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A7&version=LSG"
+   },
+   "zh": {
+    "text": "不要自欺，神是轻慢不得的。人种的是甚麽，收的也是甚麽。",
+    "ref": "加拉太書6:7",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A7&version=CUVS"
+   }
+  },
+  "Genesis 2:15": {
+   "es": {
+    "text": "Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.",
+    "ref": "Génesis 2:15",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A15&version=RVA"
+   },
+   "fr": {
+    "text": "L'Éternel Dieu prit l'homme, et le plaça dans le jardin d'Éden pour le cultiver et pour le garder.",
+    "ref": "Genèse 2:15",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A15&version=LSG"
+   },
+   "zh": {
+    "text": "耶和华神将那人安置在伊甸园，使他修理，看守。",
+    "ref": "創世記2:15",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A15&version=CUVS"
+   }
+  },
+  "Hebrews 13:2": {
+   "es": {
+    "text": "No olvidéis la hospitalidad, porque por ésta algunos, sin saberlo, hospedaron ángeles.",
+    "ref": "Hebreos 13:2",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A2&version=RVA"
+   },
+   "fr": {
+    "text": "N'oubliez pas l'hospitalité; car, en l'exerçant, quelques-uns ont logé des anges, sans le savoir.",
+    "ref": "Hébreux 13:2",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A2&version=LSG"
+   },
+   "zh": {
+    "text": "不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。",
+    "ref": "希伯來書13:2",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Hebrews+13%3A2&version=CUVS"
+   }
+  },
+  "James 1:19": {
+   "es": {
+    "text": "Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:",
+    "ref": "Santiago 1:19",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A19&version=RVA"
+   },
+   "fr": {
+    "text": "Sachez-le, mes frères bien-aimés. Ainsi, que tout homme soit prompt à écouter, lent à parler, lent à se mettre en colère;",
+    "ref": "Jacques 1:19",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A19&version=LSG"
+   },
+   "zh": {
+    "text": "我亲爱的弟兄们，这是你们所知道的，但你们各人要快快的听，慢慢的说，慢慢的动怒，",
+    "ref": "雅各書1:19",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A19&version=CUVS"
+   }
+  },
+  "James 1:2-3": {
+   "es": {
+    "text": "Hermanos míos, tened por sumo gozo cuando cayereis en diversas tentaciones; Sabiendo que la prueba de vuestra fe obra paciencia.",
+    "ref": "Santiago 1:2-3",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A2-3&version=RVA"
+   },
+   "fr": {
+    "text": "Mes frères, regardez comme un sujet de joie complète les diverses épreuves auxquelles vous pouvez être exposés, sachant que l'épreuve de votre foi produit la patience.",
+    "ref": "Jacques 1:2-3",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A2-3&version=LSG"
+   },
+   "zh": {
+    "text": "我的弟兄们，你们落在百般试炼中，都要以为大喜乐；因为知道你们的信心经过试验，就生忍耐。",
+    "ref": "雅各書1:2-3",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A2-3&version=CUVS"
+   }
+  },
+  "James 1:22": {
+   "es": {
+    "text": "Mas sed hacedores de la palabra, y no tan solamente oidores, engañándoos á vosotros mismos.",
+    "ref": "Santiago 1:22",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A22&version=RVA"
+   },
+   "fr": {
+    "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements.",
+    "ref": "Jacques 1:22",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A22&version=LSG"
+   },
+   "zh": {
+    "text": "只是你们要行道，不要单单听道，自己欺哄自己。",
+    "ref": "雅各書1:22",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A22&version=CUVS"
+   }
+  },
+  "James 1:27": {
+   "es": {
+    "text": "La religión pura y sin mácula delante de Dios y Padre es esta: Visitar los huérfanos y las viudas en sus tribulaciones, y guardarse sin mancha de este mundo.",
+    "ref": "Santiago 1:27",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A27&version=RVA"
+   },
+   "fr": {
+    "text": "La religion pure et sans tache, devant Dieu notre Père, consiste à visiter les orphelins et les veuves dans leurs afflictions, et à se préserver des souillures du monde.",
+    "ref": "Jacques 1:27",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A27&version=LSG"
+   },
+   "zh": {
+    "text": "在神我们的父面前，那清洁没有玷污的虔诚，就是看顾在患难中的孤儿寡妇，并且保守自己不沾染世俗。",
+    "ref": "雅各書1:27",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A27&version=CUVS"
+   }
+  },
+  "James 1:4": {
+   "es": {
+    "text": "Mas tenga la paciencia perfecta su obra, para que seáis perfectos y cabales, sin faltar en alguna cosa.",
+    "ref": "Santiago 1:4",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A4&version=RVA"
+   },
+   "fr": {
+    "text": "Mais il faut que la patience accomplisse parfaitement son oeuvre, afin que vous soyez parfaits et accomplis, sans faillir en rien.",
+    "ref": "Jacques 1:4",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A4&version=LSG"
+   },
+   "zh": {
+    "text": "但忍耐也当成功，使你们成全、完备，毫无缺欠。",
+    "ref": "雅各書1:4",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+1%3A4&version=CUVS"
+   }
+  },
+  "James 3:5-6": {
+   "es": {
+    "text": "Así también, la lengua es un miembro pequeño, y se gloría de grandes cosas. He aquí, un pequeño fuego ­cuán grande bosque enciende! Y la lengua es un fuego, un mundo de maldad. Así la lengua está puesta entre nuestros miembros, la cual contamina todo el cuerpo, é inflama la rueda de la creación, y es inflamada del infierno.",
+    "ref": "Santiago 3:5-6",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+3%3A5-6&version=RVA"
+   },
+   "fr": {
+    "text": "De même, la langue est un petit membre, et elle se vante de grandes choses. Voici, comme un petit feu peut embraser une grande forêt. La langue aussi est un feu; c'est le monde de l'iniquité. La langue est placée parmi nos membres, souillant tout le corps, et enflammant le cours de la vie, étant elle-même enflammée par la géhenne.",
+    "ref": "Jacques 3:5-6",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=James+3%3A5-6&version=LSG"
+   },
+   "zh": {
+    "text": "这样，舌头在百体里也是最小的，却能说大话。看哪，最小的火能点着最大的树林。舌头就是火，在我们百体中，舌头是个罪恶的世界，能污秽全身，也能把生命的轮子点起来，并且是从地狱里点着的。",
+    "ref": "雅各書3:5-6",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+3%3A5-6&version=CUVS"
+   }
+  },
+  "James 4:14": {
+   "es": {
+    "text": "Y no sabéis lo que será mañana. Porque ¿qué es vuestra vida? Ciertamente es un vapor que se aparece por un poco de tiempo, y luego se desvanece.",
+    "ref": "Santiago 4:14",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+4%3A14&version=RVA"
+   },
+   "zh": {
+    "text": "其实明天如何，你们还不知道。你们的生命是甚麽呢？你们原来是一片云雾，出现少时就不见了。",
+    "ref": "雅各書4:14",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+4%3A14&version=CUVS"
+   }
+  },
+  "James 5:16": {
+   "es": {
+    "text": "Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.",
+    "ref": "Santiago 5:16",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=James+5%3A16&version=RVA"
+   },
+   "fr": {
+    "text": "Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace.",
+    "ref": "Jacques 5:16",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=James+5%3A16&version=LSG"
+   },
+   "zh": {
+    "text": "所以你们要彼此认罪，互相代求，使你们可以得医治。义人祈祷所发的力量是大有功效的。",
+    "ref": "雅各書5:16",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=James+5%3A16&version=CUVS"
+   }
+  },
+  "Job 14:1": {
+   "es": {
+    "text": "EL HOMBRE nacido de mujer, Corto de días, y harto de sinsabores:",
+    "ref": "Job 14:1",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Job+14%3A1&version=RVA"
+   },
+   "fr": {
+    "text": "L'homme né de la femme! Sa vie est courte, sans cesse agitée.",
+    "ref": "Job 14:1",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Job+14%3A1&version=LSG"
+   },
+   "zh": {
+    "text": "人为妇人所生，日子短少，多有患难；",
+    "ref": "約伯記14:1",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Job+14%3A1&version=CUVS"
+   }
+  },
+  "Job 5:7": {
+   "es": {
+    "text": "Empero como las centellas se levantan para volar por el aire, Así el hombre nace para la aflicción.",
+    "ref": "Job 5:7",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Job+5%3A7&version=RVA"
+   },
+   "fr": {
+    "text": "L'homme naît pour souffrir, Comme l'étincelle pour voler.",
+    "ref": "Job 5:7",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Job+5%3A7&version=LSG"
+   },
+   "zh": {
+    "text": "人生在世必遇患难，如同火星飞腾。",
+    "ref": "約伯記5:7",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Job+5%3A7&version=CUVS"
+   }
+  },
+  "Job 8:7": {
+   "es": {
+    "text": "Y tu principio habrá sido pequeño, Y tu postrimería acrecerá en gran manera.",
+    "ref": "Job 8:7",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Job+8%3A7&version=RVA"
+   },
+   "fr": {
+    "text": "Ton ancienne prospérité semblera peu de chose, Celle qui t'est réservée sera bien plus grande.",
+    "ref": "Job 8:7",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Job+8%3A7&version=LSG"
+   },
+   "zh": {
+    "text": "你起初虽然微小，终久必甚发达。",
+    "ref": "約伯記8:7",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Job+8%3A7&version=CUVS"
+   }
+  },
+  "John 16:33": {
+   "es": {
+    "text": "Estas cosas os he hablado, para que en mí tengáis paz. En el mundo tendréis aflicción: mas confiad, yo he vencido al mundo.",
+    "ref": "Juan 16:33",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=John+16%3A33&version=RVA"
+   },
+   "fr": {
+    "text": "Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde; mais prenez courage, j'ai vaincu le monde.",
+    "ref": "Jean 16:33",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=John+16%3A33&version=LSG"
+   },
+   "zh": {
+    "text": "我将这些事告诉你们，是要叫你们在我里面有平安。在世上，你们有苦难；但你们可以放心，我已经胜了世界。",
+    "ref": "約翰福音16:33",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=John+16%3A33&version=CUVS"
+   }
+  },
+  "Joshua 1:9": {
+   "es": {
+    "text": "Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.",
+    "ref": "Josué 1:9",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9&version=RVA"
+   },
+   "fr": {
+    "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Éternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+    "ref": "Josué 1:9",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9&version=LSG"
+   },
+   "zh": {
+    "text": "我岂没有吩咐你麽？你当刚强壮胆！不要惧怕，也不要惊惶；因为你无论往那里去，耶和华─你的神必与你同在。",
+    "ref": "約書亞記1:9",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Joshua+1%3A9&version=CUVS"
+   }
+  },
+  "Leviticus 19:16": {
+   "es": {
+    "text": "No andarás chismeando en tus pueblos. No te pondrás contra la sangre de tu prójimo: Yo Jehová.",
+    "ref": "Levítico 19:16",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A16&version=RVA"
+   },
+   "fr": {
+    "text": "Tu ne répandras point de calomnies parmi ton peuple. Tu ne t'élèveras point contre le sang de ton prochain. Je suis l'Éternel.",
+    "ref": "Lévitique 19:16",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A16&version=LSG"
+   },
+   "zh": {
+    "text": "不可在民中往来搬弄是非，也不可与邻舍为敌，置之於死（原文作流他的血）。我是耶和华。",
+    "ref": "利未記19:16",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A16&version=CUVS"
+   }
+  },
+  "Leviticus 19:18": {
+   "es": {
+    "text": "No te vengarás, ni guardarás rencor á los hijos de tu pueblo: mas amarás á tu prójimo como á ti mismo: Yo Jehová.",
+    "ref": "Levítico 19:18",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A18&version=RVA"
+   },
+   "fr": {
+    "text": "Tu ne te vengeras point, et tu ne garderas point de rancune contre les enfants de ton peuple. Tu aimeras ton prochain comme toi-même. Je suis l'Éternel.",
+    "ref": "Lévitique 19:18",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A18&version=LSG"
+   },
+   "zh": {
+    "text": "不可报仇，也不可埋怨你本国的子民，却要爱人如己。我是耶和华。",
+    "ref": "利未記19:18",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A18&version=CUVS"
+   }
+  },
+  "Leviticus 19:32": {
+   "es": {
+    "text": "Delante de las canas te levantarás, y honrarás el rostro del anciano, y de tu Dios tendrás temor: Yo Jehová.",
+    "ref": "Levítico 19:32",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A32&version=RVA"
+   },
+   "fr": {
+    "text": "Tu te lèveras devant les cheveux blancs, et tu honoreras la personne du vieillard. Tu craindras ton Dieu. Je suis l'Éternel.",
+    "ref": "Lévitique 19:32",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A32&version=LSG"
+   },
+   "zh": {
+    "text": "在白发的人面前，你要站起来；也要尊敬老人，又要敬畏你的神。我是耶和华。",
+    "ref": "利未記19:32",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A32&version=CUVS"
+   }
+  },
+  "Leviticus 19:34": {
+   "es": {
+    "text": "Como á un natural de vosotros tendréis al extranjero que peregrinare entre vosotros; y ámalo como á ti mismo; porque peregrinos fuisteis en la tierra de Egipto: Yo Jehová vuestro Dios.",
+    "ref": "Levítico 19:34",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A34&version=RVA"
+   },
+   "fr": {
+    "text": "Vous traiterez l'étranger en séjour parmi vous comme un indigène du milieu de vous; vous l'aimerez comme vous-mêmes, car vous avez été étrangers dans le pays d'Égypte. Je suis l'Éternel, votre Dieu.",
+    "ref": "Lévitique 19:34",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A34&version=LSG"
+   },
+   "zh": {
+    "text": "和你们同居的外人，你们要看他如本地人一样，并要爱他如己，因为你们在埃及地也作过寄居的。我是耶和华─你们的神。",
+    "ref": "利未記19:34",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A34&version=CUVS"
+   }
+  },
+  "Leviticus 19:35-36": {
+   "es": {
+    "text": "No hagáis agravio en juicio, en medida de tierra, ni en peso, ni en otra medida. Balanzas justas, pesas justas, epha justo, é hin justo tendréis: Yo Jehová vuestro Dios, que os saqué de la tierra de Egipto.",
+    "ref": "Levítico 19:35-36",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A35-36&version=RVA"
+   },
+   "fr": {
+    "text": "Vous ne commettrez point d'iniquité ni dans les jugements, ni dans les mesures de dimension, ni dans les poids, ni dans les mesures de capacité. Vous aurez des balances justes, des poids justes, des épha justes et des hin justes. Je suis l'Éternel, votre Dieu, qui vous ai fait sortir du pays d'Égypte.",
+    "ref": "Lévitique 19:35-36",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A35-36&version=LSG"
+   },
+   "zh": {
+    "text": "你们施行审判，不可行不义；在尺、秤、升、斗上也是如此。要用公道天平、公道法码、公道升斗、公道秤。我是耶和华─你们的神，曾把你们从埃及地领出来的。",
+    "ref": "利未記19:35-36",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Leviticus+19%3A35-36&version=CUVS"
+   }
+  },
+  "Luke 10:41-42": {
+   "es": {
+    "text": "Pero respondiendo Jesús, le dijo: Marta, Marta, cuidadosa estás, y con las muchas cosas estás turbada: Empero una cosa es necesaria; y María escogió la buena parte, la cual no le será quitada.",
+    "ref": "Lucas 10:41-42",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+10%3A41-42&version=RVA"
+   },
+   "fr": {
+    "text": "Le Seigneur lui répondit: Marthe, Marthe, tu t'inquiètes et tu t'agites pour beaucoup de choses. Une seule chose est nécessaire. Marie a choisi la bonne part, qui ne lui sera point ôtée.",
+    "ref": "Luc 10:41-42",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+10%3A41-42&version=LSG"
+   },
+   "zh": {
+    "text": "耶稣回答说：马大！马大！你为许多的事思虑烦扰，但是不可少的只有一件；马利亚已经选择那上好的福分，是不能夺去的。",
+    "ref": "路加福音10:41-42",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+10%3A41-42&version=CUVS"
+   }
+  },
+  "Luke 12:15": {
+   "es": {
+    "text": "Y díjoles: Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee.",
+    "ref": "Lucas 12:15",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+12%3A15&version=RVA"
+   },
+   "fr": {
+    "text": "Puis il leur dit: Gardez-vous avec soin de toute avarice; car la vie d'un homme ne dépend pas de ses biens, fût-il dans l'abondance.",
+    "ref": "Luc 12:15",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+12%3A15&version=LSG"
+   },
+   "zh": {
+    "text": "於是对众人说：你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富。",
+    "ref": "路加福音12:15",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+12%3A15&version=CUVS"
+   }
+  },
+  "Luke 16:10": {
+   "es": {
+    "text": "El que es fiel en lo muy poco, también en lo más es fiel: y el que en lo muy poco es injusto, también en lo más es injusto.",
+    "ref": "Lucas 16:10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+16%3A10&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui est fidèle dans les moindres choses l'est aussi dans les grandes, et celui qui est injuste dans les moindres choses l'est aussi dans les grandes.",
+    "ref": "Luc 16:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+16%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "人在最小的事上忠心，在大事上也忠心；在最小的事上不义，在大事上也不义。",
+    "ref": "路加福音16:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+16%3A10&version=CUVS"
+   }
+  },
+  "Luke 6:31": {
+   "es": {
+    "text": "Y como queréis que os hagan los hombres, así hacedles también vosotros:",
+    "ref": "Lucas 6:31",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+6%3A31&version=RVA"
+   },
+   "fr": {
+    "text": "Ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux.",
+    "ref": "Luc 6:31",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+6%3A31&version=LSG"
+   },
+   "zh": {
+    "text": "你们愿意人怎样待你们，你们也要怎样待人。",
+    "ref": "路加福音6:31",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+6%3A31&version=CUVS"
+   }
+  },
+  "Luke 6:36": {
+   "es": {
+    "text": "Sed pues misericordiosos, como también vuestro Padre es misericordioso.",
+    "ref": "Lucas 6:36",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+6%3A36&version=RVA"
+   },
+   "fr": {
+    "text": "Soyez donc miséricordieux, comme votre Père est miséricordieux.",
+    "ref": "Luc 6:36",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+6%3A36&version=LSG"
+   },
+   "zh": {
+    "text": "你们要慈悲，像你们的父慈悲一样。",
+    "ref": "路加福音6:36",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Luke+6%3A36&version=CUVS"
+   }
+  },
+  "Matthew 13:12": {
+   "es": {
+    "text": "Porque á cualquiera que tiene, se le dará, y tendrá más; pero al que no tiene, aun lo que tiene le será quitado.",
+    "ref": "Mateo 13:12",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A12&version=RVA"
+   },
+   "fr": {
+    "text": "Car on donnera à celui qui a, et il sera dans l'abondance, mais à celui qui n'a pas on ôtera même ce qu'il a.",
+    "ref": "Matthieu 13:12",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A12&version=LSG"
+   },
+   "zh": {
+    "text": "凡有的，还要加给他，叫他有馀；凡没有的，连他所有的，也要夺去。",
+    "ref": "馬太福音13:12",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+13%3A12&version=CUVS"
+   }
+  },
+  "Matthew 16:26": {
+   "es": {
+    "text": "Porque ¿de qué aprovecha al hombre, si granjeare todo el mundo, y perdiere su alma? O ¿qué recompensa dará el hombre por su alma?",
+    "ref": "Mateo 16:26",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+16%3A26&version=RVA"
+   },
+   "fr": {
+    "text": "Et que servirait-il à un homme de gagner tout le monde, s'il perdait son âme? ou, que donnerait un homme en échange de son âme?",
+    "ref": "Matthieu 16:26",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+16%3A26&version=LSG"
+   },
+   "zh": {
+    "text": "人若赚得全世界，赔上自己的生命，有甚麽益处呢？人还能拿甚麽换生命呢？",
+    "ref": "馬太福音16:26",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+16%3A26&version=CUVS"
+   }
+  },
+  "Matthew 18:22": {
+   "es": {
+    "text": "Jesús le dice: No te digo hasta siete, mas aun hasta setenta veces siete.",
+    "ref": "Mateo 18:22",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+18%3A22&version=RVA"
+   },
+   "fr": {
+    "text": "Jésus lui dit: Je ne te dis pas jusqu'à sept fois, mais jusqu'à septante fois sept fois.",
+    "ref": "Matthieu 18:22",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+18%3A22&version=LSG"
+   },
+   "zh": {
+    "text": "耶稣说：我对你说，不是到七次，乃是到七十个七次。",
+    "ref": "馬太福音18:22",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+18%3A22&version=CUVS"
+   }
+  },
+  "Matthew 23:12": {
+   "es": {
+    "text": "Porque el que se ensalzare, será humillado; y el que se humillare, será ensalzado.",
+    "ref": "Mateo 23:12",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+23%3A12&version=RVA"
+   },
+   "fr": {
+    "text": "Quiconque s'élèvera sera abaissé, et quiconque s'abaissera sera élevé.",
+    "ref": "Matthieu 23:12",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+23%3A12&version=LSG"
+   },
+   "zh": {
+    "text": "凡自高的，必降为卑；自卑的，必升为高。",
+    "ref": "馬太福音23:12",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+23%3A12&version=CUVS"
+   }
+  },
+  "Matthew 25:29": {
+   "es": {
+    "text": "Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado.",
+    "ref": "Mateo 25:29",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+25%3A29&version=RVA"
+   },
+   "fr": {
+    "text": "Car on donnera à celui qui a, et il sera dans l'abondance, mais à celui qui n'a pas on ôtera même ce qu'il a.",
+    "ref": "Matthieu 25:29",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+25%3A29&version=LSG"
+   },
+   "zh": {
+    "text": "因为凡有的，还要加给他，叫他有馀；没有的，连他所有的也要夺过来。",
+    "ref": "馬太福音25:29",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+25%3A29&version=CUVS"
+   }
+  },
+  "Matthew 5:37": {
+   "es": {
+    "text": "Mas sea vuestro hablar: Sí, sí; No, no; porque lo que es más de esto, de mal procede.",
+    "ref": "Mateo 5:37",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A37&version=RVA"
+   },
+   "fr": {
+    "text": "Que votre parole soit oui, oui, non, non; ce qu'on y ajoute vient du malin.",
+    "ref": "Matthieu 5:37",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A37&version=LSG"
+   },
+   "zh": {
+    "text": "你们的话，是，就说是；不是，就说不是；若再多说，就是出於那恶者（或作：就是从恶里出来的）。",
+    "ref": "馬太福音5:37",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A37&version=CUVS"
+   }
+  },
+  "Matthew 5:44": {
+   "es": {
+    "text": "Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;",
+    "ref": "Mateo 5:44",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A44&version=RVA"
+   },
+   "fr": {
+    "text": "Mais moi, je vous dis: Aimez vos ennemis, bénissez ceux qui vous maudissent, faites du bien à ceux qui vous haïssent, et priez pour ceux qui vous maltraitent et qui vous persécutent,",
+    "ref": "Matthieu 5:44",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A44&version=LSG"
+   },
+   "zh": {
+    "text": "只是我告诉你们，要爱你们的仇敌，为那逼迫你们的祷告。",
+    "ref": "馬太福音5:44",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A44&version=CUVS"
+   }
+  },
+  "Matthew 5:9": {
+   "es": {
+    "text": "Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.",
+    "ref": "Mateo 5:9",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A9&version=RVA"
+   },
+   "fr": {
+    "text": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu!",
+    "ref": "Matthieu 5:9",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A9&version=LSG"
+   },
+   "zh": {
+    "text": "使人和睦的人有福了！因为他们必称为神的儿子。",
+    "ref": "馬太福音5:9",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A9&version=CUVS"
+   }
+  },
+  "Matthew 6:19-21": {
+   "fr": {
+    "text": "Ne vous amassez pas des trésors sur la terre, où la teigne et la rouille détruisent, et où les voleurs percent et dérobent; mais amassez-vous des trésors dans le ciel, où la teigne et la rouille ne détruisent point, et où les voleurs ne percent ni ne dérobent. Car là où est ton trésor, là aussi sera ton coeur.",
+    "ref": "Matthieu 6:19-21",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A19-21&version=LSG"
+   },
+   "zh": {
+    "text": "不要为自己积?财宝在地上；地上有虫子咬，能?坏，也有贼挖窟窿来偷。只要积?财宝在天上；天上没有虫子咬，不能?坏，也没有贼挖窟窿来偷。因为你的财宝在那里，你的心也在那里。",
+    "ref": "馬太福音6:19-21",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A19-21&version=CUVS"
+   }
+  },
+  "Matthew 6:34": {
+   "es": {
+    "text": "Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.",
+    "ref": "Mateo 6:34",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A34&version=RVA"
+   },
+   "fr": {
+    "text": "Ne vous inquiétez donc pas du lendemain; car le lendemain aura soin de lui-même. A chaque jour suffit sa peine.",
+    "ref": "Matthieu 6:34",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A34&version=LSG"
+   },
+   "zh": {
+    "text": "所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了。",
+    "ref": "馬太福音6:34",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A34&version=CUVS"
+   }
+  },
+  "Matthew 7:12": {
+   "es": {
+    "text": "Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.",
+    "ref": "Mateo 7:12",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=RVA"
+   },
+   "fr": {
+    "text": "Tout ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux, car c'est la loi et les prophètes.",
+    "ref": "Matthieu 7:12",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=LSG"
+   },
+   "zh": {
+    "text": "所以，无论何事，你们愿意人怎样待你们，你们也要怎样待人，因为这就是律法和先知的道理。",
+    "ref": "馬太福音7:12",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=CUVS"
+   }
+  },
+  "Matthew 7:20": {
+   "es": {
+    "text": "Así que, por sus frutos los conoceréis.",
+    "ref": "Mateo 7:20",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A20&version=RVA"
+   },
+   "fr": {
+    "text": "C'est donc à leurs fruits que vous les reconnaîtrez.",
+    "ref": "Matthieu 7:20",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A20&version=LSG"
+   },
+   "zh": {
+    "text": "所以，凭着他们的果子就可以认出他们来。",
+    "ref": "馬太福音7:20",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A20&version=CUVS"
+   }
+  },
+  "Matthew 7:3": {
+   "es": {
+    "text": "Y ¿por qué miras la mota que está en el ojo de tu hermano, y no echas de ver la viga que está en tu ojo?",
+    "ref": "Mateo 7:3",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A3&version=RVA"
+   },
+   "fr": {
+    "text": "Pourquoi vois-tu la paille qui est dans l'oeil de ton frère, et n'aperçois-tu pas la poutre qui est dans ton oeil?",
+    "ref": "Matthieu 7:3",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A3&version=LSG"
+   },
+   "zh": {
+    "text": "为甚麽看见你弟兄眼中有刺，却不想自己眼中有梁木呢？",
+    "ref": "馬太福音7:3",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A3&version=CUVS"
+   }
+  },
+  "Micah 6:8": {
+   "es": {
+    "text": "Oh hombre, él te ha declarado qué sea lo bueno, y qué pida de ti Jehová: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.",
+    "ref": "Miqueas 6:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Micah+6%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "On t'a fait connaître, ô homme, ce qui est bien; Et ce que l'Éternel demande de toi, C'est que tu pratiques la justice, Que tu aimes la miséricorde, Et que tu marches humblement avec ton Dieu.",
+    "ref": "Michée 6:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Micah+6%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "世人哪，耶和华已指示你何为善。他向你所要的是甚麽呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行。",
+    "ref": "彌迦書6:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Micah+6%3A8&version=CUVS"
+   }
+  },
+  "Micah 7:8": {
+   "es": {
+    "text": "Tú, enemiga mía, no te huelgues de mí: porque aunque caí, he de levantarme; aunque more en tinieblas, Jehová será mi luz.",
+    "ref": "Miqueas 7:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Micah+7%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "Ne te réjouis pas à mon sujet, mon ennemie! Car si je suis tombée, je me relèverai; Si je suis assise dans les ténèbres, L'Éternel sera ma lumière.",
+    "ref": "Michée 7:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Micah+7%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "我的仇敌啊，不要向我夸耀。我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光。",
+    "ref": "彌迦書7:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Micah+7%3A8&version=CUVS"
+   }
+  },
+  "Philippians 4:11": {
+   "es": {
+    "text": "No lo digo en razón de indigencia, pues he aprendido á contentarme con lo que tengo.",
+    "ref": "Filipenses 4:11",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A11&version=RVA"
+   },
+   "fr": {
+    "text": "Ce n'est pas en vue de mes besoins que je dis cela, car j'ai appris à être content de l'état où je me trouve.",
+    "ref": "Philippiens 4:11",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A11&version=LSG"
+   },
+   "zh": {
+    "text": "我并不是因缺乏说这话；我无论在甚麽景况都可以知足，这是我已经学会了。",
+    "ref": "腓立比書4:11",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A11&version=CUVS"
+   }
+  },
+  "Philippians 4:6-7": {
+   "es": {
+    "text": "Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias. Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.",
+    "ref": "Filipenses 4:6-7",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A6-7&version=RVA"
+   },
+   "fr": {
+    "text": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces. Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus Christ.",
+    "ref": "Philippiens 4:6-7",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A6-7&version=LSG"
+   },
+   "zh": {
+    "text": "应当一无?虑，只要凡事藉着祷告、祈求，和感谢，将你们所要的告诉神。神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念。",
+    "ref": "腓立比書4:6-7",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A6-7&version=CUVS"
+   }
+  },
+  "Philippians 4:8": {
+   "es": {
+    "text": "Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si alguna alabanza, en esto pensad.",
+    "ref": "Filipenses 4:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées.",
+    "ref": "Philippiens 4:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "弟兄们，我还有未尽的话：凡是真实的、可敬的、公义的、清洁的、可爱的、有美名的，若有甚麽德行，若有甚麽称赞，这些事你们都要思念。",
+    "ref": "腓立比書4:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A8&version=CUVS"
+   }
+  },
+  "Proverbs 10:19": {
+   "es": {
+    "text": "En las muchas palabras no falta pecado: Mas el que refrena sus labios es prudente.",
+    "ref": "Proverbios 10:19",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+10%3A19&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui parle beaucoup ne manque pas de pécher, Mais celui qui retient ses lèvres est un homme prudent.",
+    "ref": "Proverbes 10:19",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+10%3A19&version=LSG"
+   },
+   "zh": {
+    "text": "多言多语难免有过；禁止嘴唇是有智慧。",
+    "ref": "箴言10:19",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+10%3A19&version=CUVS"
+   }
+  },
+  "Proverbs 11:1": {
+   "es": {
+    "text": "EL peso falso abominación es á Jehová: Mas la pesa cabal le agrada.",
+    "ref": "Proverbios 11:1",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A1&version=RVA"
+   },
+   "fr": {
+    "text": "La balance fausse est en horreur à l'Éternel, Mais le poids juste lui est agréable.",
+    "ref": "Proverbes 11:1",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A1&version=LSG"
+   },
+   "zh": {
+    "text": "诡诈的天平为耶和华所憎恶；公平的法码为他所喜悦。",
+    "ref": "箴言11:1",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A1&version=CUVS"
+   }
+  },
+  "Proverbs 11:14": {
+   "es": {
+    "text": "Cuando faltaren las industrias, caerá el pueblo: Mas en la multitud de consejeros hay salud.",
+    "ref": "Proverbios 11:14",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A14&version=RVA"
+   },
+   "fr": {
+    "text": "Quand la prudence fait défaut, le peuple tombe; Et le salut est dans le grand nombre des conseillers.",
+    "ref": "Proverbes 11:14",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A14&version=LSG"
+   },
+   "zh": {
+    "text": "无智谋，民就败落；谋士多，人便安居。",
+    "ref": "箴言11:14",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A14&version=CUVS"
+   }
+  },
+  "Proverbs 11:25": {
+   "es": {
+    "text": "El alma liberal será engordada: Y el que saciare, él también será saciado.",
+    "ref": "Proverbios 11:25",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A25&version=RVA"
+   },
+   "fr": {
+    "text": "L'âme bienfaisante sera rassasiée, Et celui qui arrose sera lui-même arrosé.",
+    "ref": "Proverbes 11:25",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A25&version=LSG"
+   },
+   "zh": {
+    "text": "好施舍的，必得丰裕；滋润人的，必得滋润。",
+    "ref": "箴言11:25",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+11%3A25&version=CUVS"
+   }
+  },
+  "Proverbs 12:10": {
+   "es": {
+    "text": "El justo atiende á la vida de su bestia: Mas las entrañas de los impíos son crueles.",
+    "ref": "Proverbios 12:10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A10&version=RVA"
+   },
+   "fr": {
+    "text": "Le juste prend soin de son bétail, Mais les entrailles des méchants sont cruelles.",
+    "ref": "Proverbes 12:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "义人顾惜他牲畜的命；恶人的怜悯也是残忍。",
+    "ref": "箴言12:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A10&version=CUVS"
+   }
+  },
+  "Proverbs 12:15": {
+   "es": {
+    "text": "El camino del necio es derecho en su opinión: Mas el que obedece al consejo es sabio.",
+    "ref": "Proverbios 12:15",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A15&version=RVA"
+   },
+   "fr": {
+    "text": "La voie de l'insensé est droite à ses yeux, Mais celui qui écoute les conseils est sage.",
+    "ref": "Proverbes 12:15",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A15&version=LSG"
+   },
+   "zh": {
+    "text": "愚妄人所行的，在自己眼中看为正直；惟智慧人肯听人的劝教。",
+    "ref": "箴言12:15",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A15&version=CUVS"
+   }
+  },
+  "Proverbs 12:22": {
+   "es": {
+    "text": "Los labios mentirosos son abominación á Jehová: Mas los obradores de verdad su contentamiento.",
+    "ref": "Proverbios 12:22",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A22&version=RVA"
+   },
+   "fr": {
+    "text": "Les lèvres fausses sont en horreur à l'Éternel, Mais ceux qui agissent avec vérité lui sont agréables.",
+    "ref": "Proverbes 12:22",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A22&version=LSG"
+   },
+   "zh": {
+    "text": "说谎言的嘴为耶和华所憎恶；行事诚实的，为他所喜悦。",
+    "ref": "箴言12:22",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+12%3A22&version=CUVS"
+   }
+  },
+  "Proverbs 13:12": {
+   "es": {
+    "text": "La esperanza que se prolonga, es tormento del corazón: Mas árbol de vida es el deseo cumplido.",
+    "ref": "Proverbios 13:12",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A12&version=RVA"
+   },
+   "fr": {
+    "text": "Un espoir différé rend le coeur malade, Mais un désir accompli est un arbre de vie.",
+    "ref": "Proverbes 13:12",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A12&version=LSG"
+   },
+   "zh": {
+    "text": "所盼望的迟延未得，令人心忧；所愿意的临到，却是生命树。",
+    "ref": "箴言13:12",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A12&version=CUVS"
+   }
+  },
+  "Proverbs 13:20": {
+   "es": {
+    "text": "El que anda con los sabios, sabio será; Mas el que se allega á los necios, será quebrantado.",
+    "ref": "Proverbios 13:20",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A20&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui fréquente les sages devient sage, Mais celui qui se plaît avec les insensés s'en trouve mal.",
+    "ref": "Proverbes 13:20",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A20&version=LSG"
+   },
+   "zh": {
+    "text": "与智慧人同行的，必得智慧；和愚昧人作伴的，必受亏损。",
+    "ref": "箴言13:20",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+13%3A20&version=CUVS"
+   }
+  },
+  "Proverbs 14:8": {
+   "es": {
+    "text": "La ciencia del cuerdo es entender su camino: Mas la indiscreción de los necios es engaño.",
+    "ref": "Proverbios 14:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+14%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "La sagesse de l'homme prudent, c'est l'intelligence de sa voie; La folie des insensés, c'est la tromperie.",
+    "ref": "Proverbes 14:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+14%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "通达人的智慧在乎明白己道；愚昧人的愚妄乃是诡诈（或译：自叹）。",
+    "ref": "箴言14:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+14%3A8&version=CUVS"
+   }
+  },
+  "Proverbs 15:22": {
+   "es": {
+    "text": "Los pensamientos son frustrados donde no hay consejo; Mas en la multitud de consejeros se afirman.",
+    "ref": "Proverbios 15:22",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+15%3A22&version=RVA"
+   },
+   "fr": {
+    "text": "Les projets échouent, faute d'une assemblée qui délibère; Mais ils réussissent quand il y a de nombreux conseillers.",
+    "ref": "Proverbes 15:22",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+15%3A22&version=LSG"
+   },
+   "zh": {
+    "text": "不先商议，所谋无效；谋士众多，所谋乃成。",
+    "ref": "箴言15:22",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+15%3A22&version=CUVS"
+   }
+  },
+  "Proverbs 16:16": {
+   "es": {
+    "text": "Mejor es adquirir sabiduría que oro preciado; Y adquirir inteligencia vale más que la plata.",
+    "ref": "Proverbios 16:16",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A16&version=RVA"
+   },
+   "fr": {
+    "text": "Combien acquérir la sagesse vaut mieux que l'or! Combien acquérir l'intelligence est préférable à l'argent!",
+    "ref": "Proverbes 16:16",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A16&version=LSG"
+   },
+   "zh": {
+    "text": "得智慧胜似得金子；选聪明强如选银子。",
+    "ref": "箴言16:16",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A16&version=CUVS"
+   }
+  },
+  "Proverbs 16:18": {
+   "es": {
+    "text": "Antes del quebrantamiento es la soberbia; Y antes de la caída la altivez de espíritu.",
+    "ref": "Proverbios 16:18",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A18&version=RVA"
+   },
+   "fr": {
+    "text": "L'arrogance précède la ruine, Et l'orgueil précède la chute.",
+    "ref": "Proverbes 16:18",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A18&version=LSG"
+   },
+   "zh": {
+    "text": "骄傲在败坏以先；狂心在跌倒之前。",
+    "ref": "箴言16:18",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A18&version=CUVS"
+   }
+  },
+  "Proverbs 16:28": {
+   "es": {
+    "text": "El hombre perverso levanta contienda; Y el chismoso aparta los mejores amigos.",
+    "ref": "Proverbios 16:28",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A28&version=RVA"
+   },
+   "fr": {
+    "text": "L'homme pervers excite des querelles, Et le rapporteur divise les amis.",
+    "ref": "Proverbes 16:28",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A28&version=LSG"
+   },
+   "zh": {
+    "text": "乖僻人播散纷争；传舌的，离间密友。",
+    "ref": "箴言16:28",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A28&version=CUVS"
+   }
+  },
+  "Proverbs 16:32": {
+   "es": {
+    "text": "Mejor es el que tarde se aira que el fuerte; Y el que se enseñorea de su espíritu, que el que toma una ciudad.",
+    "ref": "Proverbios 16:32",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A32&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui est lent à la colère vaut mieux qu'un héros, Et celui qui est maître de lui-même, que celui qui prend des villes.",
+    "ref": "Proverbes 16:32",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A32&version=LSG"
+   },
+   "zh": {
+    "text": "不轻易发怒的，胜过勇士；治服己心的，强如取城。",
+    "ref": "箴言16:32",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+16%3A32&version=CUVS"
+   }
+  },
+  "Proverbs 17:22": {
+   "es": {
+    "text": "El corazón alegre produce buena disposición: Mas el espíritu triste seca los huesos.",
+    "ref": "Proverbios 17:22",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+17%3A22&version=RVA"
+   },
+   "fr": {
+    "text": "Un coeur joyeux est un bon remède, Mais un esprit abattu dessèche les os.",
+    "ref": "Proverbes 17:22",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+17%3A22&version=LSG"
+   },
+   "zh": {
+    "text": "喜乐的心乃是良药；忧伤的灵使骨枯乾。",
+    "ref": "箴言17:22",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+17%3A22&version=CUVS"
+   }
+  },
+  "Proverbs 18:13": {
+   "es": {
+    "text": "El que responde palabra antes de oir, Le es fatuidad y oprobio.",
+    "ref": "Proverbios 18:13",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+18%3A13&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui répond avant d'avoir écouté Fait un acte de folie et s'attire la confusion.",
+    "ref": "Proverbes 18:13",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+18%3A13&version=LSG"
+   },
+   "zh": {
+    "text": "未曾听完先回答的，便是他的愚昧和羞辱。",
+    "ref": "箴言18:13",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+18%3A13&version=CUVS"
+   }
+  },
+  "Proverbs 18:21": {
+   "es": {
+    "text": "La muerte y la vida están en poder de la lengua; Y el que la ama comerá de sus frutos.",
+    "ref": "Proverbios 18:21",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+18%3A21&version=RVA"
+   },
+   "fr": {
+    "text": "La mort et la vie sont au pouvoir de la langue; Quiconque l'aime en mangera les fruits.",
+    "ref": "Proverbes 18:21",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+18%3A21&version=LSG"
+   },
+   "zh": {
+    "text": "生死在舌头的权下，喜爱他的，必吃他所结的果子。",
+    "ref": "箴言18:21",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+18%3A21&version=CUVS"
+   }
+  },
+  "Proverbs 19:11": {
+   "es": {
+    "text": "La cordura del hombre detiene su furor; Y su honra es disimular la ofensa.",
+    "ref": "Proverbios 19:11",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+19%3A11&version=RVA"
+   },
+   "fr": {
+    "text": "L'homme qui a de la sagesse est lent à la colère, Et il met sa gloire à oublier les offenses.",
+    "ref": "Proverbes 19:11",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+19%3A11&version=LSG"
+   },
+   "zh": {
+    "text": "人有见识就不轻易发怒；宽恕人的过失便是自己的荣耀。",
+    "ref": "箴言19:11",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+19%3A11&version=CUVS"
+   }
+  },
+  "Proverbs 1:5": {
+   "es": {
+    "text": "Oirá el sabio, y aumentará el saber; Y el entendido adquirirá consejo;",
+    "ref": "Proverbios 1:5",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A5&version=RVA"
+   },
+   "fr": {
+    "text": "Que le sage écoute, et il augmentera son savoir, Et celui qui est intelligent acquerra de l'habileté,",
+    "ref": "Proverbes 1:5",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A5&version=LSG"
+   },
+   "zh": {
+    "text": "使智慧人听见，增长学问，使聪明人得着智谋",
+    "ref": "箴言1:5",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+1%3A5&version=CUVS"
+   }
+  },
+  "Proverbs 20:13": {
+   "es": {
+    "text": "No ames el sueño, porque no te empobrezcas; Abre tus ojos, y te hartarás de pan.",
+    "ref": "Proverbios 20:13",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+20%3A13&version=RVA"
+   },
+   "fr": {
+    "text": "N'aime pas le sommeil, de peur que tu ne deviennes pauvre; Ouvre les yeux, tu seras rassasié de pain.",
+    "ref": "Proverbes 20:13",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+20%3A13&version=LSG"
+   },
+   "zh": {
+    "text": "不要贪睡，免致贫穷；眼要睁开，你就吃饱。",
+    "ref": "箴言20:13",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+20%3A13&version=CUVS"
+   }
+  },
+  "Proverbs 21:23": {
+   "es": {
+    "text": "El que guarda su boca y su lengua, Su alma guarda de angustias.",
+    "ref": "Proverbios 21:23",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+21%3A23&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui veille sur sa bouche et sur sa langue Préserve son âme des angoisses.",
+    "ref": "Proverbes 21:23",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+21%3A23&version=LSG"
+   },
+   "zh": {
+    "text": "谨守口与舌的，就保守自己免受灾难。",
+    "ref": "箴言21:23",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+21%3A23&version=CUVS"
+   }
+  },
+  "Proverbs 22:29": {
+   "es": {
+    "text": "¿Has visto hombre solícito en su obra? delante de los reyes estará; No estará delante de los de baja suerte.",
+    "ref": "Proverbios 22:29",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A29&version=RVA"
+   },
+   "fr": {
+    "text": "Si tu vois un homme habile dans son ouvrage, Il se tient auprès des rois; Il ne se tient pas auprès des gens obscurs.",
+    "ref": "Proverbes 22:29",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A29&version=LSG"
+   },
+   "zh": {
+    "text": "你看见办事殷勤的人麽？他必站在君王面前，必不站在下贱人面前。",
+    "ref": "箴言22:29",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A29&version=CUVS"
+   }
+  },
+  "Proverbs 22:7": {
+   "es": {
+    "text": "El rico se enseñoreará de los pobres; Y el que toma prestado, siervo es del que empresta.",
+    "ref": "Proverbios 22:7",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A7&version=RVA"
+   },
+   "fr": {
+    "text": "Le riche domine sur les pauvres, Et celui qui emprunte est l'esclave de celui qui prête.",
+    "ref": "Proverbes 22:7",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A7&version=LSG"
+   },
+   "zh": {
+    "text": "富户管辖穷人；欠债的是债主的仆人。",
+    "ref": "箴言22:7",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A7&version=CUVS"
+   }
+  },
+  "Proverbs 22:8": {
+   "es": {
+    "text": "El que sembrare iniquidad, iniquidad segará: Y consumiráse la vara de su ira.",
+    "ref": "Proverbios 22:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui sème l'iniquité moissonne l'iniquité, Et la verge de sa fureur disparaît.",
+    "ref": "Proverbes 22:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "撒罪孽的，必收灾祸；他逞怒的杖也必废掉。",
+    "ref": "箴言22:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A8&version=CUVS"
+   }
+  },
+  "Proverbs 24:16": {
+   "es": {
+    "text": "Porque siete veces cae el justo, y se torna á levantar; Mas los impíos caerán en el mal.",
+    "ref": "Proverbios 24:16",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+24%3A16&version=RVA"
+   },
+   "fr": {
+    "text": "Car sept fois le juste tombe, et il se relève, Mais les méchants sont précipités dans le malheur.",
+    "ref": "Proverbes 24:16",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+24%3A16&version=LSG"
+   },
+   "zh": {
+    "text": "因为，义人虽七次跌倒，仍必兴起；恶人却被祸患倾倒。",
+    "ref": "箴言24:16",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+24%3A16&version=CUVS"
+   }
+  },
+  "Proverbs 25:21": {
+   "es": {
+    "text": "Si el que te aborrece tuviere hambre, dale de comer pan; Y si tuviere sed, dale de beber agua:",
+    "ref": "Proverbios 25:21",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+25%3A21&version=RVA"
+   },
+   "fr": {
+    "text": "Si ton ennemi a faim, donne-lui du pain à manger; S'il a soif, donne-lui de l'eau à boire.",
+    "ref": "Proverbes 25:21",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+25%3A21&version=LSG"
+   },
+   "zh": {
+    "text": "你的仇敌若饿了，就给他饭吃；若渴了，就给他水喝；",
+    "ref": "箴言25:21",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+25%3A21&version=CUVS"
+   }
+  },
+  "Proverbs 26:17": {
+   "es": {
+    "text": "El que pasando se deja llevar de la ira en pleito ajeno, Es como el que toma al perro por las orejas.",
+    "ref": "Proverbios 26:17",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+26%3A17&version=RVA"
+   },
+   "fr": {
+    "text": "Comme celui qui saisit un chien par les oreilles, Ainsi est un passant qui s'irrite pour une querelle où il n'a que faire.",
+    "ref": "Proverbes 26:17",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+26%3A17&version=LSG"
+   },
+   "zh": {
+    "text": "过路被事激动，管理不干己的争竞，好像人揪住狗耳。",
+    "ref": "箴言26:17",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+26%3A17&version=CUVS"
+   }
+  },
+  "Proverbs 28:13": {
+   "es": {
+    "text": "El que encubre sus pecados, no prosperará: Mas el que los confiesa y se aparta, alcanzará misericordia.",
+    "ref": "Proverbios 28:13",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+28%3A13&version=RVA"
+   },
+   "fr": {
+    "text": "Celui qui cache ses transgressions ne prospère point, Mais celui qui les avoue et les délaisse obtient miséricorde.",
+    "ref": "Proverbes 28:13",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+28%3A13&version=LSG"
+   },
+   "zh": {
+    "text": "遮掩自己罪过的，必不亨通；承认离弃罪过的，必蒙怜恤。",
+    "ref": "箴言28:13",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+28%3A13&version=CUVS"
+   }
+  },
+  "Proverbs 30:8": {
+   "es": {
+    "text": "Vanidad y palabra mentirosa aparta de mí. No me des pobreza ni riquezas; Manténme del pan que he menester;",
+    "ref": "Proverbios 30:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+30%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "Éloigne de moi la fausseté et la parole mensongère; Ne me donne ni pauvreté, ni richesse, Accorde-moi le pain qui m'est nécessaire.",
+    "ref": "Proverbes 30:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+30%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "求你使虚假和谎言远离我；使我也不贫穷也不富足；赐给我需用的饮食，",
+    "ref": "箴言30:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+30%3A8&version=CUVS"
+   }
+  },
+  "Proverbs 31:8-9": {
+   "es": {
+    "text": "Abre tu boca por el mudo, En el juicio de todos los hijos de muerte. Abre tu boca, juzga justicia, Y el derecho del pobre y del menesteroso.",
+    "ref": "Proverbios 31:8-9",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+31%3A8-9&version=RVA"
+   },
+   "fr": {
+    "text": "Ouvre ta bouche pour le muet, Pour la cause de tous les délaissés. Ouvre ta bouche, juge avec justice, Et défends le malheureux et l'indigent.",
+    "ref": "Proverbes 31:8-9",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+31%3A8-9&version=LSG"
+   },
+   "zh": {
+    "text": "你当为哑巴（或译：不能自辩的）开口，为一切孤独的伸冤。你当开口按公义判断，为困苦和穷乏的辨屈。",
+    "ref": "箴言31:8-9",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+31%3A8-9&version=CUVS"
+   }
+  },
+  "Proverbs 3:29-30": {
+   "es": {
+    "text": "No intentes mal contra tu prójimo, Estando él confiado de ti. No pleitees con alguno sin razón, Si él no te ha hecho agravio.",
+    "ref": "Proverbios 3:29-30",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+3%3A29-30&version=RVA"
+   },
+   "fr": {
+    "text": "Ne médite pas le mal contre ton prochain, Lorsqu'il demeure tranquillement près de toi. Ne conteste pas sans motif avec quelqu'un, Lorsqu'il ne t'a point fait de mal.",
+    "ref": "Proverbes 3:29-30",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+3%3A29-30&version=LSG"
+   },
+   "zh": {
+    "text": "你的邻舍既在你附近安居，你不可设计害他。人未曾加害与你，不可无故与他相争。",
+    "ref": "箴言3:29-30",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+3%3A29-30&version=CUVS"
+   }
+  },
+  "Proverbs 4:23": {
+   "es": {
+    "text": "Sobre toda cosa guardada guarda tu corazón; Porque de él mana la vida.",
+    "ref": "Proverbios 4:23",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+4%3A23&version=RVA"
+   },
+   "fr": {
+    "text": "Garde ton coeur plus que toute autre chose, Car de lui viennent les sources de la vie.",
+    "ref": "Proverbes 4:23",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+4%3A23&version=LSG"
+   },
+   "zh": {
+    "text": "你要保守你心，胜过保守一切（或译：你要切切保守你心），因为一生的果效是由心发出。",
+    "ref": "箴言4:23",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+4%3A23&version=CUVS"
+   }
+  },
+  "Proverbs 4:7": {
+   "es": {
+    "text": "Sabiduría ante todo: adquiere sabiduría: Y ante toda tu posesión adquiere inteligencia.",
+    "ref": "Proverbios 4:7",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+4%3A7&version=RVA"
+   },
+   "fr": {
+    "text": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence.",
+    "ref": "Proverbes 4:7",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+4%3A7&version=LSG"
+   },
+   "zh": {
+    "text": "智慧为首；所以，要得智慧。在你一切所得之内必得聪明.（或译：用你一切所得的去换聪明）。",
+    "ref": "箴言4:7",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+4%3A7&version=CUVS"
+   }
+  },
+  "Proverbs 6:6": {
+   "es": {
+    "text": "Ve á la hormiga, oh perezoso Mira sus caminos, y sé sabio;",
+    "ref": "Proverbios 6:6",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+6%3A6&version=RVA"
+   },
+   "fr": {
+    "text": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
+    "ref": "Proverbes 6:6",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+6%3A6&version=LSG"
+   },
+   "zh": {
+    "text": "懒惰人哪，你去察看蚂蚁的动作就可得智慧。",
+    "ref": "箴言6:6",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+6%3A6&version=CUVS"
+   }
+  },
+  "Psalms 118:1": {
+   "es": {
+    "text": "ALABAD á Jehová, porque es bueno; Porque para siempre es su misericordia.",
+    "ref": "Salmos 118:1",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+118%3A1&version=RVA"
+   },
+   "fr": {
+    "text": "Louez l'Éternel, car il est bon, Car sa miséricorde dure à toujours!",
+    "ref": "Psaumes 118:1",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+118%3A1&version=LSG"
+   },
+   "zh": {
+    "text": "你们要称谢耶和华，因他本为善；他的慈爱永远长存！",
+    "ref": "詩篇118:1",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+118%3A1&version=CUVS"
+   }
+  },
+  "Psalms 118:24": {
+   "es": {
+    "text": "Este es el día que hizo Jehová Nos gozaremos y alegraremos en él.",
+    "ref": "Salmos 118:24",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+118%3A24&version=RVA"
+   },
+   "fr": {
+    "text": "C'est ici la journée que l'Éternel a faite: Qu'elle soit pour nous un sujet d'allégresse et de joie!",
+    "ref": "Psaumes 118:24",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+118%3A24&version=LSG"
+   },
+   "zh": {
+    "text": "这是耶和华所定的日子，我们在其中要高兴欢喜！",
+    "ref": "詩篇118:24",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+118%3A24&version=CUVS"
+   }
+  },
+  "Psalms 34:14": {
+   "es": {
+    "text": "Apártate del mal, y haz el bien; Busca la paz, y síguela.",
+    "ref": "Salmos 34:14",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+34%3A14&version=RVA"
+   },
+   "fr": {
+    "text": "Éloigne-toi du mal, et fais le bien; Recherche et poursuis la paix.",
+    "ref": "Psaumes 34:14",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+34%3A14&version=LSG"
+   },
+   "zh": {
+    "text": "要离恶行善，寻求和睦，一心追赶。",
+    "ref": "詩篇34:14",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+34%3A14&version=CUVS"
+   }
+  },
+  "Psalms 46:10": {
+   "es": {
+    "text": "Estad quietos, y conoced que yo soy Dios: Ensalzado he de ser entre las gentes, ensalzado seré en la tierra.",
+    "ref": "Salmos 46:10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+46%3A10&version=RVA"
+   },
+   "fr": {
+    "text": "Arrêtez, et sachez que je suis Dieu: Je domine sur les nations, je domine sur la terre.",
+    "ref": "Psaumes 46:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+46%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "你们要休息，要知道我是神！我必在外邦中被尊崇，在遍地上也被尊崇。",
+    "ref": "詩篇46:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+46%3A10&version=CUVS"
+   }
+  },
+  "Psalms 82:3": {
+   "es": {
+    "text": "Defended al pobre y al huérfano: Haced justicia al afligido y al menesteroso.",
+    "ref": "Salmos 82:3",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+82%3A3&version=RVA"
+   },
+   "fr": {
+    "text": "Rendez justice au faible et à l'orphelin, Faites droit au malheureux et au pauvre,",
+    "ref": "Psaumes 82:3",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+82%3A3&version=LSG"
+   },
+   "zh": {
+    "text": "你们当为贫寒的人和孤儿伸冤；当为困苦和穷乏的人施行公义。",
+    "ref": "詩篇82:3",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+82%3A3&version=CUVS"
+   }
+  },
+  "Psalms 90:12": {
+   "es": {
+    "text": "Enséñanos de tal modo á contar nuestros días, Que traigamos al corazón sabiduría.",
+    "ref": "Salmos 90:12",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+90%3A12&version=RVA"
+   },
+   "fr": {
+    "text": "Enseigne-nous à bien compter nos jours, Afin que nous appliquions notre coeur à la sagesse.",
+    "ref": "Psaumes 90:12",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+90%3A12&version=LSG"
+   },
+   "zh": {
+    "text": "求你指教我们怎样数算自己的日子，好叫我们得着智慧的心。",
+    "ref": "詩篇90:12",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Psalms+90%3A12&version=CUVS"
+   }
+  },
+  "Romans 12:11": {
+   "es": {
+    "text": "En el cuidado no perezosos; ardientes en espíritu; sirviendo al Señor;",
+    "ref": "Romanos 12:11",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+12%3A11&version=RVA"
+   },
+   "fr": {
+    "text": "Ayez du zèle, et non de la paresse. Soyez fervents d'esprit. Servez le Seigneur.",
+    "ref": "Romains 12:11",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+12%3A11&version=LSG"
+   },
+   "zh": {
+    "text": "殷勤不可懒惰。要心里火热，常常服事主。",
+    "ref": "羅馬書12:11",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+12%3A11&version=CUVS"
+   }
+  },
+  "Romans 12:2": {
+   "es": {
+    "text": "Y no os conforméis á este siglo; mas reformaos por la renovación de vuestro entendimiento, para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta.",
+    "ref": "Romanos 12:2",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+12%3A2&version=RVA"
+   },
+   "fr": {
+    "text": "Ne vous conformez pas au siècle présent, mais soyez transformés par le renouvellement de l'intelligence, afin que vous discerniez quelle est la volonté de Dieu, ce qui est bon, agréable et parfait.",
+    "ref": "Romains 12:2",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+12%3A2&version=LSG"
+   },
+   "zh": {
+    "text": "不要效法这个世界，只要心意更新而变化，叫你们察验何为神的善良、纯全、可喜悦的旨意。",
+    "ref": "羅馬書12:2",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+12%3A2&version=CUVS"
+   }
+  },
+  "Romans 13:10": {
+   "es": {
+    "text": "La caridad no hace mal al prójimo: así que, el cumplimento de la ley es la caridad.",
+    "ref": "Romanos 13:10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+13%3A10&version=RVA"
+   },
+   "fr": {
+    "text": "L'amour ne fait point de mal au prochain: l'amour est donc l'accomplissement de la loi.",
+    "ref": "Romains 13:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+13%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "爱是不加害与人的，所以爱就完全了律法。",
+    "ref": "羅馬書13:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+13%3A10&version=CUVS"
+   }
+  },
+  "Romans 13:8": {
+   "es": {
+    "text": "No debáis á nadie nada, sino amaros unos á otros; porque el que ama al prójimo, cumplió la ley.",
+    "ref": "Romanos 13:8",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+13%3A8&version=RVA"
+   },
+   "fr": {
+    "text": "Ne devez rien à personne, si ce n'est de vous aimer les uns les autres; car celui qui aime les autres a accompli la loi.",
+    "ref": "Romains 13:8",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+13%3A8&version=LSG"
+   },
+   "zh": {
+    "text": "凡事都不可亏欠人，惟有彼此相爱要常以为亏欠，因为爱人的就完全了律法。",
+    "ref": "羅馬書13:8",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+13%3A8&version=CUVS"
+   }
+  },
+  "Romans 5:3-4": {
+   "es": {
+    "text": "Y no sólo esto, mas aun nos gloriamos en las tribulaciones, sabiendo que la tribulación produce paciencia; Y la paciencia, prueba; y la prueba, esperanza;",
+    "ref": "Romanos 5:3-4",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+5%3A3-4&version=RVA"
+   },
+   "fr": {
+    "text": "Bien plus, nous nous glorifions même des afflictions, sachant que l'affliction produit la persévérance, la persévérance la victoire dans l'épreuve, et cette victoire l'espérance.",
+    "ref": "Romains 5:3-4",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+5%3A3-4&version=LSG"
+   },
+   "zh": {
+    "text": "不但如此，就是在患难中也是欢欢喜喜的；因为知道患难生忍耐，忍耐生老练，老练生盼望；",
+    "ref": "羅馬書5:3-4",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+5%3A3-4&version=CUVS"
+   }
+  },
+  "Zechariah 4:10": {
+   "fr": {
+    "text": "Car ceux qui méprisaient le jour des faibles commencements se réjouiront en voyant le niveau dans la main de Zorobabel. Ces sept sont les yeux de l'Éternel, qui parcourent toute la terre.",
+    "ref": "Zacharie 4:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Zechariah+4%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "谁藐视这日的事为小呢？这七眼乃是耶和华的眼睛，遍察全地，见所罗巴伯手拿线铊就欢喜。",
+    "ref": "撒迦利亞4:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Zechariah+4%3A10&version=CUVS"
+   }
+  },
+  "Zechariah 7:10": {
+   "es": {
+    "text": "No agraviéis á la viuda, ni al huérfano, ni al extranjero, ni al pobre; ni ninguno piense mal en su corazón contra su hermano.",
+    "ref": "Zacarías 7:10",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Zechariah+7%3A10&version=RVA"
+   },
+   "fr": {
+    "text": "N'opprimez pas la veuve et l'orphelin, l'étranger et le pauvre, Et ne méditez pas l'un contre l'autre le mal dans vos coeurs.",
+    "ref": "Zacharie 7:10",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Zechariah+7%3A10&version=LSG"
+   },
+   "zh": {
+    "text": "不可欺压寡妇、孤儿、寄居的，和贫穷人。谁都不可心里谋害弟兄。",
+    "ref": "撒迦利亞7:10",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Zechariah+7%3A10&version=CUVS"
+   }
+  }
+ }
+}
