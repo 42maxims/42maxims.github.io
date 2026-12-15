@@ -538,6 +538,23 @@ def check_i18n(root, D, err, warn):
             v = T.get("traditions", {}).get(k)
             if not isinstance(v, str) or not v.strip():
                 err(f"{f}: tradition '{k}' has no translated name")
+        for kind, fname in (("voices", "voices.json"), ("sources", "sources.json")):  # the Voices and Sources pages (menu bar) exist in every language
+            path = os.path.join(root, "data", fname)
+            ents = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+            have = T.get(kind, {})
+            for k in sorted(set(have) - set(ents)):
+                err(f"{f} {kind}['{k}']: no entry with that slug in data/{fname}")
+            for k, ent in ents.items():
+                e = have.get(k)
+                if not isinstance(e, dict):
+                    err(f"{f}: {kind[:-1]} '{k}' is not translated (needs summary and dates)")
+                    continue
+                fields = ["summary", "dates"] + (["verification"] if ent.get("verification") else [])
+                for field in fields:
+                    check_i18n_text(f"{f} {kind}['{k}'].{field}", e.get(field), lang, [], [], err)
+                unknown = set(e) - set(fields)
+                if unknown:
+                    err(f"{f} {kind}['{k}']: unknown field(s) {', '.join(sorted(unknown))}")
 
 
 def check_daily(root):

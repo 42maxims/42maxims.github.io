@@ -12,7 +12,7 @@ THEMES = json.load(open(os.path.join(ROOT, "data/themes.json")))  # theme slug -
 FORMAL = json.load(open(os.path.join(ROOT, "lean/theorems.json"), encoding="utf-8"))  # Lean theorem list; SPEC §5.6, /formal/
 FORMAL_MAXIMS = {s for t in FORMAL["theorems"] for s in t["maxims"]}  # maxims in the Lean deontic model get a "Formalized in Lean" link
 TR = D["traditions"]
-COVERED = i18n.covered(D, THEMES)  # base paths with a version in every language of i18n.LANGS (SPEC §3.5)
+COVERED = i18n.covered(D, THEMES, VOICES, SOURCES)  # base paths with a version in every language of i18n.LANGS (SPEC §3.5)
 esc = html.escape
 TOP_N = 42
 ERA_ORDER = ["axial", "classical", "medieval", "early-modern", "modern", "contemporary"]

@@ -1,5 +1,5 @@
 {
- "_about": "Translations of our own writing into es: maxim lines, summaries and stories (by concept slug), theme titles and intros, tradition names. AI-assisted, reviewed by the maintainers. Quotes are never translated here (SPEC §3.5).",
+ "_about": "Translations of our own writing into es: maxim lines, summaries and stories (by concept slug), theme titles and intros, tradition names, and the summaries and dates of voices and sources. AI-assisted, reviewed by the maintainers. Quotes are never translated here (SPEC §3.5).",
  "maxims": {
   "golden-rule": {
    "maxim": "Trata a los demás como quisieras que te trataran.",
@@ -377,5 +377,946 @@
   "haudenosaunee": "Tradición haudenosaunee (iroquesa)",
   "mesopotamia": "Antigua Mesopotamia (derecho babilónico)",
   "american-statecraft": "Arte de gobierno estadounidense"
+ },
+ "voices": {
+  "confucius": {
+   "summary": "Kong Qiu, conocido en Occidente como Confucio, fue maestro y funcionario menor del estado de Lu durante el período de las Primaveras y Otoños de China. Sus dichos, reunidos por sus discípulos en las Analectas, se convirtieron en el núcleo de la tradición confuciana, con su atención a la humanidad, el decoro ritual y el aprendizaje.",
+   "dates": "551–479 a. C. (fechas tradicionales)"
+  },
+  "hillel-the-elder": {
+   "summary": "Hillel fue un sabio judío, nacido en Babilonia, que enseñó en Jerusalén hacia el cambio de era. Sus dichos se conservan en la Misná y el Talmud, y la escuela que lo siguió, la Casa de Hillel, dio forma a buena parte de la ley judía posterior.",
+   "dates": "activo a finales del s. I a. C. – principios del s. I d. C."
+  },
+  "jesus": {
+   "summary": "Jesús de Nazaret fue un predicador y maestro judío en Galilea y Judea bajo el dominio romano. Su enseñanza se conserva en los Evangelios del Nuevo Testamento, escritos en las décadas posteriores a su muerte; los cristianos lo veneran como el Cristo y el Hijo de Dios.",
+   "dates": "c. 6–4 a. C. – c. 30/33 d. C."
+  },
+  "the-buddha": {
+   "summary": "Siddhartha Gautama, llamado el Buda, el despierto, fue un maestro itinerante del noreste de la India cuya enseñanza se convirtió en el fundamento del budismo. Sus discursos fueron transmitidos oralmente por la comunidad monástica y puestos por escrito más tarde, de forma más completa en el Canon pali.",
+   "dates": "c. siglo V a. C. (fechas exactas debatidas)"
+  },
+  "alan-watts": {
+   "summary": "Alan Watts fue un escritor y conferenciante nacido en Gran Bretaña que pasó la mayor parte de su vida adulta en Estados Unidos. A través de libros como El camino del zen (1957) y de muchas charlas grabadas, dio a conocer el zen, el taoísmo y otras filosofías asiáticas a un amplio público occidental.",
+   "dates": "1915–1973"
+  },
+  "marcus-aurelius": {
+   "summary": "Marco Aurelio fue emperador romano de 161 a 180 d. C. y estudioso de la filosofía estoica durante toda su vida. Las notas privadas que escribió para sí mismo, conocidas como las Meditaciones, se cuentan entre las obras más leídas del estoicismo.",
+   "dates": "121–180 d. C."
+  },
+  "jordan-peterson": {
+   "summary": "Jordan B. Peterson es un psicólogo clínico canadiense y profesor emérito de psicología de la Universidad de Toronto. Su libro de autoayuda 12 reglas para vivir (2018) se convirtió en un éxito de ventas internacional.",
+   "dates": "nacido en 1962"
+  },
+  "albert-camus": {
+   "summary": "Albert Camus fue un escritor y filósofo francés, nacido en Argelia, cuyas novelas y ensayos exploran lo que él llamó el absurdo: nuestro anhelo de sentido en un mundo que no ofrece ninguno. Entre sus obras figuran El extranjero (1942) y El mito de Sísifo (1942), y recibió el Premio Nobel de Literatura en 1957.",
+   "dates": "1913–1960"
+  },
+  "robert-baden-powell": {
+   "summary": "Robert Baden-Powell fue un oficial del ejército británico que fundó el movimiento scout; su manual Escultismo para muchachos apareció en 1908. Fue Jefe Scout Mundial hasta su muerte en Kenia en 1941.",
+   "dates": "1857–1941"
+  },
+  "kelly-johnson": {
+   "summary": "Clarence Johnson, conocido como Kelly, fue un ingeniero aeronáutico estadounidense que dirigió los Skunk Works de Lockheed, donde se diseñaron aviones como el U-2 y el SR-71. La regla de diseño keep it simple, stupid se le atribuye comúnmente, aunque la atribución se basa en relatos posteriores.",
+   "dates": "1910–1990"
+  },
+  "joseph-juran": {
+   "summary": "Joseph M. Juran fue un ingeniero y consultor de gestión estadounidense nacido en Rumanía, conocido por su trabajo en la gestión de la calidad. Popularizó la idea de los pocos vitales y los muchos triviales y la llamó principio de Pareto, en honor al economista Vilfredo Pareto.",
+   "dates": "1904–2008"
+  },
+  "laurence-j-peter": {
+   "summary": "Laurence J. Peter fue un educador y escritor nacido en Canadá. Con Raymond Hull escribió El principio de Peter (1969), que sostiene que, en una jerarquía, las personas tienden a ascender hasta su nivel de incompetencia.",
+   "dates": "1919–1990"
+  },
+  "popular-saying": {
+   "summary": "Dichos que pasan de persona en persona, en letra impresa y en internet, sin autor conocido. Los incluimos porque mucha gente vive según ellos, los etiquetamos con honestidad y seguimos buscando su origen.",
+   "dates": "desconocida"
+  },
+  "torah-writers": {
+   "summary": "La Torá, los cinco primeros libros de la Biblia hebrea, se atribuye tradicionalmente a Moisés. La mayoría de los estudiosos modernos la consideran obra de varios autores y redactores cuyo material se reunió a lo largo de siglos, hasta alcanzar su forma final hacia el período persa.",
+   "dates": "compilada a lo largo de siglos; forma final c. siglo V a. C. (estimación académica)"
+  },
+  "qoheleth": {
+   "summary": "Qohélet, título hebreo que suele traducirse como el Predicador o el Maestro, es la voz que habla en el libro del Eclesiastés. La tradición judía y la cristiana lo identificaron con el rey Salomón; la mayoría de los estudiosos modernos consideran desconocido al autor y fechan el libro entre mediados del siglo V y principios del siglo II a. C.",
+   "dates": "c. 450–180 a. C. (estimación académica)"
+  },
+  "hebrew-wisdom-writers": {
+   "summary": "Los dichos del libro de los Proverbios se atribuyen tradicionalmente al rey Salomón, y el propio libro nombra también a otros sabios, como Agur y Lemuel. Los estudiosos lo consideran una colección de sabiduría israelita reunida a lo largo de varios siglos, que probablemente alcanzó su forma final en el período persa o a comienzos del helenístico.",
+   "dates": "reunidos a lo largo de varios siglos; forma final c. siglos V–IV a. C. (estimación académica)"
+  },
+  "paul-the-apostle": {
+   "summary": "Pablo de Tarso fue un judío que se unió a los primeros seguidores de Jesús y se convirtió en su misionero más influyente entre los no judíos. Trece cartas del Nuevo Testamento llevan su nombre: los estudiosos aceptan ampliamente siete como suyas, mientras que otras, como Efesios, Colosenses y las cartas a Timoteo, se le atribuyen tradicionalmente, pero su autoría es discutida.",
+   "dates": "c. 5 – c. 64/65 d. C."
+  },
+  "rene-descartes": {
+   "summary": "René Descartes fue un filósofo, matemático y científico francés, a menudo llamado el padre de la filosofía moderna. Su Discurso del método (1637) expone una forma de razonar que va de la duda a la certeza, partiendo de pienso, luego existo.",
+   "dates": "1596–1650"
+  },
+  "henry-david-thoreau": {
+   "summary": "Henry David Thoreau fue un ensayista y naturalista estadounidense, y una de las voces principales del trascendentalismo de Nueva Inglaterra. Walden (1854) reflexiona sobre los dos años que pasó viviendo con sencillez en una cabaña junto a la laguna de Walden, y su ensayo sobre la desobediencia civil ha inspirado movimientos de resistencia no violenta.",
+   "dates": "1817–1862"
+  },
+  "aristotle": {
+   "summary": "Aristóteles fue un filósofo griego, discípulo de Platón y preceptor de Alejandro Magno, que fundó su propia escuela, el Liceo, en Atenas. Sus obras abarcan la lógica, la ciencia, la política y la ética; la Ética a Nicómaco explora la virtud como un hábito asentado y un término medio entre extremos.",
+   "dates": "384–322 a. C."
+  },
+  "carol-dweck": {
+   "summary": "Carol S. Dweck es una psicóloga estadounidense y profesora de la Universidad de Stanford. Su investigación sobre la mentalidad fija y la mentalidad de crecimiento llegó a un público amplio gracias a su libro Mindset (2006).",
+   "dates": "nacida en 1946"
+  },
+  "barry-schwartz": {
+   "summary": "Barry Schwartz es un psicólogo estadounidense que enseñó durante muchos años en el Swarthmore College. En The Paradox of Choice (2004) sostiene que tener demasiadas opciones puede dejar a las personas menos satisfechas.",
+   "dates": "nacido en 1946"
+  },
+  "author-of-job": {
+   "summary": "El libro de Job, una meditación poética sobre el sufrimiento y la justicia, no nombra a su autor. Una tradición recogida en el Talmud lo atribuye a Moisés; los estudiosos modernos consideran desconocido al autor y en general fechan el libro entre los siglos VI y IV a. C.",
+   "dates": "c. siglos VI–IV a. C. (estimación académica)"
+  },
+  "krishna": {
+   "summary": "Krishna es venerado en el hinduismo como una deidad, un avatar de Vishnu y, en muchas tradiciones, el Ser Supremo. En el Bhagavad Gita, parte de la epopeya del Mahabharata, habla como auriga y maestro al guerrero Arjuna en vísperas de la batalla.",
+   "dates": "no datable históricamente"
+  },
+  "epictetus": {
+   "summary": "Epicteto fue un filósofo estoico griego, nacido esclavo en Hierápolis de Frigia, que enseñó en Roma y más tarde en Nicópolis, en Grecia. No escribió nada; su discípulo Arriano recogió su enseñanza en las Disertaciones y en el breve manual conocido como Enquiridión.",
+   "dates": "c. 50 – c. 135 d. C."
+  },
+  "laozi": {
+   "summary": "Laozi, el Viejo Maestro, es el sabio al que tradicionalmente se atribuye el Tao Te Ching y al que se honra como fundador del taoísmo. El relato más antiguo de su vida, del historiador Sima Qian hacia el 100 a. C., ya mezcla leyenda e historia, y muchos estudiosos piensan que el texto surgió de más de una mano.",
+   "dates": "tradicionalmente siglo VI a. C.; historicidad incierta"
+  },
+  "muhammad": {
+   "summary": "Mahoma, nacido en La Meca, es venerado por los musulmanes como el último profeta de Dios, a quien fue revelado el Corán. Los relatos de sus palabras y actos (hadices) fueron transmitidos por sus compañeros y más tarde reunidos en colecciones como el Sahih al-Bujari y el Sahih Muslim.",
+   "dates": "c. 570–632 d. C."
+  },
+  "quran": {
+   "summary": "El Corán es la escritura central del islam, que los musulmanes creen palabra de Dios revelada al profeta Mahoma a lo largo de unos veintitrés años. Según la tradición islámica, su texto escrito estándar se compiló bajo el califa Utmán hacia el 650 d. C.",
+   "dates": "revelado c. 610–632 d. C.; texto estándar compilado c. 650 d. C."
+  },
+  "socrates": {
+   "summary": "Sócrates fue un filósofo ateniense que no escribió nada y es conocido sobre todo por los diálogos de su discípulo Platón y los escritos de Jenofonte. Fue juzgado y ejecutado en Atenas en el 399 a. C.; aún se debate hasta qué punto el Sócrates de Platón corresponde al hombre histórico.",
+   "dates": "c. 470–399 a. C."
+  },
+  "psalmists": {
+   "summary": "El libro de los Salmos reúne 150 cantos y oraciones del antiguo Israel. Muchos llevan encabezamientos que nombran a David, y el Salmo 90 se titula Oración de Moisés; los estudiosos ven la colección como obra de muchos poetas a lo largo de varios siglos, reunida para el culto.",
+   "dates": "compuestos a lo largo de varios siglos, c. siglos X–IV a. C. o más tarde (estimación académica)"
+  },
+  "homer": {
+   "summary": "Homero es el poeta al que tradicionalmente se atribuyen la Ilíada y la Odisea, las obras más antiguas conservadas de la literatura griega. Los antiguos griegos lo consideraban una persona real, pero los estudiosos modernos debaten si existió y cómo las epopeyas, arraigadas en la tradición oral, llegaron a ponerse por escrito.",
+   "dates": "c. siglo VIII a. C. (tradicional; historicidad debatida)"
+  },
+  "alexander-pope": {
+   "summary": "Alexander Pope fue un poeta inglés de la época augusta, conocido por sus sátiras y sus traducciones de Homero. Ensayo sobre la crítica, comenzado al final de su adolescencia y publicado en 1711, cuando tenía poco más de veinte años, dio a la lengua inglesa muchas expresiones duraderas, entre ellas to err is human, to forgive divine.",
+   "dates": "1688–1744"
+  },
+  "heraclitus": {
+   "summary": "Heráclito de Éfeso fue un filósofo griego que enseñó que el mundo está en cambio constante, sostenido por un orden subyacente al que llamó logos. Su libro se ha perdido y solo sobrevive en fragmentos citados por autores posteriores como Plutarco y Clemente de Alejandría.",
+   "dates": "activo c. 500 a. C."
+  },
+  "author-of-joshua": {
+   "summary": "El libro de Josué narra la entrada de Israel en Canaán bajo el mando de Josué, sucesor de Moisés. La tradición judía lo atribuía al propio Josué; la mayoría de los estudiosos modernos lo consideran parte de una historia más extensa compuesta y editada hacia los siglos VII y VI a. C.",
+   "dates": "c. siglos VII–VI a. C. (estimación académica)"
+  },
+  "james": {
+   "summary": "La Epístola de Santiago comienza en nombre de Santiago, siervo de Dios y del Señor Jesucristo. La tradición lo identifica con Santiago, el hermano de Jesús, dirigente de la iglesia de Jerusalén que murió hacia el año 62 d. C.; muchos estudiosos modernos piensan que la carta se escribió más tarde en su nombre.",
+   "dates": "siglo I d. C."
+  },
+  "zechariah": {
+   "summary": "Zacarías fue un profeta hebreo en Jerusalén tras el regreso del exilio en Babilonia, que alentó la reconstrucción del Templo. Los estudiosos suelen atribuirle los capítulos 1–8 del libro que lleva su nombre, y los capítulos 9–14 a autores posteriores.",
+   "dates": "activo c. 520–518 a. C."
+  },
+  "author-of-hebrews": {
+   "summary": "La Epístola a los Hebreos es un sermón cristiano primitivo en forma de carta que no nombra a su autor. Durante mucho tiempo se atribuyó a Pablo, pero su autor es desconocido; probablemente se escribió en la segunda mitad del siglo I d. C.",
+   "dates": "siglo I d. C."
+  },
+  "zeno-of-citium": {
+   "summary": "Zenón de Citio, natural de Chipre, fundó la escuela estoica en Atenas hacia el año 300 a. C., y enseñaba en la Stoa Poikile, el Pórtico Pintado que dio su nombre al estoicismo. Sus escritos se han perdido salvo algunos fragmentos; sus dichos se conocen a través de autores posteriores como Diógenes Laercio.",
+   "dates": "c. 334 – c. 262 a. C."
+  },
+  "micah": {
+   "summary": "Miqueas de Moréset fue un profeta hebreo en Judá a finales del siglo VIII a. C., contemporáneo de Isaías. El libro que lleva su nombre denuncia la injusticia y es conocido sobre todo por su resumen de lo que Dios pide: practicar la justicia, amar la misericordia y caminar humildemente.",
+   "dates": "finales del siglo VIII a. C."
+  },
+  "hippocrates": {
+   "summary": "Hipócrates de Cos fue un médico griego, a menudo llamado el padre de la medicina. El Corpus hipocrático, unos sesenta escritos médicos antiguos, lleva su nombre, aunque los estudiosos piensan que la mayoría fueron escritos por distintos autores de su escuela.",
+   "dates": "c. 460 – c. 370 a. C."
+  },
+  "mahavira": {
+   "summary": "Mahavira, nacido Vardhamana, es venerado en el jainismo como el vigesimocuarto y último tirthankara de la era presente. Contemporáneo del Buda, enseñó la no violencia (ahimsa) y la autodisciplina, y sus discípulos transmitieron sus enseñanzas en las escrituras jainas.",
+   "dates": "tradicionalmente 599–527 a. C.; muchos estudiosos lo sitúan en el siglo V a. C."
+  },
+  "blaise-pascal": {
+   "summary": "Blaise Pascal fue un matemático, físico y pensador cristiano francés. Sus Pensamientos, notas para una defensa del cristianismo que quedaron inacabadas a su muerte, se publicaron en 1670.",
+   "dates": "1623–1662"
+  },
+  "benjamin-franklin": {
+   "summary": "Benjamin Franklin fue un impresor, escritor, científico y estadista estadounidense, uno de los Padres Fundadores de los Estados Unidos. Su Autobiografía, comenzada en 1771 y que dejó inacabada, describe su plan para practicar trece virtudes.",
+   "dates": "1706–1790"
+  },
+  "talmudic-sages": {
+   "summary": "El Talmud de Babilonia recoge los debates, las enseñanzas y los relatos de generaciones de rabinos, a partir de la Mishná. Muchas de sus lecciones se presentan como relatos, como el de Joní el Trazador de Círculos y el hombre que plantaba un algarrobo.",
+   "dates": "c. siglos III–VI d. C."
+  },
+  "leonardo-da-vinci": {
+   "summary": "Leonardo da Vinci fue un pintor, ingeniero y científico italiano del Renacimiento, cuyos cuadernos registran sus estudios sobre la naturaleza, la anatomía y las máquinas. A menudo se le atribuye el dicho según el cual la sencillez es la máxima sofisticación, pero no se ha encontrado en sus escritos.",
+   "dates": "1452–1519"
+  },
+  "king-tang": {
+   "summary": "Tang fue el rey fundador de la dinastía Shang en la antigua China, fechado tradicionalmente hacia el 1600 a. C., y los clásicos confucianos lo honran como gobernante modelo. La Gran Enseñanza cita un lema que, según se dice, estaba inscrito en su tina de baño; la inscripción solo se conoce a través de este texto muy posterior.",
+   "dates": "tradicionalmente c. 1600 a. C."
+  },
+  "oliver-goldsmith": {
+   "summary": "Oliver Goldsmith fue un novelista, dramaturgo y poeta irlandés, autor de El vicario de Wakefield y de Ella se humilla para vencer. El ciudadano del mundo (1762) reúne sus cartas escritas con la voz de un filósofo chino ficticio que visita Londres.",
+   "dates": "1728?–1774"
+  },
+  "plato": {
+   "summary": "Platón fue un filósofo ateniense, discípulo de Sócrates y maestro de Aristóteles, que fundó la Academia en Atenas. La mayoría de sus obras son diálogos en los que Sócrates es el interlocutor principal, entre ellos la Apología, el Gorgias y el Crátilo.",
+   "dates": "c. 428/427 – 348/347 a. C."
+  },
+  "diogenes-laertius": {
+   "summary": "Diógenes Laercio fue un biógrafo de los filósofos griegos de cuya propia vida casi nada se sabe. Sus Vidas de los filósofos ilustres, escritas probablemente en la primera mitad del siglo III d. C., conservan muchos dichos y anécdotas que no se encuentran en ninguna otra parte.",
+   "dates": "fl. siglo III d. C. (probablemente)"
+  },
+  "will-durant": {
+   "summary": "Will Durant fue un historiador y escritor estadounidense que acercó la filosofía y la historia a un amplio público lector. Historia de la filosofía (1926) se convirtió en un éxito de ventas, y después escribió los once volúmenes de la Historia de la civilización, los cinco últimos junto con su esposa Ariel. La frase según la cual somos lo que hacemos repetidamente procede de su resumen de Aristóteles y a menudo se cita como si fuera del propio Aristóteles.",
+   "dates": "1885–1981"
+  },
+  "aleksandr-solzhenitsyn": {
+   "summary": "Alexandr Solzhenitsyn fue un novelista e historiador ruso. Detenido en 1945, cuando servía como oficial del Ejército Rojo, por criticar a Stalin en cartas privadas, pasó ocho años en campos de trabajo, sobre los que escribió más tarde en Un día en la vida de Iván Denísovich (1962) y Archipiélago Gulag. Recibió el Premio Nobel de Literatura en 1970, fue expulsado de la Unión Soviética en 1974 y regresó a Rusia en 1994.",
+   "dates": "1918–2008"
+  },
+  "fyodor-dostoevsky": {
+   "summary": "Fiódor Dostoievski fue un novelista ruso cuyos libros indagan en la fe, la duda, la culpa y la libertad. Detenido en 1849 por pertenecer a un círculo radical, sufrió un simulacro de ejecución y pasó cuatro años en un presidio de Siberia. Entre sus grandes novelas figuran Crimen y castigo (1866), El idiota, Los demonios y Los hermanos Karamázov (1879–80).",
+   "dates": "1821–1881"
+  },
+  "michel-de-montaigne": {
+   "summary": "Michel de Montaigne fue un escritor francés del Renacimiento que, tras retirarse a su finca cerca de Burdeos, comenzó a escribir piezas breves e inquisitivas sobre sí mismo y sobre la naturaleza humana. Las llamó essais, es decir, intentos, y así dio su nombre al ensayo; se publicaron por primera vez en 1580 y se ampliaron en 1588. También fue alcalde de Burdeos.",
+   "dates": "1533–1592"
+  },
+  "baruch-spinoza": {
+   "summary": "Baruch (Benedictus de) Spinoza fue un filósofo neerlandés de ascendencia judeoportuguesa, nacido en Ámsterdam. Expulsado de la comunidad judía de la ciudad en 1656, se ganó modestamente la vida puliendo lentes y escribió obras que dieron forma a la filosofía moderna, entre ellas la Ética, publicada tras su muerte en 1677.",
+   "dates": "1632–1677"
+  },
+  "immanuel-kant": {
+   "summary": "Immanuel Kant fue un filósofo alemán de la Ilustración que vivió y enseñó toda su vida en Königsberg, en Prusia. Su Crítica de la razón pura (1781) y su filosofía moral, basada en el imperativo categórico expuesto en la Fundamentación de la metafísica de las costumbres (1785), figuran entre las obras más influyentes del pensamiento occidental.",
+   "dates": "1724–1804"
+  },
+  "arthur-schopenhauer": {
+   "summary": "Arthur Schopenhauer fue un filósofo alemán, nacido en Danzig, conocido por el pesimismo de su obra principal, El mundo como voluntad y representación (1818/1819). Fue uno de los primeros filósofos occidentales en inspirarse en el pensamiento indio, y al final de su vida encontró un amplio público con los ensayos de Parerga y paralipómena (1851).",
+   "dates": "1788–1860"
+  },
+  "friedrich-nietzsche": {
+   "summary": "Friedrich Nietzsche fue un filósofo y filólogo clásico alemán que llegó a ser profesor en Basilea a los 24 años. En libros como Así habló Zaratustra y El ocaso de los ídolos cuestionó la moral y la religión heredadas y se preguntó cómo puede afirmarse la vida. Un colapso en enero de 1889 puso fin a su vida activa.",
+   "dates": "1844–1900"
+  },
+  "soren-kierkegaard": {
+   "summary": "Søren Kierkegaard fue un filósofo y pensador cristiano danés de Copenhague, a menudo llamado el primer existencialista. Muchos de sus libros, como O lo uno o lo otro y Temor y temblor (ambos de 1843), aparecieron bajo seudónimos, mientras que obras religiosas como Las obras del amor (1847) las firmó con su propio nombre.",
+   "dates": "1813–1855"
+  },
+  "joseph-campbell": {
+   "summary": "Joseph Campbell fue un escritor estadounidense especializado en mitología y religión comparadas que enseñó literatura en el Sarah Lawrence College durante 38 años. Su libro El héroe de las mil caras (1949) expuso el monomito, un patrón común del viaje del héroe en los mitos del mundo. Sus conversaciones con Bill Moyers, emitidas tras su muerte como El poder del mito (1988), popularizaron la expresión follow your bliss, sigue tu dicha.",
+   "dates": "1904–1987"
+  },
+  "stephen-covey": {
+   "summary": "Stephen R. Covey fue un educador, autor y conferenciante estadounidense, y profesor de la Jon M. Huntsman School of Business de la Universidad Estatal de Utah en el momento de su muerte. Su libro más conocido es Los 7 hábitos de la gente altamente efectiva (1989), y en 1996 la revista Time lo incluyó entre las 25 personas más influyentes.",
+   "dates": "1932–2012"
+  },
+  "james-clear": {
+   "summary": "James Clear es un escritor estadounidense, criado en Hamilton (Ohio), que escribe sobre los hábitos y la toma de decisiones. Es conocido sobre todo por Hábitos atómicos (2018), donde sostiene que los cambios de conducta pequeños y constantes se suman hasta producir un cambio duradero.",
+   "dates": "n. 1986"
+  },
+  "ryan-holiday": {
+   "summary": "Ryan Holiday es un autor y experto en marketing estadounidense que ha contribuido mucho a acercar la filosofía estoica, en especial la de Marco Aurelio, a un amplio público actual. Entre sus libros figuran El obstáculo es el camino (2014) y El ego es el enemigo (2016).",
+   "dates": "n. 1987"
+  },
+  "mark-manson": {
+   "summary": "Mark Manson es un autor de autoayuda y bloguero estadounidense. Su libro superventas de 2016, de título deliberadamente provocador, sostiene que las dificultades de la vida le dan sentido y se opone al pensamiento positivo a toda costa.",
+   "dates": "n. 1984"
+  },
+  "brene-brown": {
+   "summary": "Brené Brown es una académica, autora y podcaster estadounidense que ocupa una cátedra dotada en el Graduate College of Social Work de la Universidad de Houston. Es conocida por sus investigaciones sobre la vergüenza, la vulnerabilidad y la valentía, por su charla TEDx de 2010 The power of vulnerability, muy vista, y por libros como El poder de ser vulnerable (2012).",
+   "dates": "n. 1965"
+  },
+  "viktor-frankl": {
+   "summary": "Viktor Frankl fue un neurólogo y psiquiatra austríaco que sobrevivió a los campos de concentración nazis. Fundó la logoterapia, una escuela de psicoterapia que considera la búsqueda de sentido como la motivación humana central, y describió sus experiencias en los campos en El hombre en busca de sentido (1946).",
+   "dates": "1905–1997"
+  },
+  "eckhart-tolle": {
+   "summary": "Eckhart Tolle, nacido Ulrich Leonard Tölle en Lünen (Alemania), es un maestro espiritual y autor de autoayuda no vinculado a ninguna religión en particular. Sus libros El poder del ahora (1997) y Un nuevo mundo, ahora (2005) invitan a los lectores a posar la atención en el momento presente.",
+   "dates": "n. 1948"
+  },
+  "naval-ravikant": {
+   "summary": "Naval Ravikant es un emprendedor e inversor estadounidense nacido en la India, cofundador y presidente de AngelList. Presenta su propio pódcast sobre filosofía, felicidad y riqueza, y ha sido invitado en The Joe Rogan Experience y The Tim Ferriss Show.",
+   "dates": "n. 1974"
+  },
+  "tim-ferriss": {
+   "summary": "Tim Ferriss es un emprendedor, inversor, autor y podcaster estadounidense, presentador de The Tim Ferriss Show. Es conocido por su serie de libros de las 4 horas, que comenzó con La semana laboral de 4 horas (2007), y por su ejercicio de definición de miedos (fear-setting), que toma de autores estoicos como Séneca.",
+   "dates": "n. 1977"
+  },
+  "andrew-huberman": {
+   "summary": "Andrew Huberman es un neurocientífico estadounidense y profesor asociado de neurobiología y oftalmología en la Facultad de Medicina de la Universidad de Stanford. Desde 2021 presenta Huberman Lab, un pódcast sobre salud y ciencia con una amplia audiencia; algunos científicos han criticado afirmaciones hechas en él por estar mal fundamentadas.",
+   "dates": "nacido en 1975"
+  },
+  "jocko-willink": {
+   "summary": "Jocko Willink es un autor y pódcaster estadounidense, y oficial retirado de los SEAL de la Armada de los Estados Unidos que sirvió en la guerra de Irak. Escribió con Leif Babin Extreme Ownership (2015) y, tras aparecer en los pódcasts de Tim Ferriss, Joe Rogan y Sam Harris, puso en marcha el Jocko Podcast en 2015.",
+   "dates": "nacido en 1971"
+  },
+  "donald-knuth": {
+   "summary": "Donald Knuth es un informático y matemático estadounidense, profesor emérito de la Universidad de Stanford y ganador del Premio Turing de la ACM de 1974. Es autor de The Art of Computer Programming y se le ha llamado el padre del análisis de algoritmos.",
+   "dates": "nacido en 1938"
+  },
+  "william-shakespeare": {
+   "summary": "William Shakespeare fue un dramaturgo y poeta inglés, nacido en Stratford-upon-Avon y activo en Londres. Sus obras, entre ellas El mercader de Venecia, escrita en la década de 1590, figuran entre las más representadas y citadas de la lengua inglesa.",
+   "dates": "1564–1616"
+  },
+  "ptahhotep": {
+   "summary": "Ptahhotep fue un visir del Imperio Antiguo de Egipto al que se atribuye la Instrucción de Ptahhotep, una de las obras de literatura sapiencial más antiguas que se conservan. La mayoría de los egiptólogos considera que la atribución es un recurso literario y que el texto se puso por escrito más tarde, en el Imperio Medio.",
+   "dates": "ambientado en la 5.ª dinastía (c. siglos 25–24 a. C.); las copias conservadas datan del Imperio Medio (c. siglos 20–19 a. C.)"
+  },
+  "ohiyesa": {
+   "summary": "Charles Alexander Eastman, nacido con el nombre de Ohiyesa, fue un médico, escritor y reformista dakota santee. Criado según las costumbres tradicionales dakotas hasta cerca de los quince años, estudió después medicina en la Universidad de Boston y escribió algunos de los primeros libros de un autor nativo americano sobre la vida de los nativos americanos. Se había convertido al cristianismo, y sus relatos sobre las creencias dakotas están escritos desde esa perspectiva posterior y a veces hablan del indio en general.",
+   "dates": "1858–1939"
+  },
+  "upanishads": {
+   "summary": "Las Upanishads son los textos védicos tardíos en los que maestros y discípulos indagan sobre el ser, el Brahman y la recta conducta. Fueron compuestas y transmitidas oralmente por muchas manos a lo largo de siglos; la Brihadaranyaka y la Taittiriya están entre las más antiguas. Los maestros que aparecen en ellas, como Yajnavalkya, solo se conocen por los propios textos.",
+   "dates": "las Upanishads más antiguas, c. siglos 8–5 a. C."
+  },
+  "vyasa": {
+   "summary": "Vyasa es el sabio al que la tradición atribuye la composición del Mahabharata, en el que también aparece como personaje. Los estudiosos ven la epopeya como obra de muchos poetas y editores a lo largo de varios siglos, de modo que Vyasa representa esa tradición más que a un único autor fechable.",
+   "dates": "tradicional; el Mahabharata se fue formando aproximadamente entre el siglo 4 a. C. y el siglo 4 d. C."
+  },
+  "tiruvalluvar": {
+   "summary": "Tiruvalluvar es el poeta al que la tradición atribuye el Tirukkural, el libro clásico tamil de 1330 breves pareados sobre la virtud, la riqueza y el amor. Casi nada fiable se sabe de su vida, y tanto la tradición jainista como la hindú lo han reivindicado como suyo.",
+   "dates": "fechado de diversas maneras entre aproximadamente el siglo 1 a. C. y el siglo 5 d. C."
+  },
+  "saadi": {
+   "summary": "Saadi de Shiraz fue un poeta y prosista persa, una de las grandes figuras de la literatura persa clásica. Tras años de viajes escribió el Bustán (1257) y el Gulistán (1258), colecciones de relatos, versos y máximas morales que durante mucho tiempo se usaron para enseñar persa en todo el mundo islámico.",
+   "dates": "c. 1210–1291/92"
+  },
+  "bahaullah": {
+   "summary": "Baháʼuʼlláh, nacido Mírzá Ḥusayn-ʻAlí Núrí en Teherán, fundó la Fe baháʼí. Desterrado de Persia y encarcelado por las autoridades otomanas, escribió extensamente, y Las Palabras Ocultas, compuestas en Bagdad hacia 1858, son una de sus obras más conocidas.",
+   "dates": "1817–1892"
+  },
+  "avesta-authors": {
+   "summary": "El Avesta es el conjunto de textos sagrados del zoroastrismo. Aparte de los Gathas atribuidos a Zaratustra, sus himnos, entre ellos los Yashts dedicados a divinidades concretas como Mitra, fueron compuestos por generaciones de sacerdotes y transmitidos oralmente antes de ponerse por escrito en el período sasánida.",
+   "dates": "textos del avéstico reciente, quizá siglos 6–4 a. C.; puestos por escrito mucho después"
+  },
+  "yoruba-proverbs": {
+   "summary": "Los proverbios (owe) ocupan un lugar central en el habla y la enseñanza yorubas, en lo que hoy es el suroeste de Nigeria, Benín y Togo. Los dichos aquí citados fueron recopilados y traducidos por el funcionario colonial británico A. B. Ellis, de modo que la redacción inglesa es suya y los dichos son anteriores a su registro.",
+   "dates": "tradición oral de antigüedad incierta; los dichos aquí citados se registraron en 1894"
+  },
+  "akan-proverbs": {
+   "summary": "Los proverbios (ebe) transmiten buena parte de la enseñanza moral de los pueblos akan de la actual Ghana, entre ellos los asante (ashanti). Los dichos aquí citados proceden de la colección twi de J. G. Christaller de 1879, en la traducción anotada que publicó en 1916 el antropólogo colonial R. S. Rattray.",
+   "dates": "tradición oral de antigüedad incierta; recopilados en 1879 y traducidos en 1916"
+  },
+  "mozi": {
+   "summary": "Mozi (Mo Di) fue un pensador chino del período de los Reinos Combatientes y fundador de la escuela mohista. Frente a las lealtades graduadas de los confucianos defendió el cuidado imparcial (jian ai) de todas las personas, y se opuso a la guerra de agresión. El libro que lleva su nombre fue compilado por sus seguidores.",
+   "dates": "c. 470–391 a. C."
+  },
+  "taishang-ganying-pian": {
+   "summary": "El Taishang Ganying Pian es un libro moral taoísta anónimo que enseña que las buenas y las malas acciones traen su debida recompensa y su debido castigo. Combina la ética taoísta, la confuciana y la budista, y llegó a ser uno de los tratados religiosos más impresos de la China imperial tardía.",
+   "dates": "siglo 12 (dinastía Song)"
+  },
+  "zhuangzi": {
+   "summary": "Zhuang Zhou, conocido como Zhuangzi, fue un pensador chino del período de los Reinos Combatientes y, junto con Laozi, la principal voz temprana del taoísmo. El libro que lleva su nombre mezcla relatos, diálogos y bromas; los estudiosos suelen atribuirle los Capítulos Interiores y consideran el resto, incluido el relato de la muerte de su esposa, obra de seguidores posteriores.",
+   "dates": "c. 369–286 a. C. (fechas tradicionales)"
+  },
+  "prince-shotoku": {
+   "summary": "El príncipe Shōtoku fue regente de Japón bajo la emperatriz Suiko y un gran protector del budismo. El Nihongi (720) le atribuye la Constitución de los Diecisiete Artículos de 604, inspirada en ideales confucianos y budistas; algunos historiadores dudan de que la escribiera él mismo.",
+   "dates": "574–622"
+  },
+  "hesiod": {
+   "summary": "Hesíodo fue un poeta griego arcaico de Ascra, en Beocia, al que generalmente se sitúa en torno a la época de Homero. Su Teogonía narra el origen de los dioses, y sus Trabajos y días, dirigidos a su hermano Perses, ofrecen consejos prácticos y morales.",
+   "dates": "activo c. 750–650 a. C. (estimación de los estudiosos)"
+  },
+  "book-of-documents-authors": {
+   "summary": "El Libro de los Documentos presenta discursos y consejos atribuidos a los antiguos soberanos Yao, Shun y Yu y a ministros de las dinastías Xia, Shang y Zhou. Los estudiosos fechan sus capítulos de forma muy diversa: los más antiguos, a comienzos de los Zhou; los relativos a los primeros soberanos, al período de los Reinos Combatientes; y los capítulos del llamado Texto Antiguo, a reconstrucciones de los siglos 3 o 4 d. C.",
+   "dates": "capítulos escritos a lo largo de muchos siglos, desde los primeros Zhou hasta el siglo 4 d. C. (según los estudiosos)"
+  },
+  "great-law-of-peace": {
+   "summary": "La Gran Ley de la Paz (Gayanashagowa) es la constitución oral de la Confederación Haudenosaunee (iroquesa), atribuida tradicionalmente al Pacificador Dekanawidah y a su portavoz Hiawatha, y conservada mediante el wampum y la recitación. La fecha de su fundación es objeto de debate; las versiones inglesas se pusieron por escrito en el siglo 19 y a comienzos del 20.",
+   "dates": "tradición oral, a menudo fechada entre los siglos 12 y 15; versiones escritas desde finales del siglo 19"
+  },
+  "mencius": {
+   "summary": "Mencio (Meng Ke) fue un filósofo confuciano chino del período de los Reinos Combatientes, honrado tradicionalmente como el Segundo Sabio después de Confucio. Viajó de un Estado a otro aconsejando a los gobernantes, y enseñó que la naturaleza humana tiende al bien y que el soberano debe gobernar con benevolencia.",
+   "dates": "c. 371–289 a. C."
+  },
+  "hammurabi": {
+   "summary": "Hammurabi fue el sexto rey amorreo de Babilonia y sometió casi toda Mesopotamia al dominio babilónico. Es conocido sobre todo por el código de leyes promulgado en su nombre e inscrito en una estela de basalto que hoy se encuentra en el Louvre.",
+   "dates": "reinó c. 1792–1750 a. C."
+  },
+  "amenemope": {
+   "summary": "La Instrucción de Amenemope se presenta como los consejos del escriba Amenemope, hijo de Kanajt, a su hijo. Nada se sabe de él fuera del texto. La obra es conocida sobre todo por sus estrechos paralelos con una parte del libro bíblico de los Proverbios.",
+   "dates": "texto probablemente compuesto en el período ramésida (c. 1300–1075 a. C.)"
+  },
+  "kheti": {
+   "summary": "En la Enseñanza para el rey Merikara, un rey de Egipto, quizá llamado Jeti, aconseja a su hijo Merikara sobre cómo gobernar bien. Se desconoce el verdadero autor; el texto es probablemente una composición del Imperio Medio ambientada en el período anterior de división.",
+   "dates": "ambientado en el Primer Período Intermedio (c. 2150–2025 a. C.); probablemente compuesto en el Imperio Medio"
+  },
+  "billy-graham": {
+   "summary": "Billy Graham fue un predicador evangélico estadounidense cuyas campañas y libros lo convirtieron en una de las figuras cristianas más conocidas del siglo 20. En El Espíritu Santo (1978) volvió a contar la parábola de dos perros que pelean, uno bien alimentado y otro hambriento, como imagen de la lucha entre dos naturalezas dentro de una persona, relato que más tarde se popularizó, atribuido erróneamente a la tradición cheroqui, como el cuento de los dos lobos.",
+   "dates": "1918–2018"
+  },
+  "seneca": {
+   "summary": "Lucio Anneo Séneca, llamado habitualmente Séneca o Séneca el Joven, fue un filósofo estoico, estadista y dramaturgo romano que durante años sirvió como consejero del emperador Nerón. Sus ensayos y sus cartas a su amigo Lucilio están entre las obras más leídas del estoicismo romano.",
+   "dates": "c. 4 a. C.–65 d. C."
+  },
+  "oscar-wilde": {
+   "summary": "Oscar Wilde fue un poeta, dramaturgo y ensayista irlandés, nacido en Dublín en 1854 y activo más tarde en Londres. Es conocido por la novela El retrato de Dorian Gray (1891), la comedia La importancia de llamarse Ernesto (1895) y ensayos como El alma del hombre bajo el socialismo (1891). Murió en París en 1900.",
+   "dates": "1854–1900"
+  },
+  "plutarch": {
+   "summary": "Plutarco fue un filósofo platónico medio, biógrafo y ensayista griego, nacido en Queronea, en Beocia, y más tarde sacerdote del templo de Apolo en Delfos. Es conocido por las Vidas paralelas, una serie de biografías de griegos y romanos ilustres, y por las Moralia, una colección de ensayos. Al hacerse ciudadano romano recibió posiblemente el nombre de Lucio Mestrio Plutarco.",
+   "dates": "c. 45–c. 120 d. C."
+  },
+  "leo-tolstoy": {
+   "summary": "León Tolstói (Lev Nikoláyevich Tolstói) fue un novelista ruso, nacido en 1828 en la finca familiar de Yásnaya Poliana, al sur de Moscú. Es conocido sobre todo por las novelas Guerra y paz (1869) y Ana Karénina (1878). Tras una crisis moral y espiritual en la década de 1870, descrita en su Confesión (1882), escribió también ensayos y opúsculos sobre temas morales y religiosos. Murió en 1910.",
+   "dates": "1828–1910"
+  },
+  "theodore-roosevelt": {
+   "summary": "Theodore Roosevelt fue el 26.º presidente de los Estados Unidos, en el cargo de 1901 a 1909. Orador y escritor prolífico, habló a menudo del deber, del trabajo duro y del trato justo entre los ciudadanos.",
+   "dates": "1858–1919"
+  },
+  "shimon-ben-gamliel": {
+   "summary": "Simón ben Gamaliel, bisnieto de Hillel, fue un sabio y dirigente del pueblo judío poco antes de la destrucción del Segundo Templo. El Pirkei Avot recoge una sentencia de Simón, su hijo, identificado convencionalmente con él, que antepone la acción al estudio y a las muchas palabras.",
+   "dates": "c. 10 a. C. – c. 70 d. C. (fechas tradicionales)"
+  }
+ },
+ "sources": {
+  "analects": {
+   "summary": "Colección de breves dichos y conversaciones de Confucio y sus discípulos, reunida por generaciones posteriores de sus seguidores. Es el testimonio más directo de su enseñanza y uno de los Cuatro Libros del canon confuciano.",
+   "dates": "compiladas c. siglos 5.º–3.º a. C.; forma final c. siglo 2.º a. C. (dinastía Han)"
+  },
+  "babylonian-talmud": {
+   "summary": "Es el texto central del judaísmo rabínico después de la Biblia hebrea: la Mishná junto con la Guemará, que recoge las discusiones de generaciones de rabinos en Babilonia. Se fue formando a lo largo de varios siglos y alcanzó su forma definitiva hacia el siglo 6.º d. C.",
+   "dates": "compilado c. siglos 3.º–6.º d. C."
+  },
+  "pirkei-avot": {
+   "summary": "Tratado de la Mishná que reúne los dichos éticos de los primeros rabinos, desde los Hombres de la Gran Asamblea hasta las generaciones posteriores al Segundo Templo, con un sexto capítulo añadido más tarde. La Mishná fue compilada bajo la dirección del rabino Judá ha-Nasí hacia el año 200 d. C.",
+   "dates": "compilado c. 200 d. C."
+  },
+  "gospel-of-matthew": {
+   "summary": "Es el primer libro del Nuevo Testamento y narra la vida, la enseñanza, la muerte y la resurrección de Jesús, incluido el Sermón del Monte. La tradición lo atribuye al apóstol Mateo; la mayoría de los especialistas piensa que fue escrito de forma anónima hacia el 80–90 d. C., a partir del Evangelio de Marcos.",
+   "dates": "c. 80–90 d. C. (estimación académica)"
+  },
+  "gospel-of-luke": {
+   "summary": "Es el tercer evangelio del Nuevo Testamento; narra la historia de Jesús e incluye parábolas que no aparecen en ningún otro lugar, como la del buen samaritano y la del hijo pródigo. La tradición lo atribuye a Lucas, compañero de Pablo, y forma una obra en dos partes con los Hechos de los Apóstoles.",
+   "dates": "c. 80–90 d. C. (estimación académica más común)"
+  },
+  "acts-of-the-apostles": {
+   "summary": "Es la continuación del Evangelio de Lucas y narra la vida de las primeras comunidades cristianas y los viajes de Pablo. Al igual que el evangelio, la tradición lo atribuye a Lucas.",
+   "dates": "c. 80–90 d. C. (estimación académica más común)"
+  },
+  "romans": {
+   "summary": "La carta de Pablo a los cristianos de Roma, escrita hacia el 57 d. C., es la más extensa y sistemática de sus cartas. Los especialistas coinciden en que la escribió Pablo.",
+   "dates": "c. 57 d. C."
+  },
+  "philippians": {
+   "summary": "Carta afectuosa de Pablo a la iglesia que había fundado en Filipos, en Macedonia, escrita mientras estaba en prisión. Es una de las cartas que, según coinciden los especialistas, escribió el propio Pablo.",
+   "dates": "c. años 50 – comienzos de los 60 d. C."
+  },
+  "1-thessalonians": {
+   "summary": "Carta de Pablo a la joven iglesia de Tesalónica, en Macedonia. Se la suele considerar la más antigua de sus cartas conservadas y posiblemente el libro más antiguo del Nuevo Testamento.",
+   "dates": "c. 50 d. C."
+  },
+  "colossians": {
+   "summary": "Carta a la iglesia de Colosas, en Asia Menor, escrita en nombre de Pablo. La tradición la atribuye a Pablo; muchos especialistas creen que la escribió un seguidor después de su muerte, mientras que otros defienden la autoría paulina.",
+   "dates": "c. 60–80 d. C. (fecha discutida)"
+  },
+  "ephesians": {
+   "summary": "Carta sobre la unidad de la iglesia, escrita en nombre de Pablo y dirigida, según la tradición, a los cristianos de Éfeso; algunos especialistas la consideran una carta circular. La tradición la atribuye a Pablo; muchos especialistas modernos piensan que la escribió un seguidor posterior.",
+   "dates": "c. 62 d. C. (según la tradición) o c. 70–100 d. C. (según muchos especialistas)"
+  },
+  "1-timothy": {
+   "summary": "Es una de las tres epístolas pastorales y ofrece orientaciones a Timoteo, colaborador de Pablo, sobre cómo dirigir una iglesia. La tradición la atribuye a Pablo; la mayoría de los especialistas críticos piensa que fue escrita en su nombre algunas décadas después de su muerte.",
+   "dates": "c. años 60 d. C. (según la tradición) o finales del siglo 1.º – comienzos del 2.º d. C. (según muchos especialistas)"
+  },
+  "2-timothy": {
+   "summary": "Es una de las epístolas pastorales y se presenta como la última carta de Pablo a Timoteo, escrita desde la prisión. La tradición la atribuye a Pablo; muchos especialistas piensan que fue escrita en su nombre después de su muerte.",
+   "dates": "c. años 60 d. C. (según la tradición) o c. 90–140 d. C. (según muchos especialistas)"
+  },
+  "hebrews": {
+   "summary": "Es un sermón cristiano primitivo en forma de carta que anima a sus lectores a mantenerse firmes en la fe. Su autor es desconocido; durante mucho tiempo se atribuyó a Pablo, algo que hoy la mayoría de los especialistas pone en duda.",
+   "dates": "c. 60–95 d. C. (estimación académica)"
+  },
+  "epistle-of-james": {
+   "summary": "Breve carta del Nuevo Testamento de sabiduría práctica, que exhorta a sus lectores a llevar la fe a la práctica. La tradición la atribuye a Santiago, hermano de Jesús; su autoría y su fecha son objeto de debate.",
+   "dates": "mediados del siglo 1.º a mediados del siglo 2.º d. C. (fecha discutida)"
+  },
+  "leviticus": {
+   "summary": "Es el tercer libro de la Torá y establece las leyes de culto, pureza y santidad del antiguo Israel. Su Código de Santidad incluye el mandamiento de amar al prójimo como a uno mismo y de amar al extranjero.",
+   "dates": "forma final c. siglo 5.º a. C. (estimación académica)"
+  },
+  "exodus": {
+   "summary": "Es el segundo libro de la Torá y narra la liberación de Israel de la esclavitud en Egipto bajo la guía de Moisés y la alianza sellada en el monte Sinaí. Contiene los Diez Mandamientos.",
+   "dates": "forma final c. siglo 5.º a. C. (estimación académica)"
+  },
+  "deuteronomy": {
+   "summary": "Es el quinto libro de la Torá y se presenta como los discursos de despedida de Moisés a Israel antes de su entrada en la tierra prometida. Muchos especialistas vinculan su núcleo con las reformas religiosas de Judá en el siglo 7.º a. C.",
+   "dates": "núcleo c. siglo 7.º a. C.; forma final c. siglo 5.º a. C. (estimación académica)"
+  },
+  "joshua": {
+   "summary": "Es el sexto libro de la Biblia hebrea y narra la entrada de Israel en Canaán bajo el mando de Josué. La tradición lo atribuye a Josué; los especialistas modernos lo consideran parte de una historia editada a lo largo de los siglos 7.º y 6.º a. C.",
+   "dates": "c. siglos 7.º–6.º a. C. (estimación académica)"
+  },
+  "job": {
+   "summary": "Libro poético de la Biblia hebrea en el que un hombre justo que lo pierde todo discute con Dios y con sus amigos sobre por qué sufren los inocentes. Su autor es desconocido.",
+   "dates": "c. siglos 6.º–4.º a. C. (estimación académica)"
+  },
+  "psalms": {
+   "summary": "Colección de 150 cantos y oraciones de alabanza, lamento y acción de gracias (según la numeración judía y la del cristianismo occidental; las iglesias orientales incluyen algunos más), que hasta hoy se usan en el culto judío y cristiano. La tradición atribuye muchos salmos al rey David.",
+   "dates": "compuestos c. siglos 10.º–4.º a. C. o después; colección fijada c. siglo 1.º d. C. (estimación académica)"
+  },
+  "proverbs": {
+   "summary": "Colección de breves sentencias sobre la sabiduría, el trabajo, la palabra y la vida recta, perteneciente a la literatura sapiencial de la Biblia hebrea. La tradición la atribuye al rey Salomón, aunque reúne material de diversas fuentes y épocas.",
+   "dates": "reunido a lo largo de siglos; forma final c. siglos 5.º–4.º a. C. (estimación académica)"
+  },
+  "ecclesiastes": {
+   "summary": "Libro de la literatura sapiencial de la Biblia hebrea en el que Qohélet, el Predicador, reflexiona sobre la brevedad de la vida y la vanidad del afán humano. La tradición lo atribuye a Salomón; la mayoría de los especialistas lo sitúa en la época persa o helenística.",
+   "dates": "c. siglos 5.º–3.º a. C. (estimación académica)"
+  },
+  "micah": {
+   "summary": "Es uno de los doce profetas menores de la Biblia hebrea y lleva el nombre de Miqueas de Moréset. Condena la injusticia y contiene el conocido resumen que llama a practicar la justicia, amar la misericordia y caminar humildemente con Dios.",
+   "dates": "núcleo finales del siglo 8.º a. C.; editado posteriormente"
+  },
+  "zechariah": {
+   "summary": "Es uno de los doce profetas menores de la Biblia hebrea. Sus ocho primeros capítulos recogen las visiones del profeta Zacarías mientras se reconstruía el Templo después del exilio.",
+   "dates": "capítulos 1–8 c. 520–518 a. C.; capítulos 9–14 posteriores"
+  },
+  "samyutta-nikaya": {
+   "summary": "Es la tercera de las cinco colecciones de discursos del Canon pali y agrupa las enseñanzas del Buda por temas. Incluye el Dhammacakkappavattana Sutta, que según la tradición es el primer sermón del Buda, sobre las Cuatro Nobles Verdades.",
+   "dates": "tradición oral desde c. siglo 5.º a. C.; puesto por escrito c. siglo 1.º a. C."
+  },
+  "sutta-nipata": {
+   "summary": "Colección de discursos en verso y en prosa del Canon pali, que, según se considera en general, contiene parte de su material más antiguo. Incluye el Metta Sutta, sobre la bondad amorosa, y el Mangala Sutta, sobre las más altas bendiciones.",
+   "dates": "tradición oral desde c. siglo 5.º a. C.; puesto por escrito c. siglo 1.º a. C."
+  },
+  "dhammapada": {
+   "summary": "Colección de 423 versos en pali con la enseñanza del Buda, que forma parte del Canon pali. Es uno de los textos budistas más leídos y traducidos.",
+   "dates": "compilado c. siglo 3.º a. C. (las estimaciones varían)"
+  },
+  "essence-of-alan-watts": {
+   "summary": "Recopilación basada en la serie de televisión de Alan Watts de 1971, publicada en 1977, pocos años después de su muerte, y reeditada más tarde con el título You Are the Universe in Motion. La cita que aquí se muestra se cotejó con el escaneo de Internet Archive de The Essential Alan Watts (Celestial Arts), reedición de la edición de 1977; la edición de Millbrae de 1977 dice realize that it is play, mientras que la reedición dice realize it is play.",
+   "dates": "1977"
+  },
+  "the-book-watts": {
+   "summary": "Breve libro de Alan Watts, publicado en 1966, que se apoya en el Vedanta y el zen para cuestionar la sensación de ser un yo separado. La cita que aquí se muestra se cotejó con el escaneo de Internet Archive de la edición de Pantheon de 1966.",
+   "dates": "1966"
+  },
+  "what-if-money-talk": {
+   "summary": "Breve fragmento grabado de una de las conferencias de Alan Watts, muy difundido en internet con este título. No hemos podido localizar la conferencia original ni su fecha, y el texto que aquí se cita es una paráfrasis popular, no una transcripción.",
+   "dates": "desconocida"
+  },
+  "meditations": {
+   "summary": "Notas privadas que Marco Aurelio escribió en griego como reflexiones dirigidas a sí mismo, algunas de ellas durante sus campañas militares. Divididas en doce libros, probablemente nunca estuvieron destinadas a publicarse.",
+   "dates": "c. 170–180 d. C."
+  },
+  "enchiridion": {
+   "summary": "Breve manual con las enseñanzas centrales de Epicteto, compilado por su discípulo Arriano. Comienza distinguiendo lo que depende de nosotros de lo que no.",
+   "dates": "comienzos del siglo 2.º d. C."
+  },
+  "lives-of-eminent-philosophers": {
+   "summary": "Diez libros de biografías y dichos de filósofos griegos, desde los sabios más antiguos hasta Epicuro. El libro VII trata de Zenón de Citio y los estoicos; para muchos pensadores es nuestra principal fuente conservada.",
+   "dates": "probablemente primera mitad del siglo 3.º d. C."
+  },
+  "12-rules-for-life": {
+   "summary": "Libro de autoayuda de Jordan B. Peterson, publicado en 2018, que propone doce reglas prácticas para vivir basadas en la psicología, la mitología, la religión y relatos personales. Se convirtió en un éxito de ventas internacional.",
+   "dates": "2018"
+  },
+  "myth-of-sisyphus": {
+   "summary": "Ensayo filosófico de Albert Camus, publicado por primera vez en francés en 1942, que se pregunta si la vida merece ser vivida cuando carece de un sentido último. Termina con Sísifo empujando su roca cuesta arriba para siempre y con la conclusión de Camus de que hay que imaginarlo feliz.",
+   "dates": "1942"
+  },
+  "baden-powell-last-message": {
+   "summary": "Carta de despedida que Robert Baden-Powell preparó para los scouts del mundo, para que se publicara después de su muerte; apareció tras su fallecimiento en Kenia en enero de 1941. Contiene su consejo de procurar dejar el mundo un poco mejor de como lo encontraste.",
+   "dates": "escrito antes de 1941; publicado tras su muerte en 1941"
+  },
+  "kiss-principle": {
+   "summary": "La regla de diseño keep it simple, stupid (mantenlo simple, estúpido), registrada en la Marina de los Estados Unidos hacia 1960 y atribuida comúnmente al ingeniero de Lockheed Kelly Johnson. Sostiene que la mayoría de los sistemas funcionan mejor cuando se mantienen simples.",
+   "dates": "c. 1960"
+  },
+  "pareto-principle": {
+   "summary": "La observación de que, en muchos resultados, aproximadamente el 80 % de los efectos procede del 20 % de las causas. Lleva el nombre del economista italiano Vilfredo Pareto, quien observó que cerca del 80 % de la tierra de Italia pertenecía al 20 % de la población; Joseph Juran generalizó la idea y le dio su nombre.",
+   "dates": "trabajos de Pareto sobre la distribución, 1896–1906; desarrollado y bautizado por Juran desde 1941"
+  },
+  "peter-principle": {
+   "summary": "Libro humorístico de Laurence J. Peter y Raymond Hull, publicado en 1969, sobre el funcionamiento de las organizaciones. Su tesis central es que, en una jerarquía, todo empleado tiende a ascender hasta alcanzar su nivel de incompetencia.",
+   "dates": "1969"
+  },
+  "popular-sayings": {
+   "summary": "Dichos y atribuciones que circulan ampliamente, hoy sobre todo en internet, sin una fuente original rastreable. Las citas de este apartado se marcan como no verificadas o mal atribuidas y no cuentan en las puntuaciones mientras no se encuentre su origen.",
+   "dates": "desconocida"
+  },
+  "discourse-on-method": {
+   "summary": "Breve obra de René Descartes, publicada en francés en 1637, en la que describe cómo buscó un conocimiento cierto dudando de todo lo que podía ponerse en duda. La cuarta parte contiene la célebre afirmación pienso, luego existo.",
+   "dates": "1637"
+  },
+  "walden": {
+   "summary": "Relato de Henry David Thoreau, publicado en 1854, de los dos años que vivió en una cabaña junto a la laguna de Walden, en Massachusetts. Es una reflexión sobre la vida sencilla, la autosuficiencia y la atención a la naturaleza.",
+   "dates": "1854"
+  },
+  "story-of-philosophy": {
+   "summary": "Panorama divulgativo de Will Durant sobre los filósofos occidentales, de Platón a Dewey, publicado en 1926. Su capítulo sobre Aristóteles contiene la frase según la cual somos lo que hacemos repetidamente, un resumen del propio Durant que a menudo se cita como si fueran palabras de Aristóteles.",
+   "dates": "1926"
+  },
+  "mindset": {
+   "summary": "Libro de Carol S. Dweck, publicado en 2006, sobre la diferencia entre una mentalidad fija, que considera la capacidad como algo dado, y una mentalidad de crecimiento, que la ve como algo que puede desarrollarse.",
+   "dates": "2006"
+  },
+  "paradox-of-choice": {
+   "summary": "Libro de Barry Schwartz, publicado en 2004, que sostiene que la abundancia de opciones puede traer ansiedad y arrepentimiento en lugar de satisfacción.",
+   "dates": "2004"
+  },
+  "bhagavad-gita": {
+   "summary": "Diálogo en sánscrito de 700 versos entre el príncipe Arjuna y Krishna, su auriga, situado dentro de la epopeya del Mahabharata. Atribuido tradicionalmente al sabio Vyasa, es uno de los textos más venerados del hinduismo.",
+   "dates": "c. siglos 2–1 a. C. (las estimaciones van del siglo 5 a. C. al siglo 2 d. C.)"
+  },
+  "tao-te-ching": {
+   "summary": "Breve clásico de 81 capítulos sobre el Tao, el Camino, y su poder o virtud, atribuido tradicionalmente a Laozi. Es el texto fundacional del taoísmo y uno de los libros más traducidos del mundo.",
+   "dates": "c. siglo 4 a. C. (las estimaciones van del siglo 6 al siglo 3 a. C.)"
+  },
+  "great-learning": {
+   "summary": "Breve texto confuciano sobre el cultivo de uno mismo y el buen gobierno, originalmente un capítulo del Libro de los ritos. El erudito neoconfuciano Zhu Xi lo incluyó entre los Cuatro Libros en el siglo XII; la tradición lo vincula con Confucio y su discípulo Zengzi.",
+   "dates": "c. siglos 5–2 a. C. (fecha discutida)"
+  },
+  "quran": {
+   "summary": "La escritura central del islam, compuesta por 114 suras (capítulos), que los musulmanes consideran la palabra de Dios revelada al profeta Mahoma. Las traducciones usadas aquí son de J. M. Rodwell y Marmaduke Pickthall.",
+   "dates": "revelado c. 610–632 d. C.; texto canónico compilado c. 650 d. C."
+  },
+  "sahih-al-bukhari": {
+   "summary": "Colección de hadices, relatos de los dichos y hechos del profeta Mahoma, compilada por Muhammad al-Bujari (810–870 d. C.). Los musulmanes suníes la consideran la más auténtica de las colecciones de hadices.",
+   "dates": "compilado en el siglo 9 d. C."
+  },
+  "sahih-muslim": {
+   "summary": "Colección de hadices compilada por Muslim ibn al-Hajjaj (c. 815–875 d. C.; su año de nacimiento es incierto). Los musulmanes suníes la consideran, junto con el Sahih al-Bujari, una de las dos colecciones más auténticas.",
+   "dates": "compilado en el siglo 9 d. C."
+  },
+  "sunan-abi-dawud": {
+   "summary": "Colección de hadices compilada por Abu Dawud al-Siyistani (817–889 d. C.), una de las seis grandes colecciones de hadices del islam suní.",
+   "dates": "compilado en el siglo 9 d. C."
+  },
+  "jami-at-tirmidhi": {
+   "summary": "Colección de hadices compilada por Muhammad ibn Isa al-Tirmidhi (824–892 d. C.), una de las seis grandes colecciones de hadices del islam suní. Al-Tirmidhi anota su propia valoración de la fiabilidad de muchos relatos.",
+   "dates": "compilado en el siglo 9 d. C."
+  },
+  "sunan-ibn-majah": {
+   "summary": "Colección de hadices compilada por Ibn Mayah (824–887 d. C.), considerada la sexta de las seis grandes colecciones de hadices del islam suní. Contiene algunos relatos calificados de débiles, por lo que cada narración se evalúa por separado.",
+   "dates": "compilado en el siglo 9 d. C."
+  },
+  "nicomachean-ethics": {
+   "summary": "La principal obra de Aristóteles sobre ética, probablemente basada en sus lecciones en el Liceo. Se pregunta qué hace que una vida humana sea buena y describe la virtud como el hábito de elegir el término medio entre el exceso y el defecto.",
+   "dates": "c. siglo 4 a. C."
+  },
+  "apology": {
+   "summary": "Relato de Platón del discurso que Sócrates pronunció en su propia defensa durante su juicio en Atenas en el año 399 a. C. Contiene su declaración de que una vida sin examen no merece ser vivida.",
+   "dates": "c. 399–390 a. C."
+  },
+  "gorgias": {
+   "summary": "Diálogo de Platón en el que Sócrates interroga al orador Gorgias y a sus seguidores sobre la retórica, el poder y la justicia. En él Sócrates sostiene que es mejor padecer una injusticia que cometerla.",
+   "dates": "c. década de 380 a. C."
+  },
+  "cratylus": {
+   "summary": "Diálogo de Platón sobre si los nombres pertenecen a las cosas por naturaleza o por convención. En él Sócrates recoge el dicho de Heráclito de que no es posible bañarse dos veces en el mismo río.",
+   "dates": "c. siglo 4 a. C."
+  },
+  "odyssey": {
+   "summary": "Poema épico en 24 cantos atribuido a Homero, que narra el viaje de diez años de Odiseo de regreso a casa tras la guerra de Troya. En el canto XIV, el porquero Eumeo lo recibe, disfrazado de mendigo, como a un huésped de honor.",
+   "dates": "c. siglo 8 a. C. (las estimaciones varían)"
+  },
+  "epidemics": {
+   "summary": "Siete libros de notas clínicas y observaciones sobre la enfermedad pertenecientes al Corpus hipocrático. Se atribuyen tradicionalmente a Hipócrates, aunque su autoría es incierta; el libro I contiene el consejo al médico de ayudar o, al menos, no causar daño.",
+   "dates": "c. finales del siglo 5 – siglo 4 a. C."
+  },
+  "acaranga-sutra": {
+   "summary": "El primero de los doce Angas, las escrituras centrales del jainismo shvetambara (de los que se conservan once), y en general considerado el más antiguo. Expone la conducta de los monjes y monjas jainistas, con un fuerte énfasis en la no violencia hacia todos los seres vivos.",
+   "dates": "c. siglos 5–3 a. C. (primer libro c. siglos 5–4 a. C.; segundo libro posterior)"
+  },
+  "essay-on-criticism": {
+   "summary": "Poema en pareados rimados de Alexander Pope, publicado en 1711, sobre el arte de escribir y de juzgar la literatura. Muchos de sus versos se volvieron proverbiales, entre ellos el que advierte que un poco de saber es cosa peligrosa.",
+   "dates": "1711"
+  },
+  "pensees": {
+   "summary": "Fragmentos que Blaise Pascal escribió con vistas a una defensa de la fe cristiana, inconclusos a su muerte en 1662 y publicados en 1670. Reflexionan sobre la inquietud humana, los límites de la razón y la búsqueda de Dios.",
+   "dates": "escrito entre la década de 1650 y 1662; publicado en 1670"
+  },
+  "franklin-autobiography": {
+   "summary": "Relato inacabado de Benjamin Franklin sobre su vida, escrito en varias etapas a partir de 1771 y publicado por primera vez, en francés, en 1791. Incluye su plan de trece virtudes, practicadas una por semana.",
+   "dates": "escrita 1771–1790; publicada por primera vez en 1791"
+  },
+  "citizen-of-the-world": {
+   "summary": "Serie de cartas de Oliver Goldsmith, escritas con la voz de un filósofo chino ficticio residente en Londres, publicadas primero en un periódico y reunidas luego en un libro en 1762. A través de la mirada de su visitante, Goldsmith satiriza con suavidad la vida inglesa.",
+   "dates": "1762 (como libro; cartas publicadas por primera vez en 1760–61)"
+  },
+  "gulag-archipelago": {
+   "summary": "Historia en tres volúmenes de Solzhenitsyn sobre el sistema soviético de campos de trabajos forzados, construida a partir de su propio encarcelamiento y del testimonio de numerosos antiguos presos. Se publicó por primera vez en París en 1973 y no se publicó abiertamente en la Unión Soviética hasta 1989.",
+   "dates": "escrito 1958–1968; publicado en 1973"
+  },
+  "live-not-by-lies": {
+   "summary": "Breve ensayo que Solzhenitsyn dio a conocer el 12 de febrero de 1974, el día de su detención, poco antes de ser expulsado de la Unión Soviética. Pide a la gente corriente no derrocar nada, sino solo negarse, cada uno personalmente, a participar en la mentira.",
+   "dates": "1974"
+  },
+  "brothers-karamazov": {
+   "summary": "La última novela de Dostoievski, publicada primero por entregas en 1879–80. A través de tres hermanos, el asesinato de su padre y el stárets Zósima, sopesa la fe y la duda, la libertad y la responsabilidad.",
+   "dates": "1879–1880"
+  },
+  "essays-of-montaigne": {
+   "summary": "Los Ensayos de Montaigne, una colección de 107 ensayos en tres libros, publicada por primera vez en 1580 y ampliada en 1588. Apoyándose en los autores clásicos y en su propia experiencia, abarcan desde la amistad y la soledad hasta la muerte y los límites del conocimiento.",
+   "dates": "1580; ampliada en 1588"
+  },
+  "spinoza-ethics": {
+   "summary": "La obra principal de Spinoza, expuesta al modo de la geometría, con definiciones, proposiciones y demostraciones. Avanza desde Dios y la naturaleza hasta las emociones humanas y sostiene que la libertad y la beatitud se alcanzan por medio del entendimiento. Se publicó poco después de su muerte, en 1677.",
+   "dates": "terminada c. 1675; publicada en 1677"
+  },
+  "groundwork-metaphysic-of-morals": {
+   "summary": "Una obra breve en la que Kant busca el principio supremo de la moralidad y lo formula como imperativo categórico, con las fórmulas de la ley universal y de la humanidad como fin en sí misma. La traducción inglesa de dominio público de T. K. Abbott lleva por título Fundamental Principles of the Metaphysic of Morals.",
+   "dates": "1785"
+  },
+  "counsels-and-maxims": {
+   "summary": "Consejos prácticos para vivir bien, que forman parte de los Aforismos sobre la sabiduría de la vida, incluidos en Parerga y paralipómena (1851) de Schopenhauer. T. Bailey Saunders los publicó en inglés con este título.",
+   "dates": "1851"
+  },
+  "twilight-of-the-idols": {
+   "summary": "Un libro breve que Nietzsche escribió en 1888 y publicó en enero de 1889, con el subtítulo Cómo se filosofa con el martillo. Se abre con una serie de aforismos incisivos, Sentencias y flechas (titulados Maxims and Missiles en la traducción de Ludovici), antes de ocuparse de Sócrates, de la moral y de la cultura de su tiempo.",
+   "dates": "escrito en 1888; publicado en 1889"
+  },
+  "works-of-love": {
+   "summary": "Una serie de reflexiones cristianas que Kierkegaard publicó con su propio nombre en 1847. Toman como tema el mandamiento de amar al prójimo y se preguntan qué significa que el amor sea un deber y una obra.",
+   "dates": "1847"
+  },
+  "the-hero-with-a-thousand-faces": {
+   "summary": "El estudio de mitología comparada de Campbell, de 1949, publicado por primera vez en la Bollingen Series. Sostiene que los relatos de héroes de muchas culturas, entre ellos los de Osiris, el Buda y Moisés, comparten un mismo patrón subyacente de partida, iniciación y regreso, al que llamó monomito.",
+   "dates": "1949"
+  },
+  "the-power-of-myth": {
+   "summary": "El libro que acompaña a Joseph Campbell and the Power of Myth, seis conversaciones con el periodista Bill Moyers filmadas durante los dos últimos veranos de la vida de Campbell y emitidas por PBS en 1988. En ellas Campbell habla del viaje del héroe, del lugar del mito en la vida moderna y de su consejo de seguir tu dicha.",
+   "dates": "1988"
+  },
+  "a-joseph-campbell-companion": {
+   "summary": "Una colección póstuma de dichos breves, publicada en 1991 a partir de material reunido por Diane K. Osbon, quien afirmó haberlos anotado en sus diarios durante años de trato con Campbell. Como las frases fueron recogidas por una oyente y no escritas por Campbell, su redacción exacta depende de las notas de ella.",
+   "dates": "1991"
+  },
+  "7-habits": {
+   "summary": "El libro de autoayuda y de empresa de Stephen R. Covey, publicado por primera vez en 1989. Expone siete hábitos para la eficacia personal y profesional y antepone el carácter a la técnica.",
+   "dates": "1989"
+  },
+  "atomic-habits": {
+   "summary": "El libro de James Clear de 2018 sobre cómo crear buenos hábitos y abandonar los malos. Su idea central es que los cambios pequeños y fáciles, repetidos a diario, se suman hasta convertirse en grandes y transforman poco a poco la forma en que nos vemos a nosotros mismos.",
+   "dates": "2018"
+  },
+  "the-obstacle-is-the-way": {
+   "summary": "El libro de Ryan Holiday de 2014 sobre cómo convertir los obstáculos en oportunidades. Su título y su tema proceden de un pasaje de las Meditaciones de Marco Aurelio (V, 20) según el cual lo que se interpone en el camino se convierte en el camino.",
+   "dates": "2014"
+  },
+  "ego-is-the-enemy": {
+   "summary": "El cuarto libro de Ryan Holiday, publicado en 2016, sobre cómo el ego obstaculiza la ambición, el éxito y la recuperación tras el fracaso.",
+   "dates": "2016"
+  },
+  "subtle-art": {
+   "summary": "El superventas de autoayuda de Mark Manson, de 2016. Sostiene que la lucha es lo que da sentido a la vida y que perseguir una positividad constante solo nos hace sentir peor.",
+   "dates": "2016"
+  },
+  "ted-radio-hour-shame": {
+   "summary": "Un segmento del programa TED Radio Hour de NPR, emitido el 11 de marzo de 2013, en el que Brené Brown conversa con el presentador Guy Raz sobre su investigación acerca de la vergüenza y la vulnerabilidad. NPR publica una transcripción.",
+   "dates": "2013"
+  },
+  "mans-search-for-meaning": {
+   "summary": "El relato de Viktor Frankl, de 1946, sobre sus años como prisionero en campos de concentración nazis, seguido de una exposición de la logoterapia. Describe cómo encontrar sentido a través del trabajo, del amor a otra persona y de afrontar con dignidad el sufrimiento inevitable.",
+   "dates": "1946"
+  },
+  "the-power-of-now": {
+   "summary": "La guía de Eckhart Tolle, de 1997, para vivir en el momento presente, con sencillos ejercicios de observación de uno mismo. Oprah Winfrey la recomendó, y se ha traducido a 33 idiomas.",
+   "dates": "1997"
+  },
+  "naval-podcast": {
+   "summary": "El pódcast de Naval Ravikant, publicado con transcripciones en nav.al, con episodios breves sobre la felicidad, la riqueza y la filosofía. La serie de 2020 sobre la felicidad incluye el episodio Desire Is a Contract You Make to Be Unhappy.",
+   "dates": "2018–actualidad"
+  },
+  "fear-setting": {
+   "summary": "Una entrada de 2017 del blog de Tim Ferriss, adaptada de capítulos de La semana laboral de 4 horas (2007) y Herramientas de titanes (2016). Expone su ejercicio de fear-setting, que consiste en nombrar el peor escenario, aceptarlo y actuar de todos modos.",
+   "dates": "2017"
+  },
+  "huberman-lab": {
+   "summary": "El pódcast de salud y ciencia de Andrew Huberman, que comenzó en 2021. Los episodios se acompañan de notas, marcas de tiempo y transcripciones en hubermanlab.com; el episodio en solitario del 22 de noviembre de 2021 trata de la ciencia de la gratitud.",
+   "dates": "2021–actualidad"
+  },
+  "extreme-ownership-tedx": {
+   "summary": "La charla TEDx de Jocko Willink en la Universidad de Nevada, publicada en febrero de 2017. Describe una operación confusa en Ramadi (Irak) en 2006 y cómo asumir toda la responsabilidad por ella, en lugar de culpar a otros, le valió la confianza de su comandante.",
+   "dates": "2017",
+   "verification": "Cita comprobada en los subtítulos oficiales en inglés de la charla, publicados por TED (alojados en Amara por el equipo de TED)."
+  },
+  "structured-programming-with-go-to-statements": {
+   "summary": "Un artículo de Donald Knuth publicado en ACM Computing Surveys en diciembre de 1974, sobre la estructura y la eficiencia de los programas. Es la fuente de su célebre observación de que la optimización prematura es la raíz de todos los males, junto con su consejo de no descuidar el pequeño porcentaje crítico de un programa.",
+   "dates": "1974"
+  },
+  "merchant-of-venice": {
+   "summary": "Una comedia de William Shakespeare, escrita a finales de la década de 1590 e impresa por primera vez en 1600. En la escena del juicio (acto 4, escena 1), Porcia, disfrazada de abogado, aboga por la clemencia en un discurso que se convirtió en uno de los pasajes más conocidos de la lengua inglesa.",
+   "dates": "c. 1596–1599"
+  },
+  "instruction-of-ptahhotep": {
+   "summary": "Un texto sapiencial egipcio en el que un anciano visir aconseja a su hijo sobre la conducta, el habla, la humildad y la justicia. Se conserva principalmente en el Papiro Prisse y figura entre los libros de instrucción moral más antiguos del mundo.",
+   "dates": "copias del Imperio Medio, c. siglos 20–19 a. C."
+  },
+  "soul-of-the-indian": {
+   "summary": "El breve relato de Charles Eastman sobre la religión y la vida moral de los dakotas tal como él las conoció antes del contacto con la cultura blanca. Escribe a la vez como alguien de dentro y como converso al cristianismo, y a menudo generaliza sobre los pueblos nativos en su conjunto.",
+   "dates": "1911"
+  },
+  "taittiriya-upanishad": {
+   "summary": "Uno de los Upanishads principales, vinculado al Yajurveda Negro. Su primera parte termina con la célebre exhortación de un maestro al alumno que concluye sus estudios: di la verdad, cumple tu deber y honra a tu madre, a tu padre, a tu maestro y a tu huésped.",
+   "dates": "c. siglos 6–5 a. C."
+  },
+  "brihadaranyaka-upanishad": {
+   "summary": "Uno de los Upanishads más antiguos y extensos, vinculado al Yajurveda Blanco. Contiene los diálogos del sabio Yajnavalkya sobre el yo y la parábola del Da Da Da del trueno: dominio de sí, generosidad y compasión.",
+   "dates": "c. siglos 7–6 a. C."
+  },
+  "mahabharata": {
+   "summary": "La gran epopeya sánscrita de la guerra entre los Pándavas y los Káuravas, y uno de los poemas más largos jamás compuestos. Además del relato, contiene largas enseñanzas sobre el dharma, entre ellas la Bhagavad Gita y el Anusasana Parva, sobre el deber y la conducta.",
+   "dates": "c. siglo 4 a. C. – siglo 4 d. C."
+  },
+  "uttaradhyayana-sutra": {
+   "summary": "Una escritura jainista svetámbara de 36 lecciones, considerada tradicionalmente el último sermón de Mahavira. Enseña la vida monástica mediante versos, parábolas y diálogos, con frecuentes recordatorios de lo breve que es la vida.",
+   "dates": "c. siglos 3–1 a. C. (partes más antiguas); el canon svetámbara se fijó en el siglo 5 d. C."
+  },
+  "tirukkural": {
+   "summary": "Una obra clásica tamil de 1330 dísticos organizados en 133 capítulos sobre la virtud, la riqueza y el amor. Se aprecia por su ética amplia y en gran medida no sectaria, y es una de las obras más traducidas de la literatura india.",
+   "dates": "c. siglo 1 a. C. – siglo 5 d. C. (las estimaciones varían)"
+  },
+  "gulistan": {
+   "summary": "La colección de Saadi de relatos breves, versos y máximas en ocho capítulos, sobre los reyes, los derviches, el contento, el silencio, la juventud, la vejez, la educación y la conducta. Durante siglos fue un texto escolar habitual en el mundo de habla persa.",
+   "dates": "1258"
+  },
+  "hidden-words": {
+   "summary": "Una breve colección de 71 aforismos árabes y 82 persas de Bahá’u’lláh, escrita en Bagdad, sobre la vida espiritual y moral. La traducción inglesa de referencia es la de Shoghi Effendi.",
+   "dates": "c. 1858"
+  },
+  "avesta": {
+   "summary": "Los textos sagrados del zoroastrismo, en lengua avéstica. Además de los Gathas y la liturgia, incluye los Yashts, himnos dedicados a divinidades concretas; el Mihr Yasht alaba a Mitra como guardián de los pactos y de la verdad.",
+   "dates": "compuesto c. 1500–400 a. C.; puesto por escrito c. siglos 5–6 d. C."
+  },
+  "yoruba-speaking-peoples": {
+   "summary": "Etnografía de A. B. Ellis, oficial del ejército británico en África Occidental. Su capítulo sobre proverbios ofrece varios cientos de dichos yorubas traducidos al inglés; el enfoque refleja las actitudes coloniales de su tiempo, pero los proverbios se recogen junto con sus originales en yoruba.",
+   "dates": "1894"
+  },
+  "ashanti-proverbs": {
+   "summary": "Traducción inglesa de R. S. Rattray, con texto en twi y notas, de más de 800 proverbios escogidos de la colección twi de J. G. Christaller publicada en 1879. Su subtítulo refleja las actitudes coloniales de la época, pero sigue siendo un registro temprano de referencia de los proverbios akan.",
+   "dates": "1916"
+  },
+  "mozi": {
+   "summary": "Los escritos reunidos de la escuela moísta, que lleva el nombre de su fundador. Sus capítulos centrales defienden el cuidado imparcial de todos y se oponen a la guerra de agresión y al despilfarro, a menudo en tres versiones que podrían proceder de distintas ramas de la escuela.",
+   "dates": "c. siglos V–III a. C."
+  },
+  "taishang-ganying-pian": {
+   "summary": "Breve tratado taoísta que enumera las buenas y las malas acciones y las recompensas y castigos que acarrean. Muy impreso y repartido gratuitamente como obra meritoria, fue traducido por James Legge con el título The Thai-Shang Tractate of Actions and Their Retributions.",
+   "dates": "siglo XII"
+  },
+  "zhuangzi": {
+   "summary": "El segundo gran clásico del taoísmo, en 33 capítulos de relatos, diálogos y reflexiones sobre la libertad, el cambio y los límites del conocimiento. Por lo general solo los Capítulos Interiores se atribuyen al propio Zhuangzi.",
+   "dates": "c. siglos IV–II a. C."
+  },
+  "seventeen-article-constitution": {
+   "summary": "Conjunto de diecisiete preceptos morales para los funcionarios, recogido en el Nihongi y atribuido al príncipe Shōtoku. Comienza ensalzando la armonía y se inspira en las ideas confucianas del orden y en la reverencia budista; era una guía de conducta más que una constitución en el sentido moderno.",
+   "dates": "604 (según la fecha del Nihongi, 720)"
+  },
+  "galatians": {
+   "summary": "Carta del Nuevo Testamento dirigida por el apóstol Pablo a las primeras comunidades cristianas de Galacia, en Anatolia. Sostiene que los seguidores de Jesús que no son judíos no están obligados a observar la Ley mosaica, en especial la circuncisión, y concluye con consejos para vivir según el Espíritu. Los especialistas coinciden en que es obra del propio Pablo.",
+   "dates": "finales de los años 40–principios de los 50 d. C. (opinión mayoritaria de los especialistas)"
+  },
+  "works-and-days": {
+   "summary": "Poema didáctico de 828 versos de Hesíodo, compuesto en hexámetros dactílicos hacia el 700 a. C. En su centro hay un almanaque de labrador dirigido a su hermano Perses, rodeado de mitos como el de Pandora y el de las edades de la humanidad, y de consejos sobre el trabajo, la justicia y la sensatez.",
+   "dates": "c. 700 a. C."
+  },
+  "book-of-documents": {
+   "summary": "Uno de los Cinco Clásicos de la literatura china antigua, colección de discursos y documentos atribuidos a antiguos gobernantes y ministros, y uno de los fundamentos del pensamiento político chino durante más de dos milenios. En el siglo XVII, el erudito Yan Ruoqu convenció a la mayoría de los especialistas de que los capítulos del Texto Antiguo del texto transmitido eran falsificaciones del siglo III o IV d. C.",
+   "dates": "compilado a lo largo de muchos siglos; el texto transmitido incluye capítulos del Texto Antiguo considerados reconstrucciones de los siglos III–IV d. C."
+  },
+  "genesis": {
+   "summary": "El primer libro de la Torá, que narra la creación del mundo, la vida de los primeros seres humanos en el jardín del Edén y las historias de Noé, Abraham, Isaac, Jacob y José. En su segundo relato de la creación, el primer ser humano es puesto en el jardín para que lo cultive y lo guarde.",
+   "dates": "forma final c. siglo V a. C. (estimación de los especialistas)"
+  },
+  "constitution-of-the-five-nations": {
+   "summary": "Edición de Arthur C. Parker de la Gran Ley de la Confederación Haudenosaunee (iroquesa), publicada por el Museo del Estado de Nueva York en 1916. Se basa sobre todo en un manuscrito compilado por el mohawk Seth Newhouse y revisado por Albert Cusick, junto con una versión preparada por un comité de jefes de las Seis Naciones.",
+   "dates": "1916"
+  },
+  "anguttara-nikaya": {
+   "summary": "La cuarta de las cinco colecciones de discursos del Canon pali. Sus varios miles de discursos, atribuidos al Buda y a sus principales discípulos, se ordenan en once libros según el número de elementos que enumera cada enseñanza.",
+   "dates": "tradición oral desde c. siglo V a. C.; puesto por escrito c. siglo I a. C."
+  },
+  "mencius": {
+   "summary": "Antología de conversaciones y anécdotas del filósofo Mencio, muchas de ellas con gobernantes del período de los Reinos Combatientes. Es uno de los clásicos confucianos y expone su filosofía moral y política del gobierno benevolente.",
+   "dates": "siglo IV a. C. (compilado por sus discípulos, según los especialistas)"
+  },
+  "code-of-hammurabi": {
+   "summary": "Texto jurídico babilónico en acadio babilónico antiguo, promulgado en nombre del rey Hammurabi e inscrito en una estela de basalto redescubierta en Susa en 1901. Un prólogo y un epílogo enmarcan unas 280 leyes y presentan al rey como designado para traer la justicia al país.",
+   "dates": "c. 1753 a. C."
+  },
+  "instruction-of-amenemope": {
+   "summary": "Texto sapiencial egipcio de treinta capítulos de consejos, presentados como dirigidos por el escriba Amenemope a su hijo. Refleja la llamada Era de la Piedad Personal del Reino Nuevo y es conocido por su semejanza con una parte del libro de los Proverbios.",
+   "dates": "probablemente período ramésida, c. 1300–1075 a. C."
+  },
+  "teaching-for-merykara": {
+   "summary": "Instrucción en egipcio medio en la que un rey del Primer Período Intermedio aconseja a su hijo Merikara sobre cómo ser un buen rey y evitar el mal, incluido cómo tratar a los débiles y juzgar con justicia.",
+   "dates": "probablemente Reino Medio, c. 2025–1700 a. C."
+  },
+  "gospel-of-john": {
+   "summary": "El cuarto evangelio del Nuevo Testamento, que narra la vida, la enseñanza, la muerte y la resurrección de Jesús. La tradición lo atribuye al apóstol Juan; el propio texto señala como su fuente a un discípulo sin nombre, el discípulo amado de Jesús, y la mayoría de los especialistas sitúan su redacción final hacia el 90–100 d. C.",
+   "dates": "c. 90–100 d. C. (estimación de los especialistas)"
+  },
+  "1-corinthians": {
+   "summary": "Carta de Pablo a la comunidad cristiana de Corinto, en Grecia, escrita para afrontar problemas surgidos allí, probablemente desde Éfeso a mediados de los años 50 d. C. Incluye el célebre pasaje sobre el amor del capítulo 13. Los especialistas coinciden en que Pablo la escribió.",
+   "dates": "c. 53–57 d. C."
+  },
+  "2-corinthians": {
+   "summary": "Otra carta de Pablo, que figura junto con Timoteo como remitente, a los cristianos de Corinto, fechada por lo general después de que Pablo dejara Éfeso para ir a Macedonia. Los especialistas apenas dudan de que Pablo la escribiera, aunque debaten si fue originalmente una sola carta o si se compuso a partir de dos o más cartas suyas.",
+   "dates": "mediados de los años 50 d. C. (estimación de los especialistas)"
+  },
+  "holy-spirit-activating-gods-power": {
+   "summary": "Libro de Billy Graham publicado en 1978 sobre la obra del Espíritu Santo en la vida cristiana. Su capítulo 7, La lucha interior del cristiano, incluye su parábola de los dos perros de un pescador esquimal, antecesora de la popular historia de internet de los dos lobos, que a menudo se atribuye erróneamente a la tradición cheroqui.",
+   "dates": "1978"
+  },
+  "letters-to-lucilius": {
+   "summary": "Colección de 124 cartas conservadas que Séneca escribió al final de su vida, tras retirarse del servicio de Nerón, dirigidas a su amigo Lucilio, entonces procurador de Sicilia. Concebidas como consejos prácticos para vivir bien, tratan del miedo, el duelo, la amistad, el tiempo y la muerte.",
+   "dates": "c. 62–65 d. C."
+  },
+  "soul-of-man-under-socialism": {
+   "summary": "Ensayo de Oscar Wilde, publicado por primera vez en la Fortnightly Review en febrero de 1891. Sostiene que la abolición de la propiedad privada liberaría a las personas para desarrollarse a sí mismas en lugar de pasarse la vida acumulando cosas.",
+   "dates": "1891"
+  },
+  "on-the-education-of-children": {
+   "summary": "Ensayo sobre la crianza de los hijos, conservado como la primera obra de las Moralia reunidas bajo el nombre de Plutarco. La tradición lo atribuye a Plutarco; los especialistas creen en general que no lo escribió él, aunque podría datar aproximadamente de su época. Es la única obra griega antigua completa sobre la educación de los niños que se ha conservado.",
+   "dates": "siglo I o II d. C."
+  },
+  "pamphlets": {
+   "summary": "Volumen de seis opúsculos de Tolstói, traducidos por Aylmer Maude y publicados por la Free Age Press en Christchurch, Inglaterra, en 1900. Reúne escritos breves sobre la vida cristiana personal, el patriotismo y el gobierno, la guerra, Dios, la religión y la moral, y los remedios sociales. Tres métodos de reforma, tomado del diario íntimo de Tolstói, figura en el opúsculo Algunos remedios sociales.",
+   "dates": "1900"
+  },
+  "discourses-of-epictetus": {
+   "summary": "Serie de lecciones informales del filósofo estoico Epicteto, puestas por escrito por su discípulo Arriano hacia el 108 d. C. Se conservan cuatro de los ocho libros originales. De tono práctico, instan a los alumnos a ocuparse de sus propios juicios y elecciones y no de las cosas que escapan a su control.",
+   "dates": "c. 108 d. C."
+  },
+  "wisdom-of-life": {
+   "summary": "La primera parte de los Aforismos sobre el arte de vivir (Aphorismen zur Lebensweisheit) de Schopenhauer, publicados en Parerga y paralipómena en 1851. T. Bailey Saunders la tradujo al inglés como The Wisdom of Life; su segundo capítulo sopesa lo que una persona es frente a lo que tiene y a cómo la ven los demás.",
+   "dates": "1851"
+  },
+  "winters-tale": {
+   "summary": "Obra tardía de William Shakespeare, impresa por primera vez en el Primer Folio de 1623. En el cuarto acto, el buhonero y pícaro Autólico canta por el camino una breve canción sobre un corazón alegre y uno triste.",
+   "dates": "c. 1609–1611"
+  },
+  "hamlet": {
+   "summary": "Tragedia de William Shakespeare, impresa por primera vez a comienzos del siglo XVII. En la escena 3 del acto I, el cortesano Polonio despide a su hijo Laertes, que parte al extranjero, con una sarta de preceptos paternos, entre ellos una advertencia sobre pedir y prestar dinero.",
+   "dates": "c. 1599–1601"
+  },
+  "way-to-wealth": {
+   "summary": "Prefacio de Benjamin Franklin de 1758 a Poor Richard Improved, en el que un anciano llamado el Padre Abraham va encadenando los dichos sobre el ahorro del Pobre Ricardo, el autor ficticio del almanaque. Se imprime a menudo por separado, y sus dichos son en su mayoría proverbios que Franklin recopiló más que creó él mismo.",
+   "dates": "1758"
+  },
+  "that-we-ought-not-to-borrow": {
+   "summary": "Breve ensayo de las Moralia de Plutarco que advierte contra el endeudamiento, con ejemplos y anécdotas. Plutarco sostiene que la gente pide prestado para guardar las apariencias y así vende su libertad al prestamista.",
+   "dates": "c. 100 d. C."
+  },
+  "the-square-deal": {
+   "summary": "Discurso que el presidente Theodore Roosevelt pronunció el Día del Trabajo de 1903 en la feria de la Asociación Agrícola del Estado de Nueva York, en Syracuse. Sostiene que a todo ciudadano se le debe una oportunidad justa y que el trabajo honrado es un deber común a todos.",
+   "dates": "7 de septiembre de 1903"
+  },
+  "majjhima-nikaya": {
+   "summary": "La segunda de las cinco colecciones de discursos del Canon pali, con 152 discursos de extensión media atribuidos al Buda y a sus principales discípulos. Incluye el Bhaddāli Sutta (MN 65), en el que el Buda recomienda comer una sola vez al día.",
+   "dates": "tradición oral desde c. siglo V a. C.; puesto por escrito c. siglo I a. C."
+  }
  }
 }
