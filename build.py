@@ -74,6 +74,7 @@ td.s::before{content:"Moral Rank "}}
 .seed blockquote{margin:0;font-size:1.35rem;line-height:1.5}
 .cite{margin-top:.75rem;font-size:.9rem;color:var(--muted)}.cite em{color:var(--fg)}
 .summary{font-size:1.05rem}
+.story{margin:2rem 0;padding:0 0 0 1.25rem;border-left:4px solid var(--accent-soft)}.story h2{margin-top:0}.story p{font-size:1.05rem;line-height:1.7;max-width:42rem}
 .quotes{list-style:none;padding:0;margin:1rem 0;max-height:36rem;overflow-y:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .quotes li{padding:1.1rem .25rem;border-bottom:1px solid var(--line)}.quotes li:last-child{border-bottom:0}
 .quotes blockquote{margin:0 0 .4rem}
@@ -678,6 +679,12 @@ def book_ld(bk):
     return o
 
 
+def story_block(story):
+    """The optional `story` of a concept (SPEC 3.1): plain paragraphs under a small heading; validate.py checks every quotation."""
+    paras = "".join(f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", story) if p.strip())
+    return f'<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>{paras}</section>'
+
+
 for c in D["concepts"]:
     b = BD[c["slug"]]; qs = quotes_by.get(c["slug"], [])
     body = f'<p class="label">Maxim</p><h1 class="maxim">{esc(c["maxim"])}</h1>'
@@ -693,6 +700,8 @@ for c in D["concepts"]:
     body += share_block(c["maxim"], f"maxims/{c['slug']}/")
     if c.get("hold"):
         body += f'<p class="note"><strong>On hold for The 42:</strong> {esc(c["hold"])}</p>'
+    if c.get("story"):
+        body += story_block(c["story"])
     rest, items = [], ""
     for t, vis, fold in tradition_folds(qs, si):
         if vis:
