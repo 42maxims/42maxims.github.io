@@ -234,7 +234,7 @@ class Pages:
         return (f'<li>{self.quote_text(q)}<div class="cite">{self.who(q, up)}</div>{ech}'
                 f'<div class="meta">{"".join(f"<span>{p}</span>" for p in parts)}</div></li>')
 
-    def table(self, cs, up, why=False):
+    def table(self, cs, up, why=False, start=1):
         B, esc = self.B, self.B.esc
         rows = ""
         for i, c in enumerate(cs):
@@ -246,7 +246,7 @@ class Pages:
             ch = "".join(f'<span class="chip">{x}</span>' for x in chips if x)
             if why:
                 ch += f'<span class="chip why">{self.reason(c)}</span>'
-            rows += (f'<tr><td class="n">{i + 1}</td><td class="m"><a href="{up}{self.L}/maxims/{c["slug"]}/">{esc(self.maxim(c["slug"]))}</a>'
+            rows += (f'<tr><td class="n">{start + i}</td><td class="m"><a href="{up}{self.L}/maxims/{c["slug"]}/">{esc(self.maxim(c["slug"]))}</a>'
                      f'<div class="chips">{ch}</div></td><td class="s">{B.MR[c["slug"]]:.1f}</td></tr>')
         return (f'<table><tr><th>{self.s("th.n")}</th><th>{self.s("th.maxim")}</th><th class="s">{self.s("mr")}</th></tr>{rows}</table>')
 
@@ -276,7 +276,7 @@ class Pages:
         body = (f'<p class="lede">{self.s("home.lede")}</p><h1>{self.s("home.h1")}</h1><p class="sub">{self.s("home.sub")}</p>'
                 f'<p class="note">{self.s("home.note", q=len(B.qualifying), m=len(B.main), r=len(B.qualifying) - len(B.main))}</p>'
                 + self.table(B.main, up) + f'<h2 class="big">{self.s("emerging.h")}</h2><p>{self.s("emerging.p")}</p>'
-                + self.table(B.emerging, up, True))
+                + self.table(B.emerging, up, True, len(B.main) + 1))
         lst = B.item_list(self.s("home.h1"), [(self.maxim(c["slug"]), f"{L}/maxims/{c['slug']}/") for c in B.main])
         ldh = self.ldp("CollectionPage", "", self.s("home.title"), self.s("home.desc"), mainEntity=lst)
         B.write(f"{L}/index.html", self.page(self.s("home.title"), body, 0, "", self.s("home.desc"), jsonld=[ldh]))
