@@ -1,0 +1,323 @@
+{
+ "_about": "Translations of our own writing into de: maxim lines, summaries and stories (by concept slug), theme titles and intros, tradition names. AI-assisted, reviewed by the maintainers. Quotes are never translated here (SPEC §3.5).",
+ "maxims": {
+  "golden-rule": {
+   "maxim": "Behandle andere so, wie du selbst behandelt werden möchtest.",
+   "summary": "Vielleicht die am weitesten verbreitete Lebensregel. Lange bevor diese Traditionen einander lesen konnten, gelangte jede von ihnen zu derselben stillen Probe: Bevor du handelst, versetze dich in die Lage des anderen."
+  },
+  "life-is-suffering": {
+   "maxim": "Zum Leben gehört Leid; nimm es als Erstes an.",
+   "summary": "Kein Rat der Verzweiflung, sondern ein Ausgangspunkt. Wenn wir die Härte des Lebens ehrlich benennen, können wir ihr mit Mut statt mit Bestürzung begegnen."
+  },
+  "desire-is-the-root-of-suffering": {
+   "maxim": "Das Begehren ist die Wurzel des Leidens.",
+   "summary": "Viel von unserem Schmerz rührt nicht von dem her, was geschieht, sondern von unserem Verlangen, dass es anders sein möge. Lockere den Griff, und die Last wird leichter."
+  },
+  "be-present": {
+   "maxim": "Sei gegenwärtig: Das Leben findet im Hier und Jetzt statt.",
+   "summary": "Die Vergangenheit ist vorbei, und die Zukunft ist noch nicht da. Nur im gegenwärtigen Augenblick können wir wirklich leben, handeln und genießen."
+  },
+  "take-care-of-yourself": {
+   "maxim": "Behandle dich wie jemanden, für dessen Wohl du verantwortlich bist.",
+   "summary": "Oft sorgen wir für andere besser als für uns selbst. Lass dieselbe Freundlichkeit und Disziplin auch dir selbst zukommen."
+  },
+  "embrace-the-struggle": {
+   "maxim": "Finde Sinn im Ringen selbst.",
+   "summary": "Sisyphos wälzt seinen Felsblock ewig den Berg hinauf. Im antiken Mythos war das eine Strafe; die moderne Deutung fragt, ob die Mühe selbst genügen kann."
+  },
+  "leave-it-better": {
+   "maxim": "Hinterlass die Dinge besser, als du sie vorgefunden hast.",
+   "summary": "Ein einfacher Maßstab für einen Tag, einen Zeltplatz oder ein ganzes Leben: Steht die Welt ein wenig besser da, weil du hier gewesen bist?"
+  },
+  "keep-it-simple": {
+   "maxim": "Halte es einfach.",
+   "summary": "Komplexität ist kostspielig und anfällig. Die einfachste Lösung, die funktioniert, ist meist die, die Bestand hat."
+  },
+  "vital-few": {
+   "maxim": "Wenige Ursachen bewirken die meisten Ergebnisse (die 80/20-Regel).",
+   "summary": "Aufwand und Ertrag stehen selten im rechten Verhältnis. Finde die wenigen entscheidenden Dinge und schenke ihnen deine beste Aufmerksamkeit."
+  },
+  "peter-principle": {
+   "maxim": "Jeder steigt auf bis zur Stufe seiner Unfähigkeit.",
+   "summary": "Eine sanft ernüchternde Beobachtung über Organisationen: Wir werden meist so lange befördert, bis wir in einer Rolle landen, die wir nicht mehr gut ausfüllen. Kenne deine Stärken."
+  },
+  "happiness-and-expectations": {
+   "maxim": "Glück ist Wirklichkeit minus Erwartungen.",
+   "summary": "Eine beliebte moderne Formel. Wenn die Erwartungen der Wirklichkeit davoneilen, füllt Enttäuschung die Lücke; wer sie locker hält, lässt Raum für Zufriedenheit."
+  },
+  "mastery": {
+   "maxim": "Tu deine Arbeit mit ganzem Herzen und mit Können.",
+   "summary": "Was immer vor dir liegt, gib ihm deine volle Kraft. Können wächst still aus wiederholter, sorgfältiger Mühe, und mit der Zeit öffnet es Türen."
+  },
+  "pursue-meaning": {
+   "maxim": "Strebe nach dem, was Sinn hat, nicht nach dem, was bloß Gewinn bringt.",
+   "summary": "Geh dem nach, was dir wirklich wichtig ist, statt dem schnellen Lohn. Ein Leben, das um Sinn herum gebaut ist, entwickelt meist seine eigene Schwungkraft."
+  },
+  "growth-mindset": {
+   "maxim": "Fähigkeiten wachsen mit der Mühe; miss dich an dem, der du gestern warst.",
+   "summary": "Begabungen sind ein Ausgangspunkt, kein Urteil. Der sinnvolle Vergleich ist der mit deinem früheren Selbst, und jede ehrliche Anstrengung verschiebt die Linie."
+  },
+  "paradox-of-choice": {
+   "maxim": "Mehr Auswahl bedeutet nicht immer mehr Glück.",
+   "summary": "Eine endlose Auswahl kann uns unruhig machen und jede Entscheidung anzweifeln lassen. Manchmal ist es klüger, sich mit dem zu begnügen, was gut genug ist, und loszulassen."
+  },
+  "a-time-for-everything": {
+   "maxim": "Alles hat seine Zeit; gib deinen Tagen einen Rhythmus.",
+   "summary": "Das Leben verläuft in Jahreszeiten und Kreisläufen. Ein gleichmäßiger Rhythmus von Aufstehen, Arbeiten, Essen und Ruhen schafft Raum für alles andere."
+  },
+  "tell-the-truth": {
+   "maxim": "Sag die Wahrheit, oder lüge zumindest nicht.",
+   "summary": "Ehrlichkeit gibt uns festen Halt. Jede kleine Wahrheit macht die Welt und uns selbst ein wenig vertrauenswürdiger."
+  },
+  "thoughts-shape-life": {
+   "maxim": "Deine Gedanken formen dein Leben.",
+   "summary": "Womit sich unsere Gedanken beständig beschäftigen, wird zur Linse, durch die wir sehen, und dann zum Boden, auf dem wir stehen. Wer seinen Geist pflegt, pflegt sein Leben."
+  },
+  "moderation": {
+   "maxim": "Suche den Mittelweg; meide die Extreme.",
+   "summary": "Zu viel und zu wenig führen uns gleichermaßen in die Irre. Immer wieder weisen die alten Lehrer auf einen ausgewogenen Weg zwischen den Extremen, schwerer zu finden als jedes von beiden, aber sicherer zu gehen."
+  },
+  "overcome-hatred-with-love": {
+   "maxim": "Begegne Hass mit Liebe und Bösem mit Gutem.",
+   "summary": "Wer Schaden mit Schaden vergilt, hält das Rad nur in Bewegung. Viele Traditionen verlangen etwas Schwereres und Mutigeres: den Kreislauf zu durchbrechen, indem man Freundlichkeit zurückgibt, selbst einem Feind."
+  },
+  "know-yourself": {
+   "maxim": "Erkenne dich selbst.",
+   "summary": "Die Welt zu verstehen beginnt ganz nah bei uns selbst. Ehrlich auf die eigenen Beweggründe, Grenzen und das eigene Unwissen zu blicken ist eine lebenslange Aufgabe und vielleicht der Anfang jeder anderen Art von Weisheit."
+  },
+  "humility": {
+   "maxim": "Sei demütig; Hochmut kommt vor dem Fall.",
+   "summary": "Wer sich selbst erhöht, wird meist erniedrigt, während man denen, die sich selbst nicht so wichtig nehmen, vertraut und sich ihrer erinnert. Demut heißt nicht, gering von sich zu denken, sondern sich so zu sehen, wie man wirklich ist."
+  },
+  "master-your-anger": {
+   "maxim": "Lass dich nicht leicht erzürnen; beherrsche dich selbst.",
+   "summary": "Zorn kommt schnell und hinterlässt Schaden. Wahre Stärke, darin sind sich diese Stimmen einig, liegt weniger darin, andere zu überwältigen, als die Zügel des eigenen Temperaments in der Hand zu behalten."
+  },
+  "remember-death": {
+   "maxim": "Denk daran, dass du sterben wirst, und lebe heute gut.",
+   "summary": "Unsere Tage sind gezählt, und sich daran zu erinnern ist nicht morbide, sondern klärend. Den Tod im Blick zu behalten lässt kleinliche Streitigkeiten schrumpfen und lenkt uns zurück zum Guten, solange wir noch können."
+  },
+  "guard-your-tongue": {
+   "maxim": "Sprich freundlich, oder schweig.",
+   "summary": "Worte können heilen oder verletzen, und einmal ausgesprochen lassen sie sich nicht zurücknehmen. Ein wenig Zurückhaltung beim Reden erspart anderen Schmerz und uns selbst eine Menge Ärger."
+  },
+  "gratitude": {
+   "maxim": "Sei dankbar.",
+   "summary": "Dankbarkeit macht aus dem, was wir haben, genug, und sie bemerkt die Freundlichkeit, die wir sonst für selbstverständlich hielten. Danke zu sagen, den Menschen wie dem Leben, macht das Herz weich und schafft Raum für Freude."
+  },
+  "forgiveness": {
+   "maxim": "Vergib, und vergib immer wieder.",
+   "summary": "Jeder strauchelt, und jeder braucht irgendwann Verzeihung. Eine Kränkung loszulassen befreit den, der vergibt, ebenso wie den, dem vergeben wird."
+  },
+  "generosity": {
+   "maxim": "Gib mit offener Hand; Großzügigkeit bereichert den Gebenden.",
+   "summary": "Was wir weggeben, kehrt auf seltsame Weise als erfüllteres Leben zu uns zurück. Eine offene Hand schafft Raum für Verbundenheit und lockert den Griff, mit dem Besitz uns festhalten kann."
+  },
+  "everything-passes": {
+   "maxim": "Alles vergeht; halte die Dinge mit leichter Hand.",
+   "summary": "Nichts, was wir sehen, bleibt, wie es ist, weder unsere Sorgen noch unsere Triumphe noch die Welt um uns herum. Daran zu denken kann uns in schweren Zeiten Halt geben und uns in guten sanft bleiben lassen."
+  },
+  "courage": {
+   "maxim": "Tu das Richtige, auch wenn du Angst hast.",
+   "summary": "Mut ist nicht die Abwesenheit von Angst, sondern die Entscheidung, trotz ihrer gut zu handeln. Das meiste Gute, das wir tun, verlangt uns ein wenig Tapferkeit ab."
+  },
+  "patience": {
+   "maxim": "Sei geduldig; halte aus und lass die Dinge reifen.",
+   "summary": "Vieles, was zählt, wächst langsam und lässt sich nicht beschleunigen. Geduld ist die stille Kraft, die in Schwierigkeiten standhält und auf den richtigen Augenblick wartet."
+  },
+  "small-beginnings": {
+   "maxim": "Große Dinge beginnen mit kleinen Schritten.",
+   "summary": "Jedes große Werk beginnt als etwas Winziges, leicht zu Übersehendes. Den nächsten kleinen Schritt zu tun und im Kleinen treu zu sein: So entsteht alles, was sich lohnt."
+  },
+  "examine-yourself-first": {
+   "maxim": "Sieh auf deine eigenen Fehler, bevor du andere richtest.",
+   "summary": "Es ist leicht zu sehen, was andere falsch machen, und schwer, die eigenen Schwächen zu erkennen. Wer das Licht zuerst auf sich selbst richtet, wird klüger und gütiger zugleich."
+  },
+  "choose-your-friends": {
+   "maxim": "Wähle deine Gefährten mit Bedacht.",
+   "summary": "Wir werden allmählich den Menschen ähnlich, mit denen wir unsere Tage verbringen. Gute, aufrichtige Freunde zu suchen ist einer der sichersten Wege, ein besserer Mensch zu werden."
+  },
+  "welcome-the-stranger": {
+   "maxim": "Nimm den Fremden auf.",
+   "summary": "Fast jede Tradition sieht im Gast und im Reisenden jemanden, den man ehren soll. Unsere Tür und unseren Tisch zu öffnen erinnert uns daran, dass auch wir irgendwo Fremde gewesen sind."
+  },
+  "honour-your-parents": {
+   "maxim": "Ehre deinen Vater und deine Mutter.",
+   "summary": "Die Menschen, die uns großgezogen haben, gaben uns unsere erste Welt, wie unvollkommen auch immer. Viele Traditionen bitten uns, ihnen mit Fürsorge und Achtung zu begegnen, nicht bloß aus Pflicht, und diese Dankbarkeit darin zu zeigen, wie wir sie behandeln, wenn sie älter werden."
+  },
+  "actions-over-words": {
+   "maxim": "Lass deine Taten zu deinen Worten passen.",
+   "summary": "Schöne Worte kosten wenig; was wir tun, zeigt, was wir wirklich glauben. Was wir sagen, still und zuerst selbst vorzuleben: So entsteht Vertrauen, bei anderen und in uns selbst."
+  },
+  "keep-learning": {
+   "maxim": "Lerne weiter, dein Leben lang.",
+   "summary": "Lernen ist keine Stufe, die man abschließt, sondern eine Weise, der Welt gegenüber wach zu bleiben. Weit voneinander entfernte Traditionen beschreiben es als stille Freude, als Kennzeichen eines Menschen, der weise genug ist zu wissen, dass es immer noch mehr zu hören gibt."
+  },
+  "listen-first": {
+   "maxim": "Hör mehr zu, als du redest.",
+   "summary": "Echtes Zuhören ist eine Form der Großzügigkeit und zugleich eine Form der Demut. Wenn wir annehmen, dass der andere etwas wissen könnte, was wir nicht wissen, hören Gespräche auf, Wettkämpfe zu sein, und beginnen, uns etwas zu lehren."
+  },
+  "justice": {
+   "maxim": "Tu, was gerecht ist, auch wenn es dich etwas kostet.",
+   "summary": "Gerechtigkeit verlangt von uns, fair zu sein, wenn Fairness unbequem ist: gegenüber Rivalen, gegenüber Fremden und gegen das eigene Interesse. Viele Traditionen lehren, es sei besser, Unrecht zu erleiden, als Unrecht zu tun, und ein gerechtes Herz sei mehr wert als jeder Vorteil."
+  },
+  "be-merciful": {
+   "maxim": "Sei barmherzig gegenüber jedem Lebewesen.",
+   "summary": "Barmherzigkeit ist Güte, die dort geschenkt wird, wo sie nicht verdient wurde. Traditionen in aller Welt bitten uns, unsere Fürsorge auszuweiten, von der Familie auf den Fremden und auf jedes Geschöpf, das atmet, und sie stellen fest, dass ein weicheres Herz auch ein freieres ist."
+  },
+  "be-a-peacemaker": {
+   "maxim": "Suche Frieden und jage ihm nach.",
+   "summary": "Frieden stellt sich selten von allein ein; man muss ihm nachgehen, bei Streit zu Hause ebenso wie zwischen Völkern. Derjenige zu sein, der die Gemüter abkühlt und die dargebotene Hand ergreift, gilt in fast jeder Tradition als ehrenvoll."
+  },
+  "do-no-harm": {
+   "maxim": "Vor allem: Füge keinen Schaden zu.",
+   "summary": "Bevor wir zu helfen versuchen, können wir uns wenigstens weigern zu verletzen. Diese einfache Zurückhaltung, die Heiler, Mönche und Moralisten teilen, erinnert uns daran, dass jedes Lebewesen wie wir den Schmerz fürchtet und das Leben liebt."
+  },
+  "keep-your-word": {
+   "maxim": "Halte deine Versprechen; dein Ja sei ein Ja.",
+   "summary": "Ein Versprechen ist ein kleines Stück Zukunft, das wir einem anderen schenken. Es zu halten, oder es gar nicht erst leichtfertig zu geben, lässt Vertrauen wachsen und verleiht unseren Worten Gewicht."
+  },
+  "be-still": {
+   "maxim": "Nimm dir Zeit für die Stille.",
+   "summary": "Viel von unserer Unruhe kommt daher, dass wir nie innehalten. Kontemplative, Philosophen und Psalmisten weisen gleichermaßen auf einen stillen Ort im Inneren, der uns jederzeit offensteht, wo wir ruhen, klar sehen und erfrischt zurückkehren können."
+  },
+  "own-your-mistakes": {
+   "maxim": "Gib deine Fehler zu und mach sie wieder gut.",
+   "summary": "Jeder bleibt einmal hinter dem zurück, was er sein sollte; entscheidend ist, was wir danach tun. Einen Fehler einzugestehen, statt ihn zu verbergen, ist der erste Schritt, ihn zu beheben, und ein behobener Fehler kann uns strahlender zurücklassen als zuvor."
+  },
+  "get-back-up": {
+   "maxim": "Wenn du fällst, steh wieder auf.",
+   "summary": "Nicht das Fallen ist das Scheitern, sondern das Liegenbleiben. Traditionen, die zeitlich und räumlich weit auseinanderliegen, ehren den Menschen, der strauchelt, sich sammelt und wieder aufsteht, so oft es nötig ist."
+  },
+  "matthew-effect": {
+   "maxim": "Vorteile vermehren sich: Wer hat, dem wird gegeben.",
+   "summary": "Frühe Vorteile (ein Vorsprung, ein guter Name, ein wenig Kapital) ziehen meist weitere nach sich, während denen, die wenig haben, oft sogar dieses Wenige entgleitet. Das Matthäusevangelium beschreibt dieses Muster gleich zweimal, und 1968 gaben ihm die Soziologen Robert K. Merton und Harriet Zuckerman den Namen Matthäus-Effekt. Wer es klar erkennt, ist eingeladen, einen Vorsprung großzügig zu teilen und denen aufzuhelfen, die weiter hinten beginnen."
+  },
+  "be-kind-to-animals": {
+   "maxim": "Sei gut zu Tieren.",
+   "summary": "Tiere spüren Hunger, Angst und Schmerz, und viele von ihnen leben in unserer Obhut oder sind uns ausgeliefert. Weit voneinander entfernte Traditionen sehen in unserem Umgang mit ihnen einen stillen Maßstab unseres Charakters und in der Güte gegenüber einem durstigen Geschöpf eine gute Tat für sich."
+  },
+  "rise-to-your-work": {
+   "maxim": "Steh auf und geh an deine Arbeit.",
+   "summary": "Auch an den Morgen, an denen wir lieber im Bett blieben, bleibt die Arbeit, die vor uns liegt, unsere Aufgabe. Viele Traditionen sehen im Müßiggang einen langsamen Verlust und in ehrlicher Mühe einen Teil dessen, was es heißt, ganz zu leben."
+  },
+  "you-reap-what-you-sow": {
+   "maxim": "Was du säst, wirst du ernten.",
+   "summary": "Was wir tun, verschwindet nicht einfach; es kehrt zurück und prägt unser eigenes Leben. Traditionen in aller Welt stellen sich vor, wie unsere Taten zu uns zurückkehren, so gewiss, wie die Ernte der Saat folgt oder der Schatten dem Körper."
+  },
+  "deal-honestly-in-trade": {
+   "maxim": "Gib volles Maß: Sei ehrlich im Handel.",
+   "summary": "Rechte Gewichte und ehrliche Maße gehören zu den ältesten Moralregeln, die wir kennen. Betrug im Kleinen, hier ein zu knappes Maß, dort eine Fälschung unter echter Ware, untergräbt das Vertrauen, auf dem jeder Austausch beruht."
+  },
+  "seek-counsel": {
+   "maxim": "Hol dir Rat: Entscheide große Dinge nicht allein.",
+   "summary": "Niemand sieht alle Seiten einer schwierigen Frage. Vor einer gewichtigen Entscheidung ist es klug, Menschen zu fragen, die mehr wissen oder uns offen sagen, wo wir falschliegen, und auf das zu hören, was sie sagen."
+  },
+  "dont-backbite": {
+   "maxim": "Rede nicht hinter dem Rücken anderer schlecht über sie.",
+   "summary": "Gerede über jemanden, der nicht da ist, um zu antworten, kann ihn still verletzen und Freunde entzweien. Viele Traditionen heben üble Nachrede und Zuträgerei als eigenes Unrecht hervor: Was wir einem Menschen nicht ins Gesicht sagen würden oder was uns im Vertrauen erzählt wurde, bleibt besser ungesagt."
+  },
+  "defend-the-vulnerable": {
+   "maxim": "Tritt ein für die Witwe, die Waise und den Armen.",
+   "summary": "Wer keinen Beschützer hat, wird am leichtesten übersehen und übervorteilt. Von den Gesetzeswerken Babylons und den Lehren ägyptischer Könige bis zu den hebräischen Propheten, dem Koran und Menzius gilt: Der Maßstab eines gerechten Menschen oder Herrschers ist, wie er die Witwe, die Vaterlosen und die Bedürftigen behandelt und ob er für sie seine Stimme erhebt."
+  },
+  "cheerfulness": {
+   "maxim": "Bewahre dir ein fröhliches Herz.",
+   "summary": "Ein fröhliches Herz ist selbst eine Medizin: Es erleichtert die Last, gibt uns in schweren Zeiten Halt und wärmt die Menschen um uns herum. Heiterkeit heißt nicht, so zu tun, als täte nichts weh, sondern dem Tag und allen, denen wir darin begegnen, mit guter Laune und Hoffnung entgegenzutreten."
+  },
+  "avoid-debt": {
+   "maxim": "Lebe nicht in Schulden.",
+   "summary": "Wer etwas schuldet, ist dem verpflichtet, dem er es schuldet, und so tauscht jeder Kredit still ein Stück der Freiheit von morgen gegen die Bequemlichkeit von heute. Autoren vom Buch der Sprichwörter über Plutarch bis zu Poor Richard mahnen uns, nach unseren Mitteln zu leben, damit unsere Zeit und unsere Entscheidungen uns selbst gehören."
+  },
+  "mind-your-own-business": {
+   "maxim": "Kümmere dich um deine eigenen Angelegenheiten.",
+   "summary": "Viel von unserer Unruhe kommt daher, dass wir im Kopf das Leben anderer lenken, und viel von ihrem Groll von Ratschlägen, um die sie nie gebeten haben. Das Buch der Sprichwörter, Paulus, Konfuzius, Mark Aurel und die Hadithe raten allesamt, bei der eigenen Arbeit zu bleiben und loszulassen, was uns nicht betrifft."
+  }
+ },
+ "themes": {
+  "anger-and-conflict": {
+   "title": "Zorn, Streit und Vergebung",
+   "intro": "Wie man mit Zorn, Streit und Kränkung umgeht, gehört zu den ältesten Fragen des moralischen Denkens. Diese Maximen versammeln, was heilige Schriften, Philosophen und Weise aus vielen Traditionen raten: Lass dich nicht leicht erzürnen, antworte auf Hass mit etwas Besserem als Hass, vergib und setze dich für den Frieden ein."
+  },
+  "speech": {
+   "title": "Reden: Ehrlichkeit, Klatsch und Zuhören",
+   "intro": "Viele Traditionen widmen der Zunge erstaunlich viel Aufmerksamkeit. Diese Maximen sammeln ihre Ratschläge zum Reden: Sag die Wahrheit, sprich freundlich oder schweig, rede nicht hinter dem Rücken anderer schlecht über sie, hör zu, bevor du antwortest, und lass deine Worte und Taten zueinander passen."
+  },
+  "kindness": {
+   "title": "Güte und Mitgefühl",
+   "intro": "Andere so zu behandeln, wie man selbst behandelt werden möchte, ist die bekannteste Lebensregel, doch sie hat viele Nachbarn. Diese Maximen versammeln die Lehren über Güte, Barmherzigkeit und Großzügigkeit, gegenüber Fremden und Tieren ebenso wie gegenüber Freunden."
+  },
+  "justice": {
+   "title": "Gerechtigkeit und Fairness",
+   "intro": "Gesetzbücher, Propheten und Philosophen kommen immer wieder auf die Fairness zurück: gerecht urteilen, auch wenn es etwas kostet, diejenigen schützen, für die niemand spricht, und ehrlich mit anderen umgehen. Diese Maximen sammeln, was sie dazu sagten."
+  },
+  "work": {
+   "title": "Arbeit, Mühe und Lernen",
+   "intro": "Ratschläge zur Arbeit reichen von alten Weisheitsbüchern bis zur modernen Managementliteratur. Diese Maximen versammeln sie: Tu deine Arbeit mit Können und Herz, fang klein an, lerne weiter, steh auf, wenn du fällst, und achte darauf, wie sich Ergebnisse und Vorteile anhäufen."
+  },
+  "contentment": {
+   "title": "Begehren, Zufriedenheit und Einfachheit",
+   "intro": "Viele Traditionen führen Unglück darauf zurück, dass wir zu viel wollen. Diese Maximen sammeln ihre Ratschläge zu Begehren, Dankbarkeit, Maß und einem einfachen Leben, vom Buddha und den Stoikern bis zur modernen Psychologie."
+  },
+  "family-and-community": {
+   "title": "Familie, Freunde und Gemeinschaft",
+   "intro": "Wie wir mit Eltern, Freunden, Nachbarn und den Orten umgehen, die wir miteinander teilen, ist ein Thema in fast jeder Tradition. Diese Maximen versammeln ihre Ratschläge: Ehre deine Eltern, wähle deine Gefährten mit Bedacht, hol dir Rat, nimm den Fremden auf und hinterlass die Dinge besser, als du sie vorgefunden hast."
+  },
+  "worry-and-calm": {
+   "title": "Sorge, Stille und der gegenwärtige Augenblick",
+   "intro": "Alte Traditionen hatten viel über das Sorgen zu sagen: Borge dir nicht die Sorgen von morgen, nimm dir Zeit für die Stille, denk daran, dass alles vergeht, und achte darauf, wie viel von deiner Denkweise abhängt. Dies sind Lebensregeln aus heiligen Schriften und Philosophie, kein medizinischer Rat; wenn die Angst dich überwältigt, sprich bitte mit einer Ärztin, einem Arzt oder einem Menschen, dem du vertraust."
+  },
+  "humility-and-self-knowledge": {
+   "title": "Demut und Selbsterkenntnis",
+   "intro": "Die Mahnung, sich selbst zu erkennen, war in Delphi in Stein gemeißelt, und viele Traditionen sagen etwas sehr Ähnliches. Diese Maximen versammeln ihre Ratschläge zur Demut: Sieh zuerst auf deine eigenen Fehler, gib deine Fehler zu und mach sie wieder gut, und sorge für dich selbst wie für jemanden, für dessen Wohl du verantwortlich bist."
+  },
+  "hardship-and-mortality": {
+   "title": "Not, Mut und Sterblichkeit",
+   "intro": "Bei Leid, Angst und Tod sprechen viele Traditionen am unmittelbarsten. Diese Maximen sammeln, was sie sagen: Nimm an, dass zum Leben Leid gehört, finde Sinn im Ringen, tu das Richtige, auch wenn du Angst hast, denk daran, dass du sterben wirst, und gib deinen Tagen einen Rhythmus."
+  }
+ },
+ "traditions": {
+  "confucianism": "Konfuzianismus",
+  "judaism": "Judentum",
+  "christianity": "Christentum",
+  "buddhism": "Buddhismus",
+  "stoicism": "Stoizismus",
+  "existentialism": "Existenzialismus / Absurdismus",
+  "zen-western": "Westliche Deuter von Zen und Taoismus",
+  "modern-psychology": "Moderne Psychologie und Selbsthilfe",
+  "scouting": "Pfadfinderbewegung",
+  "management": "Management und Ingenieurwesen",
+  "popular": "Volksmund / anonyme Sprüche",
+  "rationalism": "Rationalismus",
+  "transcendentalism": "Transzendentalismus",
+  "philosophy-history": "Populäre Philosophie",
+  "taoism": "Taoismus",
+  "greek-philosophy": "Griechische Philosophie",
+  "hinduism": "Hinduismus",
+  "islam": "Islam",
+  "english-poetry": "Englische Dichtung und Literatur",
+  "greek-epic": "Altgriechisches Epos und Drama",
+  "jainism": "Jainismus",
+  "hippocratic": "Hippokratische Medizin",
+  "enlightenment": "Aufklärung",
+  "renaissance": "Kunst und Wissenschaft der Renaissance",
+  "russian-literature": "Russische Literatur und Geistesgeschichte",
+  "german-philosophy": "Deutsche Philosophie des 19. Jahrhunderts",
+  "renaissance-humanism": "Renaissance-Humanismus",
+  "comparative-mythology": "Vergleichende Mythologie",
+  "computer-science": "Informatik",
+  "ancient-egypt": "Altägyptische Weisheitsliteratur",
+  "dakota": "Tradition der Dakota (Sioux)",
+  "tamil-ethics": "Tamilische Ethik (Tirukkural)",
+  "persian-literature": "Persische Dichtung und Literatur",
+  "bahai": "Bahai-Religion",
+  "zoroastrianism": "Zoroastrismus",
+  "yoruba": "Tradition der Yoruba",
+  "akan": "Tradition der Akan (Aschanti)",
+  "mohism": "Mohismus",
+  "japanese-thought": "Frühes japanisches Denken (Shōtoku)",
+  "haudenosaunee": "Tradition der Haudenosaunee (Irokesen)",
+  "mesopotamia": "Altes Mesopotamien (babylonisches Recht)",
+  "american-statecraft": "Amerikanische Staatskunst"
+ }
+}

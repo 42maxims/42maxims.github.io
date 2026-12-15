@@ -1,15 +1,37 @@
 """Fetches public-domain Bible translations for every KJV quote in data/maxims.json and writes data/i18n/bible.json.
 
+VERSIONS lists, per page language (i18n.LANGS), the candidate public-domain editions in order of preference; the first one that
+yields the verse and passes its cross-check is kept. A language with no edition gets no verse (its pages show the English only).
+Current editions:
 Spanish: Reina-Valera 1909 (Bible Gateway "RVA", cross-checked against getbible.net "valera" = Reina Valera 1909).
 French: Louis Segond 1910 (Bible Gateway "LSG", cross-checked against getbible.net "ls1910").
 Chinese: Chinese Union Version 1919, simplified characters (Bible Gateway "CUVS").
 Run by hand (network): python3 scripts/fetch_bible_pd.py [--refresh]. The build never fetches anything.
-Each entry keeps the exact verse text as published (whole verses, even when the English quote is part of a verse) and its URL."""
+Each entry keeps the exact verse text as published (whole verses, even when the English quote is part of a verse) and its URL.
+Without --refresh, entries already in bible.json are kept and only languages missing from an entry are fetched (so a verse left
+out after a cross-check mismatch is tried again on every run).
+Allowed source hosts are checked by scripts/validate.py (BIBLE_HOSTS)."""
 import html, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSIONS = {"es": ("RVA", "Reina-Valera 1909", "valera"), "fr": ("LSG", "Louis Segond 1910", "ls1910"),
-            "zh": ("CUVS", "和合本 1919（简体）", None)}
+sys.path.insert(0, ROOT)
+from i18n import LANGS, NO_SPACE  # noqa: E402  (the language list lives in i18n.py)
+
+# lang -> candidate editions, tried in order. Each edition: "name" (label shown on the page and stored as "version"),
+# "gateway" (Bible Gateway version code the text is fetched from) and "getbible" (getbible.net translation used as an
+# independent cross-check, or None when there is no second source). An empty list means no public-domain verse yet.
+VERSIONS = {
+    "es": [{"name": "Reina-Valera 1909", "gateway": "RVA", "getbible": "valera"}],
+    "fr": [{"name": "Louis Segond 1910", "gateway": "LSG", "getbible": "ls1910"}],
+    "de": [],
+    "pt": [],
+    "ru": [],
+    "zh": [{"name": "和合本 1919（简体）", "gateway": "CUVS", "getbible": None}],
+    "ja": [],
+    "hi": [],
+    "ar": [],
+}
+assert set(VERSIONS) == set(LANGS), "VERSIONS needs one entry (possibly an empty list) per language in i18n.LANGS"
 REF = re.compile(r"^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\d+):(\d+)(?:[-–](\d+))?\b")
 BOOKS = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Ruth", "1 Samuel", "2 Samuel", "1 Kings",
          "2 Kings", "1 Chronicles", "2 Chronicles", "Ezra", "Nehemiah", "Esther", "Job", "Psalms", "Proverbs", "Ecclesiastes",
@@ -55,7 +77,7 @@ def clean(t, lang):
     t = re.sub(r'<span class="chapternum">.*?</span>', "", t, flags=re.S)
     t = html.unescape(re.sub(r"<[^>]+>", "", t))
     t = " ".join(t.split())
-    if lang == "zh":
+    if lang in NO_SPACE:
         t = re.sub(rf"(?<={CJK}) | (?={CJK})", "", t)
     return unicodedata.normalize("NFC", t)
 
@@ -70,8 +92,8 @@ def zh_book(local):
     return ZH_BOOKS.get(m.group(1), m.group(1)) + m.group(2) if m else local
 
 
-def gateway(book, ch, v1, v2, lang):
-    ver = VERSIONS[lang][0]
+def gateway(book, ch, v1, v2, lang, ed):
+    ver = ed["gateway"]
     ref = ref_key((book, ch, v1, v2))
     url = "https://www.biblegateway.com/passage/?" + urllib.parse.urlencode({"search": ref, "version": ver})
     page = get(url)
@@ -90,7 +112,7 @@ def gateway(book, ch, v1, v2, lang):
     want = list(range(v1, v2 + 1))
     if sorted(verses) != want:
         raise SystemExit(f"{ref} {ver}: got verses {sorted(verses)}")
-    sep = "" if lang == "zh" else " "
+    sep = "" if lang in NO_SPACE else " "
     text = sep.join(sep.join(x for x in verses[n] if x) for n in want).strip()
     note = re.match(r"^\((\d+):(\d+)\)", text)       # LSG prints its own verse number when it differs from the KJV's, e.g. (34:15)
     own = (int(note.group(1)), int(note.group(2))) if note else None
@@ -105,12 +127,12 @@ def gateway(book, ch, v1, v2, lang):
     if lang == "zh":
         local = zh_book(local)
     if v2 != v1:  # the page links the first verse only; keep its localized book name and add the range
-        local = re.sub(r"\s*\d+:\d+.*$", "", local) + ("" if lang == "zh" else " ") + f"{ch}:{v1}-{v2}"
+        local = re.sub(r"\s*\d+:\d+.*$", "", local) + ("" if lang in NO_SPACE else " ") + f"{ch}:{v1}-{v2}"
     return text, local, url, own
 
 
-def getbible(book, ch, v1, v2, lang):
-    abbr = VERSIONS[lang][2]
+def getbible(book, ch, v1, v2, ed):
+    abbr = ed.get("getbible")
     if not abbr:
         return None
     d = json.loads(get(f"https://api.getbible.net/v2/{abbr}/{BOOKS.index(book) + 1}/{ch}.json"))
@@ -136,24 +158,30 @@ def main():
         key = ref_key(r)
         if key in verses:
             continue
-        if key in old["verses"] and "--refresh" not in sys.argv and "--recheck" not in sys.argv:
-            verses[key] = old["verses"][key]; continue
-        e = {}
-        for lang, (ver, name, _) in VERSIONS.items():
-            text, local, url, own = gateway(*r, lang)
-            book, ch, v1, v2 = r
-            alt = getbible(book, own[0], own[1], own[1] + v2 - v1, lang) if own else getbible(*r, lang)
-            if alt is not None and comparable(alt) != comparable(text):
-                mismatches.append((key, lang, text, alt))
-                continue  # the two sources disagree on the wording: show English only for this verse in this language
-            e[lang] = {"text": text, "ref": local, "version": name, "url": url}
-            time.sleep(0.4)
+        refresh = "--refresh" in sys.argv or "--recheck" in sys.argv
+        prev = dict(old["verses"].get(key, {}))
+        # Languages with no edition here (ar, de, ru come from scripts/fetch_bible_ebible.py) keep their entries on --refresh.
+        e = {l: x for l, x in prev.items() if not VERSIONS.get(l)} if refresh else prev
+        for lang, editions in VERSIONS.items():
+            if lang in e:
+                continue
+            for ed in editions:
+                text, local, url, own = gateway(*r, lang, ed)
+                book, ch, v1, v2 = r
+                alt = getbible(book, own[0], own[1], own[1] + v2 - v1, ed) if own else getbible(*r, ed)
+                time.sleep(0.4)
+                if alt is not None and comparable(alt) != comparable(text):
+                    mismatches.append((key, lang, ed["name"], text, alt))
+                    continue  # the two sources disagree on the wording: try the next edition, else English only here
+                e[lang] = {"text": text, "ref": local, "version": ed["name"], "url": url}
+                break
         verses[key] = e
         print(key, "ok", flush=True)
-    doc = {"_about": ("Public-domain Bible translations shown beside the verified KJV text on translated pages: Reina-Valera 1909 (es), "
-                      "Louis Segond 1910 (fr) and the Chinese Union Version 1919 in simplified characters (zh). Whole verses as published, "
-                      "fetched from Bible Gateway by scripts/fetch_bible_pd.py; es and fr cross-checked against getbible.net. Keyed by the "
-                      "KJV reference at the start of a quote's work field. Never edit by hand."),
+    eds = "; ".join(f"{l}: " + ", ".join(e["name"] for e in v) for l, v in VERSIONS.items() if v)
+    doc = {"_about": (f"Public-domain Bible translations shown beside the verified KJV text on translated pages ({eds}). Whole verses "
+                      "as published, fetched by scripts/fetch_bible_pd.py with each URL recorded and cross-checked against "
+                      "getbible.net where it has the same edition; Arabic, German and Russian by scripts/fetch_bible_ebible.py from eBible.org. Keyed by the KJV reference at the start of a quote's work field. "
+                      "Never edit by hand."),
            "verses": dict(sorted(verses.items()))}
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:

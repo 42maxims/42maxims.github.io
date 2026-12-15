@@ -12,7 +12,7 @@ THEMES = json.load(open(os.path.join(ROOT, "data/themes.json")))  # theme slug -
 FORMAL = json.load(open(os.path.join(ROOT, "lean/theorems.json"), encoding="utf-8"))  # Lean theorem list; SPEC §5.6, /formal/
 FORMAL_MAXIMS = {s for t in FORMAL["theorems"] for s in t["maxims"]}  # maxims in the Lean deontic model get a "Formalized in Lean" link
 TR = D["traditions"]
-COVERED = i18n.covered(D, THEMES)  # base paths with /es/, /fr/ and /zh/ versions (SPEC §3.5)
+COVERED = i18n.covered(D, THEMES)  # base paths with a version in every language of i18n.LANGS (SPEC §3.5)
 esc = html.escape
 TOP_N = 42
 ERA_ORDER = ["axial", "classical", "medieval", "early-modern", "modern", "contemporary"]
@@ -138,7 +138,27 @@ header{position:relative}.brand{padding-right:7rem}.langs{position:absolute;top:
 header nav.langs{display:block;overflow:visible;margin:0;font-size:.85rem;-webkit-mask-image:none;mask-image:none}header nav.langs a,header nav.langs a:first-child,header nav.langs a:last-child{display:flex;min-height:40px;padding:0 .9rem;white-space:nowrap;text-decoration:none}header nav.langs a[aria-current]{text-decoration:none}
 html:lang(zh-Hans) .share,html:lang(zh-Hans) .story-more summary,html:lang(zh-Hans) .pill,html:lang(zh-Hans) .langs,html:lang(zh-Hans) .tr-note,html:lang(zh-Hans) .qlang,html:lang(zh-Hans) .fold summary{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",sans-serif}
 html:lang(zh-Hans) .label,html:lang(zh-Hans) th{font-variant:normal;letter-spacing:.02em}
-html:lang(zh-Hans) em,html:lang(zh-Hans) .echoes{font-style:normal}html:lang(zh-Hans) .story p,html:lang(zh-Hans) .summary{line-height:1.85}"""
+html:lang(zh-Hans) em,html:lang(zh-Hans) .echoes{font-style:normal}html:lang(zh-Hans) .story p,html:lang(zh-Hans) .summary{line-height:1.85}
+.langs ul{max-height:min(28rem,calc(100vh - 4rem));overflow-y:auto;overscroll-behavior:contain}
+html:lang(ja) body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"42M Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP","Noto Serif JP",serif}
+html:lang(ja) .share,html:lang(ja) .story-more summary,html:lang(ja) .pill,html:lang(ja) .langs,html:lang(ja) .tr-note,html:lang(ja) .qlang,html:lang(ja) .fold summary{font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",YuGothic,Meiryo,"Noto Sans JP","Noto Sans CJK JP",sans-serif}
+html:lang(ja) .label,html:lang(ja) th{font-variant:normal;letter-spacing:.02em}
+html:lang(ja) em,html:lang(ja) .echoes{font-style:normal}html:lang(ja) .story p,html:lang(ja) .summary{line-height:1.85}
+html:lang(hi) body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"42M Noto Serif Devanagari","Tiro Devanagari Hindi","Kohinoor Devanagari","Noto Serif Devanagari",Mangal,"Nirmala UI",serif;line-height:1.8}
+html:lang(hi) .label,html:lang(hi) th{font-variant:normal}html:lang(hi) .story p,html:lang(hi) .summary{line-height:1.9}html:lang(hi) .maxim{line-height:1.45}
+html:lang(ar){font-size:19px}html:lang(ar) body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"42M Noto Naskh Arabic",Amiri,"Geeza Pro","Traditional Arabic",Tahoma,serif;line-height:1.8}
+html:lang(ar) *{letter-spacing:normal}html:lang(ar) .label,html:lang(ar) th{font-variant:normal}html:lang(ar) em,html:lang(ar) .echoes{font-style:normal}
+html:lang(ar) .maxim{line-height:1.5}html:lang(ar) .story p,html:lang(ar) .summary{line-height:1.9}
+[dir=rtl] [lang=en]{unicode-bidi:isolate}[dir=rtl] .formula{direction:ltr;text-align:left}[dir=rtl] .brand a{direction:ltr;unicode-bidi:isolate}[dir=rtl] td.s,[dir=rtl] td.n{unicode-bidi:isolate}
+[dir=rtl] .brand{padding-right:0;padding-left:7rem}[dir=rtl] .langs{right:auto;left:0}[dir=rtl] .langs ul{right:auto;left:0}
+[dir=rtl] th{text-align:right}[dir=rtl] th.s,[dir=rtl] td.s{text-align:left}
+[dir=rtl] .seed,[dir=rtl] .profile{border-left:0;border-right:4px solid var(--accent-soft)}
+[dir=rtl] .story{padding:0 1.25rem 0 0;border-left:0;border-right:4px solid var(--accent-soft)}
+[dir=rtl] .terms,[dir=rtl] .profile ul{padding-left:0;padding-right:1.2rem}
+@media (max-width:37.5em){[dir=rtl] header nav:not(.langs){margin-right:0;margin-left:-1.25rem;-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 2.5rem),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 2.5rem),transparent)}
+[dir=rtl] header nav:not(.langs) a:first-child{padding-left:.6rem;padding-right:0}[dir=rtl] header nav:not(.langs) a:last-child{padding-right:.6rem;padding-left:2.5rem}}
+@media (max-width:30rem){html:lang(ar){font-size:18px}[dir=rtl] header nav:not(.langs){margin-left:-1rem}
+[dir=rtl] td.n{left:auto;right:0}[dir=rtl] td.m{padding-left:0;padding-right:2rem}[dir=rtl] td.s{text-align:right;padding-left:0;padding-right:2rem}}"""
 
 
 SITE_URL = "https://42maxims.com"  # canonical origin; GitHub Pages custom domain (issue #5)
@@ -189,7 +209,11 @@ def blurb(text, n=155):
     t = " ".join(re.sub(r"<[^>]+>", " ", html.unescape(text)).split())
     if len(t) <= n:
         return t
-    return t[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:.—-") + "…"
+    cut = t[:n - 1]
+    head = cut.rsplit(" ", 1)[0]
+    if len(head) < n // 2:  # no word spaces near the end (Japanese, or Chinese past the maxim line): cut at the limit
+        head = cut
+    return head.rstrip(" ,;:.—-、，。") + "…"
 
 
 def ld(obj):
@@ -363,8 +387,11 @@ def page(title, body, depth, path=None, desc=None, kind="website", noindex=False
         navh = i18n.nav(lang, up, base, cur, NAV)
         body = i18n.translated_note(lang, base, SITE_URL) + body
     langs = i18n.switcher(lang, base, COVERED) if path is not None else ""  # 404: no switcher (served at any URL)
+    if lang in i18n.RTL:  # right-to-left page: English inside it (quotes, titles, names) is marked left-to-right and isolated
+        body = body.replace(' lang="en"', ' lang="en" dir="ltr"')
     if lang != "en":
-        return f"""<!doctype html><html lang="{i18n.HREFLANG[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+        rtl = ' dir="rtl"' if lang in i18n.RTL else ""
+        return f"""<!doctype html><html lang="{i18n.HREFLANG[lang]}"{rtl}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 {head}
 {FEED_LINK}
@@ -1395,8 +1422,8 @@ if(c&&(t==="light"||t==="dark"))c.classList.add(t);c&&(c.style.maxWidth="none");
 
 write_daily()
 write_widgets()
-i18n.build(types.SimpleNamespace(**globals()))  # /es/, /fr/, /zh/ mirrors of the main pages (SPEC §3.5); adds to SITEMAP
-write("style.css", CSS)
+i18n.build(types.SimpleNamespace(**globals()))  # /<lang>/ mirrors of the main pages (SPEC §3.5); adds to SITEMAP
+write("style.css", CSS + "\n" + i18n.font_face_css())  # @font-face only for font files that exist (fonts/, SPEC §3.5)
 write("404.html", page("Not found — 42 Maxims", "<h1>Page not found</h1><p>That page isn't here. <a href='/'>Back to The 42</a>.</p>", 0))
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
       + "".join(f"<url><loc>{SITE_URL}/{p}</loc></url>\n" for p in sorted(SITEMAP)) + "</urlset>\n")

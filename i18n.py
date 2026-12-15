@@ -1,28 +1,82 @@
-"""Translated mirrors of the main pages: /es/, /fr/ and /zh/ (SPEC §3.5). Stdlib only; called from build.py.
+"""Translated mirrors of the main pages: /es/, /fr/, /de/, /pt/, /ru/, /zh/, /ja/, /hi/ and /ar/ (SPEC §3.5). Stdlib only; called
+from build.py.
 
 English stays canonical at the site root. Translations of our own writing live in data/i18n/: ui.json (interface strings),
 <lang>.json (maxim lines, summaries, stories, theme titles and intros, tradition names) and bible.json (public-domain Bible
 translations shown beside the verified KJV text). Quotes are never machine-translated: every quote is shown in its verified
 English wording, labelled as such, and scripts/validate.py checks that translated stories only quote that wording or the
-published public-domain verse text."""
-import json, os, re
+published public-domain verse text.
+
+LANGUAGES is the single source of truth for the language list: build.py, scripts/validate.py, scripts/fetch_bible_pd.py,
+scripts/subset_fonts.py and the tests read it from here. Its order is the order of the language menu."""
+import hashlib, json, os, re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-LANGS = ["es", "fr", "zh"]                       # URL prefixes /es/, /fr/, /zh/
-HREFLANG = {"en": "en", "es": "es", "fr": "fr", "zh": "zh-Hans"}  # <html lang>, hreflang and inLanguage
-OG_LOCALE = {"en": "en_IE", "es": "es_ES", "fr": "fr_FR", "zh": "zh_CN"}
-ENDONYM = {"en": "English", "es": "Español", "fr": "Français", "zh": "中文"}
+# key (URL prefix and data file name): <html lang>/hreflang/inLanguage code, og:locale, endonym shown in the language menu.
+LANGUAGES = [
+    ("en", "en", "en_GB", "English"),
+    ("es", "es", "es_ES", "Español"),
+    ("fr", "fr", "fr_FR", "Français"),
+    ("de", "de", "de_DE", "Deutsch"),
+    ("pt", "pt", "pt_BR", "Português"),   # Brazilian Portuguese
+    ("ru", "ru", "ru_RU", "Русский"),
+    ("zh", "zh-Hans", "zh_CN", "中文"),
+    ("ja", "ja", "ja_JP", "日本語"),
+    ("hi", "hi", "hi_IN", "हिन्दी"),
+    ("ar", "ar", "ar_AR", "العربية"),
+]
+ALL_LANGS = [k for k, *_ in LANGUAGES]           # English first, then the translations, in menu order
+LANGS = ALL_LANGS[1:]                            # URL prefixes /es/, /fr/, ...
+HREFLANG = {k: code for k, code, _, _ in LANGUAGES}   # <html lang>, hreflang and inLanguage
+OG_LOCALE = {k: loc for k, _, loc, _ in LANGUAGES}
+ENDONYM = {k: name for k, _, _, name in LANGUAGES}
+RTL = {"ar"}                                     # <html dir="rtl">; English inside these pages is marked dir="ltr"
+NO_SPACE = {"zh", "ja"}                          # no spaces between words
+# Lists written by the code (tradition voices, parent traditions). zh/ja: "A、B和C" / "A、BとC". ar: "A، B، وC" (comma-separated,
+# و joined to the last item; written "و X" with a space when the item is not in Arabic script, e.g. a Latin-script name).
+# Other languages: "A, B <and> C" with the ui.json "and" word.
+LIST_SEP = {"zh": "、", "ja": "、", "ar": "، "}
+LAST_JOIN = {"zh": "和", "ja": "と"}
+# Quotation marks the code puts around names it quotes (tradition notes). Data text uses only “ ”, « », 「 」 and 『 』.
+QUOTE_MARKS = {"es": ("«", "»"), "fr": ("« ", " »"), "de": ("„", "“"), "pt": ("«", "»"), "ru": ("«", "»"),
+               "zh": ("“", "”"), "ja": ("「", "」"), "hi": ("“", "”"), "ar": ("«", "»")}
+# Self-hosted font subsets (scripts/subset_fonts.py writes them; SPEC §3.5). lang -> (CSS family name, file under fonts/).
+# A missing file only drops its @font-face rule (system fallbacks still apply), so the build never fails on fonts.
+FONTS = {"ja": ("42M Noto Serif JP", "noto-serif-jp.woff2"),
+         "hi": ("42M Noto Serif Devanagari", "noto-serif-devanagari.woff2"),
+         "ar": ("42M Noto Naskh Arabic", "noto-naskh-arabic.woff2")}
 
 
-def _load(name):
-    with open(os.path.join(ROOT, "data", "i18n", name), encoding="utf-8") as f:
-        return json.load(f)
+def font_face_css():
+    """@font-face rules for the font files that exist, with a content hash for cache busting. The faces are only named in
+    html:lang(...) rules, so browsers download a file only on pages of its language."""
+    out = ""
+    for lang, (family, fname) in FONTS.items():
+        p = os.path.join(ROOT, "fonts", fname)
+        if not os.path.exists(p):
+            continue
+        h = hashlib.sha256(open(p, "rb").read()).hexdigest()[:10]
+        out += (f'@font-face{{font-family:"{family}";src:url("fonts/{fname}?v={h}") format("woff2");'
+                f"font-weight:400;font-style:normal;font-display:swap}}\n")
+    return out
 
 
-UI = _load("ui.json")["strings"]
-TEXT = {l: _load(f"{l}.json") for l in LANGS}
-BIBLE = _load("bible.json")["verses"]
+def _load(name, default):
+    """A data/i18n file; the default when it is missing or broken, so that scripts/validate.py can import the language list
+    and report the problem itself (the build runs after validation)."""
+    try:
+        with open(os.path.join(ROOT, "data", "i18n", name), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+UI = _load("ui.json", {"strings": {}})["strings"]
+TEXT = {l: _load(f"{l}.json", {}) for l in LANGS}
+BIBLE = _load("bible.json", {"verses": {}})["verses"]
 BIBLE_REF = re.compile(r"^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\d+):(\d+)(?:[-–](\d+))?\b")
+# Name of the public-domain Bible edition per language, for the note on maxim pages; a language without an entry falls back to
+# the version recorded in its bible.json entries, and a language with no entries shows no verse at all.
 BIBLE_VERSION = {"es": "Reina-Valera 1909", "fr": "Louis Segond 1910", "zh": "和合本 1919（简体）"}
 # Pages that exist in every language (base paths, without the language prefix). Everything else is English only.
 STATIC_PAGES = ["", "themes/", "traditions/", "method/", "about/", "formal/", "anywhere/", "maxim-of-the-day/"]
@@ -30,7 +84,7 @@ NAV_TRANSLATED = {"", "themes/", "traditions/", "maxim-of-the-day/", "method/", 
 
 
 def covered(D, THEMES):
-    """Every base path that has /es/, /fr/ and /zh/ versions."""
+    """Every base path that has a version in every language."""
     trads = {q["tradition"] for q in D["quotes"]}
     return set(STATIC_PAGES) | {f"maxims/{c['slug']}/" for c in D["concepts"]} | {f"themes/{k}/" for k in THEMES} \
         | {f"traditions/{t}/" for t in D["traditions"] if t in trads}
@@ -61,25 +115,49 @@ def fr_typo(s):
     return "".join(parts)
 
 
+TYPO = {"fr": fr_typo}  # per-language typography applied to UI strings and translated content
+
+
+def typo(lang, s):
+    f = TYPO.get(lang)
+    return f(s) if f and s else s
+
+
 def t(lang, key, **kw):
     """UI string for a language, with {placeholders} filled in."""
-    s = UI[key]["en" if lang == "en" else lang]
+    s = UI[key][lang]
     for k, v in kw.items():
         s = s.replace("{" + k + "}", str(v))
-    return fr_typo(s) if lang == "fr" else s
+    return typo(lang, s)
 
 
 def n_(lang, key, n):
+    """Plural UI string "one|other": the first form for n == 1, the second otherwise, in every language. Languages with more
+    forms (Russian, Arabic) word the "other" string so it reads for any count (a documented simplification; DECISIONS.md)."""
     one, other = t(lang, key).split("|")
     return (one if n == 1 else other).replace("{n}", str(n))
+
+
+def _ar_join(x):
+    """Arabic "and" before the last item: joined to an Arabic word, spaced before anything else (a Latin-script name)."""
+    return "و" + x if re.match(r"[\u0600-\u06ff]", x) else "و " + x
 
 
 def and_list(lang, xs):
     if not xs:
         return ""
-    if lang == "zh":
-        return xs[0] if len(xs) == 1 else "、".join(xs[:-1]) + "和" + xs[-1]
-    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + f" {t(lang, 'and')} " + xs[-1]
+    if len(xs) == 1:
+        return xs[0]
+    if lang in LAST_JOIN:
+        return LIST_SEP[lang].join(xs[:-1]) + LAST_JOIN[lang] + xs[-1]
+    if lang == "ar":
+        return (" " if len(xs) == 2 else LIST_SEP[lang]).join(xs[:-1] + [_ar_join(xs[-1])])
+    return ", ".join(xs[:-1]) + f" {t(lang, 'and')} " + xs[-1]
+
+
+def first_and_others(lang, xs, others):
+    """"A, B, C and others": the first items with the list separator, then the translated "and others" string."""
+    return LIST_SEP.get(lang, ", ").join(xs) + ("" if lang in NO_SPACE else " ") + others
 
 
 def tx(lang, kind, key, field=None):
@@ -88,7 +166,7 @@ def tx(lang, kind, key, field=None):
     if field is None or e is None:
         return e
     v = e.get(field)
-    return (fr_typo(v) if lang == "fr" else v) if v else None
+    return typo(lang, v) if v else None
 
 
 def bible_ref_key(q):
@@ -110,7 +188,7 @@ def bible_pd(q, lang):
 # ---------------------------------------------------------------- shared chrome (used by build.page for every language)
 
 def alternates(SITE_URL, base):
-    out = "".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE_URL}/{prefixed(l, base)}">' for l in ["en"] + LANGS)
+    out = "".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE_URL}/{prefixed(l, base)}">' for l in ALL_LANGS)
     return out + f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{base}">'
 
 
@@ -126,10 +204,10 @@ LANGS_JS = ("(function(){var d=document.currentScript.parentNode.querySelector('
 
 
 def switcher(lang, base, COVERED):
-    """Language menu, top right of the header: a native <details> disclosure (keyboard-usable, no JS) listing the same page in
+    """Language menu, top right of the header (top left on right-to-left pages): a native <details> disclosure (keyboard-usable, no JS) listing the same page in
     each language when it exists, else that language's home page. Root-relative URLs."""
     links = []
-    for l in ["en"] + LANGS:
+    for l in ALL_LANGS:
         target = base if base is not None and (base in COVERED or l == lang) else ""  # the current language is this very page
         cur = ' aria-current="page"' if l == lang else ""
         links.append(f'<li><a href="/{prefixed(l, target)}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}"{cur}>{ENDONYM[l]}</a></li>')
@@ -165,7 +243,7 @@ def footer(lang, up, SITE_URL):
 
 
 def translated_note(lang, base, SITE_URL):
-    return (f'<p class="tr-note">{t(lang, "tr.note")} <a href="/{base}" hreflang="en" lang="en">{t(lang, "tr.link")}</a></p>')
+    return (f'<p class="tr-note">{t(lang, "tr.note")} <a href="/{base}" hreflang="en">{t(lang, "tr.link")}</a></p>')
 
 
 # ---------------------------------------------------------------- the translated pages
@@ -318,11 +396,11 @@ class Pages:
                     rest += fold
                     items += (f'<li class="fold"><details><summary>{self.s("fold", t=esc(self.trad(tk)), n=len(fold))}</summary>'
                               f'<ul class="quotes">{"".join(self.related(q, up) for q in fold)}</ul></details></li>')
-            if qs:
-                pd_note = (" " + self.s("q.note.bible", version=BIBLE_VERSION[L])) if any(bible_pd(q, L) for q in qs) else ""
-                body += f'<p class="note qnote">{self.s("q.note")}{pd_note}</p>' if not rest else ""
+            pds = [p for p in (bible_pd(q, L) for q in qs) if p]
+            pd_note = (" " + self.s("q.note.bible", version=BIBLE_VERSION.get(L) or pds[0]["version"])) if pds else ""
+            if qs and not rest:
+                body += f'<p class="note qnote">{self.s("q.note")}{pd_note}</p>'
             if rest:
-                pd_note = (" " + self.s("q.note.bible", version=BIBLE_VERSION[L])) if any(bible_pd(q, L) for q in qs) else ""
                 body += f'<h2>{self.s("related.h")}</h2><p class="note qnote">{self.s("q.note")}{pd_note}</p><ul class="quotes">{items}</ul>'
             body += (f'<h2>{self.s("score.h")}</h2><p>{self.s("score.line", mr=f"{B.MR[slug]:.1f}", e=format(b["E"], ".2f"))}</p>'
                      f'<p class="formula"><code>E = ln(1+{b["Q"]:.2f}) + √{b["K"]:.2f} + 3·{b["T"]:.2f} + 1.5·{b["R"]} = {b["E"]:.2f}</code></p>'
@@ -332,7 +410,7 @@ class Pages:
             if c.get("books") or c.get("links"):
                 body += f'<p class="note">{self.s("deeper.en", url=f"/maxims/{slug}/")}</p>'
             n = b["traditions"]
-            title = B.fit_title(self.s("maxim.title", m=m.rstrip(".。"), n=n) if n >= 2 else self.s("maxim.title1", m=m.rstrip(".。")))
+            title = B.fit_title(self.s("maxim.title", m=m.rstrip(".。।"), n=n) if n >= 2 else self.s("maxim.title1", m=m.rstrip(".。।")))
             shown = ([qs[si]] if qs else []) + rest
             main_ld = {"@type": "CreativeWork", "@id": f"{B.SITE_URL}/{L}/maxims/{slug}/#maxim", "name": m, "description": summ,
                        "inLanguage": HREFLANG[L], "translationOfWork": {"@id": f"{B.SITE_URL}/maxims/{slug}/#maxim"},
@@ -400,11 +478,11 @@ class Pages:
             qs, ms = B.quotes_by_tradition[tk], B.TRAD_MAXIMS[tk]
             name = self.trad(tk)
             voices = sorted({q["thinker"] for q in qs}, key=B.sort_key)
-            vs = and_list(L, voices) if len(voices) <= 6 else ("、" if L == "zh" else ", ").join(voices[:6]) + (" " if L != "zh" else "") + self.s("and.others")
+            vs = and_list(L, voices) if len(voices) <= 6 else first_and_others(L, voices[:6], self.s("and.others"))
             note = ""
             if tr.get("derives_from"):
                 ps = tr["derives_from"] if isinstance(tr["derives_from"], list) else [tr["derives_from"]]
-                q1, q2 = ("“", "”") if L == "zh" else ("« ", " »") if L == "fr" else ("«", "»")
+                q1, q2 = QUOTE_MARKS[L]
                 pn = and_list(L, [q1 + self.trad(p) + q2 for p in ps])
                 note = f'<p class="note">{self.s("trad.derives", name=esc(name), parents=esc(pn), method=f"{up}{L}/method/")}</p>'
             lede = self.s("trad.lede", name=name, maxims=self.n("n.maxim", len(ms)), quotes=self.n("n.quote", len(qs)), voices=vs)

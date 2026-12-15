@@ -7,9 +7,11 @@ Usage:  python3 scripts/validate.py            (exit 1 on errors)
 Every message names the file, the entry and how to fix it. The unit tests run this too
 (tests/test_validate.py). Clip fields are checked separately in tests/test_clips.py.
 """
-import json, os, re, sys
+import json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from i18n import LANGS as _LANGS, NO_SPACE as _NO_SPACE  # noqa: E402  (the language list lives in i18n.py)
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 ERAS = ("axial", "classical", "medieval", "early-modern", "modern", "contemporary")
 VERS = ("verified", "probable", "disputed", "unverified", "misattributed")
@@ -94,8 +96,22 @@ def check_books(where, books, V, S, err):
             err(f"{w}: a modern book must link Open Library (openlibrary.org/works/... or openlibrary.org/search?q=...), got {host(url)}")
 
 
+def _wordchars(text, sep):
+    """Letters, combining marks and digits kept (Unicode categories L*, M*, N*), every run of anything else replaced by sep.
+    Unlike \\W this keeps Devanagari vowel signs, Arabic diacritics and other combining marks inside their words."""
+    out, gap = [], False
+    for ch in unicodedata.normalize("NFC", text.lower()):
+        if unicodedata.category(ch)[0] in "LMN":
+            if gap and out:
+                out.append(sep)
+            out.append(ch); gap = False
+        else:
+            gap = True
+    return "".join(out)
+
+
 def norm(text):
-    return re.sub(r"\W+", " ", text.lower()).strip()
+    return _wordchars(text, " ")
 
 
 def short(text, n=50):
@@ -372,10 +388,13 @@ def validate(root=ROOT):
     return errors, warnings
 
 
-# ---- Translations (data/i18n/, SPEC §3.5): our own writing in es, fr and zh. Quotes are never translated by us, so any
+# ---- Translations (data/i18n/, SPEC §3.5): our own writing in every language of i18n.LANGS. Quotes are never translated by us, so any
 # quotation inside translated text must be the verified English wording of one of that maxim's quotes, or the published
 # public-domain Bible translation of one of its KJV quotes (data/i18n/bible.json, fetched by scripts/fetch_bible_pd.py).
-I18N_LANGS = ("es", "fr", "zh")
+I18N_LANGS = tuple(_LANGS)
+# Hosts a public-domain Bible text in data/i18n/bible.json may come from (https only); scripts/fetch_bible_pd.py records the URL.
+BIBLE_HOSTS = ("www.biblegateway.com", "biblegateway.com", "getbible.net", "api.getbible.net", "ebible.org", "www.ebible.org",
+               "wikisource.org", "ja.wikisource.org")  # any <lang>.wikisource.org is accepted too
 I18N_SPAN = re.compile("\u201c([^\u201d]*)\u201d|\u00ab([^\u00bb]*)\u00bb|\u300c([^\u300d]*)\u300d|\u300e([^\u300f]*)\u300f")
 I18N_PAIRS = (("\u201c", "\u201d"), ("\u00ab", "\u00bb"), ("\u300c", "\u300d"), ("\u300e", "\u300f"))
 I18N_TAG = re.compile(r"</?([a-z0-9]+)")
@@ -393,9 +412,15 @@ def bible_key(q):
     return f"{book} {m.group(2)}:{m.group(3)}" + (f"-{m.group(4)}" if m.group(4) and m.group(4) != m.group(3) else "")
 
 
+def bible_url_ok(url):
+    m = re.match(r"^https://([^/?#]+)/", url)
+    h = m.group(1).lower() if m else ""
+    return h in BIBLE_HOSTS or h.endswith(".wikisource.org")
+
+
 def squash(text):
-    """Comparable form for Chinese: every non-word character removed (no spaces between words)."""
-    return re.sub(r"[\W_]+", "", text.lower())
+    """Comparable form for languages written without spaces (Chinese, Japanese): only letters, marks and digits kept."""
+    return _wordchars(text, "")
 
 
 def span_ok(span, lang, english, pd):
@@ -406,7 +431,7 @@ def span_ok(span, lang, english, pd):
     frags = [norm(f) for f in raw]
     if any(all(f" {f} " in f" {norm(t)} " for f in frags) for t in english):
         return True
-    if lang == "zh":
+    if lang in _NO_SPACE:
         return any(all(squash(f) in squash(t) for f in raw) for t in pd)
     return any(all(f" {f} " in f" {norm(t)} " for f in frags) for t in pd)
 
@@ -417,11 +442,16 @@ def check_i18n_text(where, text, lang, english, pd, err):
         return
     if text != text.strip():
         err(f"{where}: has leading or trailing whitespace")
-    if re.search(r"[<>\"‘„‹›]", text):
-        err(f"{where}: plain text only: no HTML, no straight double quotes and no ‘ „ ‹ › (quote only with “ ”, « », 「 」)")
+    if re.search(r"[<>\"‘„‚‹›]", text):
+        err(f"{where}: plain text only: no HTML, no straight double quotes and no ‘ „ ‚ ‹ › (quote only with “ ”, « », 「 」, 『 』)")
     for a, b in I18N_PAIRS:
-        if text.count(a) != text.count(b):
-            err(f"{where}: unbalanced {a} {b} quotation marks")
+        depth = 0
+        for ch in text:
+            depth += (ch == a) - (ch == b)
+            if depth < 0:
+                break
+        if depth != 0:  # also catches reversed pairs such as »…«, which would escape the quote check below
+            err(f"{where}: unbalanced {a} {b} quotation marks (each quotation must open with {a} and close with {b})")
     for m in I18N_SPAN.finditer(text):
         span = next(g for g in m.groups() if g is not None)
         if not span_ok(span, lang, english, pd):
@@ -445,7 +475,7 @@ def check_i18n(root, D, err, warn):
     ui, bible = load("ui.json"), load("bible.json")
     if ui is not None:
         for k, v in ui.get("strings", {}).items():
-            for lang in ("en",) + I18N_LANGS:
+            for lang in ("en",) + I18N_LANGS:  # every key needs all columns
                 if not isinstance(v.get(lang), str) or not v[lang].strip():
                     err(f"data/i18n/ui.json['{k}']: missing '{lang}' text")
             if all(isinstance(v.get(l), str) for l in ("en",) + I18N_LANGS):
@@ -461,8 +491,9 @@ def check_i18n(root, D, err, warn):
         for lang, x in e.items():
             if lang not in I18N_LANGS or not all(isinstance(x.get(f), str) and x[f] for f in ("text", "ref", "version", "url")):
                 err(f"data/i18n/bible.json['{key}']['{lang}']: needs text, ref, version and url")
-            elif not x["url"].startswith("https://www.biblegateway.com/"):
-                err(f"data/i18n/bible.json['{key}']['{lang}']: url must be the Bible Gateway page the text was fetched from")
+            elif not bible_url_ok(x["url"]):
+                err(f"data/i18n/bible.json['{key}']['{lang}']: url must be the https page the text was fetched from, on "
+                    f"{', '.join(BIBLE_HOSTS)}")
     concepts = {c["slug"]: c for c in D.get("concepts", []) if isinstance(c, dict) and "slug" in c}
     themes_path = os.path.join(root, "data", "themes.json")
     themes = json.load(open(themes_path, encoding="utf-8")) if os.path.exists(themes_path) else {}

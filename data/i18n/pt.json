@@ -1,0 +1,323 @@
+{
+ "_about": "Translations of our own writing into pt: maxim lines, summaries and stories (by concept slug), theme titles and intros, tradition names. AI-assisted, reviewed by the maintainers. Quotes are never translated here (SPEC §3.5).",
+ "maxims": {
+  "golden-rule": {
+   "maxim": "Trate os outros como você gostaria de ser tratado.",
+   "summary": "Talvez a regra de vida mais amplamente compartilhada. Muito antes de essas tradições poderem ler umas às outras, cada uma chegou ao mesmo teste silencioso: antes de agir, coloque-se no lugar do outro."
+  },
+  "life-is-suffering": {
+   "maxim": "A vida contém sofrimento; comece por aceitá-lo.",
+   "summary": "Não é um conselho de desespero, mas um ponto de partida. Reconhecer com honestidade a dureza da vida nos liberta para responder a ela com coragem, e não com surpresa."
+  },
+  "desire-is-the-root-of-suffering": {
+   "maxim": "O desejo é a raiz do sofrimento.",
+   "summary": "Grande parte da nossa dor vem não do que acontece, mas da nossa ânsia de que as coisas fossem diferentes. Afrouxe o aperto e o peso fica mais leve."
+  },
+  "be-present": {
+   "maxim": "Esteja presente: é no aqui e agora que a vida acontece.",
+   "summary": "O passado já se foi e o futuro ainda não chegou. O momento presente é o único lugar onde podemos de fato viver, agir e desfrutar."
+  },
+  "take-care-of-yourself": {
+   "maxim": "Trate a si mesmo como alguém por quem você é responsável.",
+   "summary": "Muitas vezes cuidamos melhor dos outros do que de nós mesmos. Estenda para dentro a mesma bondade e a mesma disciplina."
+  },
+  "embrace-the-struggle": {
+   "maxim": "Encontre sentido na própria luta.",
+   "summary": "Sísifo empurra sua pedra morro acima para sempre. No mito antigo, era um castigo; a leitura moderna pergunta se o próprio esforço pode bastar."
+  },
+  "leave-it-better": {
+   "maxim": "Deixe as coisas melhores do que as encontrou.",
+   "summary": "Uma medida simples para um dia, um acampamento ou uma vida: o mundo saiu um pouco ganhando com a sua passagem?"
+  },
+  "keep-it-simple": {
+   "maxim": "Mantenha as coisas simples.",
+   "summary": "A complexidade é cara e frágil. O projeto mais simples que funciona costuma ser o que dura."
+  },
+  "vital-few": {
+   "maxim": "Poucas causas geram a maior parte dos resultados (a regra 80/20).",
+   "summary": "Esforço e resultado raramente são proporcionais. Descubra as poucas coisas vitais que importam e dedique a elas sua melhor atenção."
+  },
+  "peter-principle": {
+   "maxim": "As pessoas sobem até o seu nível de incompetência.",
+   "summary": "Uma observação sobre as organizações que, com delicadeza, nos torna mais humildes: tendemos a ser promovidos até chegarmos a uma função que já não desempenhamos bem. Conheça seus pontos fortes."
+  },
+  "happiness-and-expectations": {
+   "maxim": "Felicidade é realidade menos expectativas.",
+   "summary": "Uma fórmula moderna popular. Quando as expectativas ultrapassam a realidade, a decepção preenche a diferença; mantê-las com leveza deixa espaço para o contentamento."
+  },
+  "mastery": {
+   "maxim": "Faça seu trabalho de todo o coração e com habilidade.",
+   "summary": "Seja o que for que estiver diante de você, dedique a isso toda a sua força. A habilidade cresce em silêncio a partir do esforço repetido e cuidadoso e, com o tempo, abre portas."
+  },
+  "pursue-meaning": {
+   "maxim": "Busque o que tem sentido, não apenas o que dá lucro.",
+   "summary": "Corra atrás do que importa para você, e não da recompensa rápida. Uma vida construída em torno do sentido tende a ganhar impulso próprio."
+  },
+  "growth-mindset": {
+   "maxim": "A capacidade cresce com o esforço; compare-se com quem você era ontem.",
+   "summary": "Talentos são um ponto de partida, não um veredito. A comparação útil é com o seu eu do passado, e cada esforço honesto faz a linha avançar."
+  },
+  "paradox-of-choice": {
+   "maxim": "Mais escolhas nem sempre significam mais felicidade.",
+   "summary": "Um cardápio infinito pode nos deixar ansiosos e cheios de dúvidas. Às vezes, ficar com o que é bom o bastante e seguir em frente é o caminho mais sábio."
+  },
+  "a-time-for-everything": {
+   "maxim": "Há um tempo para tudo; dê ritmo aos seus dias.",
+   "summary": "A vida se move em estações e ciclos. Um ritmo constante de levantar, trabalhar, comer e descansar abre espaço para todo o resto."
+  },
+  "tell-the-truth": {
+   "maxim": "Diga a verdade, ou ao menos não minta.",
+   "summary": "A honestidade mantém firmes os nossos passos. Cada pequena verdade torna o mundo, e a nós mesmos, um pouco mais dignos de confiança."
+  },
+  "thoughts-shape-life": {
+   "maxim": "Seus pensamentos moldam sua vida.",
+   "summary": "Aquilo em que nos detemos torna-se a lente pela qual enxergamos e, depois, o chão em que pisamos. Cuidar da mente é cuidar da vida."
+  },
+  "moderation": {
+   "maxim": "Busque o caminho do meio; evite os extremos.",
+   "summary": "O excesso e a falta nos desviam igualmente. Repetidas vezes, os antigos mestres apontam para um caminho equilibrado entre os extremos, mais difícil de encontrar do que qualquer um deles, porém mais firme de percorrer."
+  },
+  "overcome-hatred-with-love": {
+   "maxim": "Responda ao ódio com amor e ao mal com o bem.",
+   "summary": "Responder ao dano com dano só mantém a roda girando. Muitas tradições pedem algo mais difícil e mais corajoso: romper o ciclo retribuindo com bondade, até mesmo a um inimigo."
+  },
+  "know-yourself": {
+   "maxim": "Conhece-te a ti mesmo.",
+   "summary": "Compreender o mundo começa perto de casa. Olhar com honestidade para os próprios motivos, limites e ignorância é tarefa de toda uma vida e, talvez, o início de todas as outras formas de sabedoria."
+  },
+  "humility": {
+   "maxim": "Seja humilde; o orgulho precede a queda.",
+   "summary": "Quem se exalta tende a ser rebaixado, enquanto quem não se leva tão a sério conquista confiança e é lembrado. Humildade não é ter de nós mesmos uma opinião menor, mas nos ver como realmente somos."
+  },
+  "master-your-anger": {
+   "maxim": "Seja lento para a ira; domine a si mesmo.",
+   "summary": "A raiva chega depressa e deixa estragos para trás. A verdadeira força, concordam essas vozes, está menos em subjugar os outros do que em segurar as rédeas do próprio temperamento."
+  },
+  "remember-death": {
+   "maxim": "Lembre-se de que você vai morrer, e viva bem hoje.",
+   "summary": "Nossos dias estão contados, e lembrar disso não é mórbido, mas esclarecedor. Ter a morte em vista diminui as brigas mesquinhas e nos volta para o bem enquanto ainda podemos."
+  },
+  "guard-your-tongue": {
+   "maxim": "Fale com bondade, ou fique em silêncio.",
+   "summary": "Palavras podem curar ou ferir e, uma vez ditas, não podem ser retiradas. Um pouco de contenção ao falar poupa os outros de dor e nos poupa de muitos problemas."
+  },
+  "gratitude": {
+   "maxim": "Agradeça.",
+   "summary": "A gratidão transforma o que temos em suficiente e repara na bondade que, de outro modo, daríamos por garantida. Agradecer, às pessoas e à vida, abranda o coração e abre espaço para a alegria."
+  },
+  "forgiveness": {
+   "maxim": "Perdoe, e continue perdoando.",
+   "summary": "Todos tropeçam, e todos precisam de perdão em algum momento. Abrir mão de uma mágoa liberta quem perdoa tanto quanto quem é perdoado."
+  },
+  "generosity": {
+   "maxim": "Dê de boa vontade; a generosidade enriquece quem dá.",
+   "summary": "O que damos tem um jeito curioso de voltar como uma vida mais plena. A mão aberta abre espaço para os laços e afrouxa o domínio que as posses podem ter sobre nós."
+  },
+  "everything-passes": {
+   "maxim": "Tudo passa; segure as coisas com leveza.",
+   "summary": "Nada do que vemos permanece igual: nem nossos problemas, nem nossos triunfos, nem o mundo à nossa volta. Lembrar disso pode nos dar firmeza nos tempos difíceis e nos manter gentis nos tempos bons."
+  },
+  "courage": {
+   "maxim": "Faça o que é certo, mesmo com medo.",
+   "summary": "Coragem não é a ausência de medo, mas a escolha de agir bem na presença dele. A maior parte do bem que fazemos exige de nós um pouco de bravura."
+  },
+  "patience": {
+   "maxim": "Tenha paciência; persevere e deixe as coisas amadurecerem.",
+   "summary": "Muito do que importa cresce devagar e não pode ser apressado. A paciência é a força serena que se mantém firme nas dificuldades e espera o momento certo."
+  },
+  "small-beginnings": {
+   "maxim": "Grandes coisas começam com pequenos passos.",
+   "summary": "Toda grande obra começa como algo minúsculo, que passa facilmente despercebido. Dar o próximo pequeno passo, e ser fiel nas pequenas coisas, é como se constrói tudo o que vale a pena."
+  },
+  "examine-yourself-first": {
+   "maxim": "Olhe para os próprios defeitos antes de julgar os outros.",
+   "summary": "É fácil ver o que os outros fazem de errado e difícil enxergar as próprias falhas. Voltar a luz primeiro para nós mesmos nos torna mais sábios e mais bondosos."
+  },
+  "choose-your-friends": {
+   "maxim": "Escolha bem suas companhias.",
+   "summary": "Aos poucos, nos tornamos parecidos com as pessoas com quem passamos nossos dias. Buscar amigos bons e honestos é um dos caminhos mais seguros para nos tornarmos pessoas melhores."
+  },
+  "welcome-the-stranger": {
+   "maxim": "Acolha o estrangeiro.",
+   "summary": "Quase todas as tradições tratam o hóspede e o viajante como alguém a ser honrado. Abrir nossa porta, e nossa mesa, nos lembra de que também já fomos estrangeiros em algum lugar."
+  },
+  "honour-your-parents": {
+   "maxim": "Honre seu pai e sua mãe.",
+   "summary": "As pessoas que nos criaram nos deram nosso primeiro mundo, ainda que de forma imperfeita. Muitas tradições nos pedem que as tratemos com cuidado e respeito, e não apenas por dever, e que essa gratidão se mostre no modo como as tratamos à medida que envelhecem."
+  },
+  "actions-over-words": {
+   "maxim": "Que suas ações estejam à altura de suas palavras.",
+   "summary": "Palavras bonitas custam pouco; o que fazemos mostra aquilo em que realmente acreditamos. Viver o que dizemos, discretamente e antes de tudo, é como se constrói a confiança, nos outros e em nós mesmos."
+  },
+  "keep-learning": {
+   "maxim": "Continue aprendendo, a vida inteira.",
+   "summary": "Aprender não é uma etapa que concluímos, mas uma forma de permanecer desperto para o mundo. Tradições muito distantes entre si descrevem o aprendizado como um prazer sereno, a marca de quem é sábio o bastante para saber que sempre há mais a ouvir."
+  },
+  "listen-first": {
+   "maxim": "Ouça mais do que fala.",
+   "summary": "Escutar de verdade é uma forma de generosidade, e também de humildade. Quando supomos que o outro pode saber algo que não sabemos, as conversas deixam de ser disputas e passam a nos ensinar."
+  },
+  "justice": {
+   "maxim": "Faça o que é justo, mesmo que isso lhe custe caro.",
+   "summary": "A justiça nos pede equidade quando a equidade é inconveniente: com nossos rivais, com estranhos e contra nosso próprio interesse. Muitas tradições sustentam que é melhor sofrer uma injustiça do que cometê-la, e que um coração justo vale mais do que qualquer vantagem."
+  },
+  "be-merciful": {
+   "maxim": "Seja misericordioso com todo ser vivo.",
+   "summary": "Misericórdia é bondade oferecida onde não foi merecida. Tradições do mundo inteiro nos pedem que ampliemos nosso cuidado, da família ao estranho e a toda criatura que respira, e descobrem que um coração mais brando é também um coração mais livre."
+  },
+  "be-a-peacemaker": {
+   "maxim": "Busque a paz e vá atrás dela.",
+   "summary": "A paz raramente chega sozinha; é algo que precisamos buscar, tanto nas brigas de casa quanto entre as nações. Ser quem baixa a temperatura e quem aceita a mão estendida é algo honrado em quase todas as tradições."
+  },
+  "do-no-harm": {
+   "maxim": "Antes de tudo, não cause dano.",
+   "summary": "Antes de tentarmos ajudar, podemos ao menos nos recusar a ferir. Essa contenção simples, partilhada por curadores, monges e moralistas, nos pede que lembremos que todo ser vivo, como nós, teme a dor e ama a vida."
+  },
+  "keep-your-word": {
+   "maxim": "Cumpra suas promessas; que o seu sim seja sim.",
+   "summary": "Uma promessa é um pequeno pedaço do futuro que damos a outra pessoa. Cumpri-la, ou não fazê-la levianamente, é como a confiança cresce e como nossas palavras passam a ter peso."
+  },
+  "be-still": {
+   "maxim": "Reserve tempo para a quietude.",
+   "summary": "Grande parte da nossa inquietação vem de nunca pararmos. Contemplativos, filósofos e salmistas apontam igualmente para um lugar de silêncio interior, sempre disponível, onde podemos descansar, ver com clareza e voltar renovados."
+  },
+  "own-your-mistakes": {
+   "maxim": "Admita seus erros e corrija-os.",
+   "summary": "Todos falham; o que importa é o que fazemos em seguida. Assumir uma falta, em vez de escondê-la, é o primeiro passo para repará-la, e uma falta reparada pode nos deixar mais luminosos do que antes."
+  },
+  "get-back-up": {
+   "maxim": "Quando cair, levante-se.",
+   "summary": "Cair não é o fracasso; o fracasso é continuar no chão. Tradições distantes no tempo e no espaço honram quem tropeça, se recompõe e se levanta de novo, quantas vezes forem necessárias."
+  },
+  "matthew-effect": {
+   "maxim": "A vantagem tende a se acumular: quem tem recebe mais.",
+   "summary": "Vantagens iniciais (sair na frente, um bom nome, um pouco de capital) tendem a atrair mais do mesmo, enquanto quem tem pouco muitas vezes vê até isso lhe escapar. O Evangelho de Mateus descreve esse padrão duas vezes e, em 1968, os sociólogos Robert K. Merton e Harriet Zuckerman lhe deram o nome de efeito Mateus. Enxergá-lo com clareza nos convida a partilhar com generosidade a vantagem de sair na frente e a erguer quem começa atrás."
+  },
+  "be-kind-to-animals": {
+   "maxim": "Seja bondoso com os animais.",
+   "summary": "Os animais sentem fome, medo e dor, e muitos vivem sob nossos cuidados ou à nossa mercê. Tradições muito distantes entre si veem o modo como os tratamos como uma medida discreta do nosso caráter, e a bondade para com uma criatura sedenta como uma boa ação em si mesma."
+  },
+  "rise-to-your-work": {
+   "maxim": "Levante-se para o seu trabalho.",
+   "summary": "Nas manhãs em que preferiríamos ficar na cama, o trabalho à nossa frente continua sendo nosso. Muitas tradições veem a ociosidade como uma perda lenta e o esforço honesto como parte do que significa viver plenamente."
+  },
+  "you-reap-what-you-sow": {
+   "maxim": "Você colhe o que planta.",
+   "summary": "O que fazemos não simplesmente desaparece; volta para moldar nossa própria vida. Tradições do mundo inteiro imaginam nossos atos retornando a nós, tão certamente quanto a colheita segue a semente ou a sombra segue o corpo."
+  },
+  "deal-honestly-in-trade": {
+   "maxim": "Dê a medida justa: seja honesto no comércio.",
+   "summary": "Pesos justos e medidas honestas estão entre as regras morais mais antigas que conhecemos. Trapacear em pequenas coisas, uma medida curta aqui ou uma falsificação misturada ao genuíno ali, desgasta a confiança da qual depende toda troca."
+  },
+  "seek-counsel": {
+   "maxim": "Busque conselho: não decida sozinho as grandes questões.",
+   "summary": "Ninguém enxerga todos os lados de uma questão difícil. Antes de uma decisão importante, é sensato consultar pessoas que sabem mais, ou que nos dirão com franqueza onde estamos errados, e ouvir o que dizem."
+  },
+  "dont-backbite": {
+   "maxim": "Não fale mal das pessoas pelas costas.",
+   "summary": "Falar de alguém que não está presente para responder pode feri-lo silenciosamente e dividir amigos. Muitas tradições destacam a maledicência e a intriga como um mal em si: o que não diríamos a alguém frente a frente, ou o que nos foi contado em confiança, é melhor não dizer."
+  },
+  "defend-the-vulnerable": {
+   "maxim": "Defenda a viúva, o órfão e o pobre.",
+   "summary": "Os que não têm protetor são os mais fáceis de esquecer e de prejudicar. Dos códigos de leis da Babilônia e das instruções dos reis egípcios aos profetas hebreus, ao Alcorão e a Mêncio, a medida de uma pessoa ou de um governante justo é como trata a viúva, o órfão e o necessitado, e se fala em defesa deles."
+  },
+  "cheerfulness": {
+   "maxim": "Mantenha o coração alegre.",
+   "summary": "Um coração alegre é o seu próprio remédio: alivia o fardo, nos dá firmeza nos tempos difíceis e aquece as pessoas à nossa volta. Alegria não é fingir que nada dói, mas encarar o dia, e quem estiver nele, com bom humor e esperança."
+  },
+  "avoid-debt": {
+   "maxim": "Não viva endividado.",
+   "summary": "Quem deve fica sujeito a quem lhe emprestou, de modo que cada empréstimo troca discretamente parte da liberdade de amanhã pelo conforto de hoje. De Provérbios a Plutarco e ao Pobre Ricardo, os escritores nos exortam a viver dentro das nossas possibilidades, para que nosso tempo e nossas escolhas continuem sendo nossos."
+  },
+  "mind-your-own-business": {
+   "maxim": "Cuide da sua vida.",
+   "summary": "Grande parte da nossa inquietação vem de administrar a vida alheia em pensamento, e grande parte do ressentimento dos outros vem de conselhos que nunca pediram. Provérbios, Paulo, Confúcio, Marco Aurélio e os hadiths aconselham a nos dedicarmos ao nosso próprio trabalho e a deixar de lado o que não nos diz respeito."
+  }
+ },
+ "themes": {
+  "anger-and-conflict": {
+   "title": "Raiva, conflito e perdão",
+   "intro": "Como lidar com a raiva, as brigas e as mágoas é uma das questões mais antigas da reflexão moral. Estas máximas reúnem o que escrituras, filósofos e sábios de muitas tradições aconselham: ser lento para a ira, responder ao ódio com algo melhor do que o ódio, perdoar e trabalhar pela paz."
+  },
+  "speech": {
+   "title": "A fala: honestidade, fofoca e escuta",
+   "intro": "Muitas tradições dedicam uma atenção surpreendente à língua. Estas máximas reúnem seus conselhos sobre a fala: dizer a verdade, falar com bondade ou ficar em silêncio, não depreciar as pessoas pelas costas, ouvir antes de responder e fazer com que palavras e atos combinem."
+  },
+  "kindness": {
+   "title": "Bondade e compaixão",
+   "intro": "Trate os outros como você gostaria de ser tratado é a regra de vida mais conhecida, mas ela tem muitas vizinhas. Estas máximas reúnem os ensinamentos sobre bondade, misericórdia e generosidade, para com estranhos e animais tanto quanto para com amigos."
+  },
+  "justice": {
+   "title": "Justiça e equidade",
+   "intro": "Códigos de leis, profetas e filósofos voltam repetidamente à equidade: julgar com justiça mesmo quando isso custa caro, proteger quem não tem ninguém que fale por si e agir com honestidade com os outros. Estas máximas reúnem o que eles disseram."
+  },
+  "work": {
+   "title": "Trabalho, esforço e aprendizado",
+   "intro": "Os conselhos sobre o trabalho vão dos antigos livros de sabedoria aos textos modernos de gestão. Estas máximas os reúnem: faça seu trabalho com habilidade e dedicação, comece pequeno, continue aprendendo, levante-se quando cair e observe como resultados e vantagens tendem a se acumular."
+  },
+  "contentment": {
+   "title": "Desejo, contentamento e simplicidade",
+   "intro": "Muitas tradições atribuem a infelicidade ao querer demais. Estas máximas reúnem seus conselhos sobre o desejo, a gratidão, a moderação e a vida simples, do Buda e dos estoicos à psicologia moderna."
+  },
+  "family-and-community": {
+   "title": "Família, amigos e comunidade",
+   "intro": "O modo como tratamos pais, amigos, vizinhos e os lugares que compartilhamos é tema de quase todas as tradições. Estas máximas reúnem esses conselhos: honre seu pai e sua mãe, escolha bem suas companhias, busque conselho, acolha o estrangeiro e deixe as coisas melhores do que as encontrou."
+  },
+  "worry-and-calm": {
+   "title": "Preocupação, quietude e o momento presente",
+   "intro": "As tradições antigas tinham muito a dizer sobre a preocupação: não antecipar os problemas de amanhã, reservar tempo para a quietude, lembrar que tudo passa e perceber o quanto depende do modo como pensamos. São regras de vida tiradas das escrituras e da filosofia, não conselhos médicos; se a ansiedade estiver insuportável, converse com um médico ou com alguém de sua confiança."
+  },
+  "humility-and-self-knowledge": {
+   "title": "Humildade e autoconhecimento",
+   "intro": "Conhece-te a ti mesmo estava gravado em Delfos, e muitas tradições dizem algo parecido. Estas máximas reúnem seus conselhos sobre a humildade: olhar primeiro para os próprios defeitos, admitir e reparar os erros e cuidar de si mesmo como de alguém por quem se é responsável."
+  },
+  "hardship-and-mortality": {
+   "title": "Adversidade, coragem e mortalidade",
+   "intro": "O sofrimento, o medo e a morte são os temas em que muitas tradições se mostram mais diretas. Estas máximas reúnem o que elas dizem: aceitar que a vida contém sofrimento, encontrar sentido na própria luta, fazer o que é certo mesmo com medo, lembrar que você vai morrer e dar ritmo aos seus dias."
+  }
+ },
+ "traditions": {
+  "confucianism": "Confucionismo",
+  "judaism": "Judaísmo",
+  "christianity": "Cristianismo",
+  "buddhism": "Budismo",
+  "stoicism": "Estoicismo",
+  "existentialism": "Existencialismo / Absurdismo",
+  "zen-western": "Intérpretes ocidentais do zen e do taoismo",
+  "modern-psychology": "Psicologia moderna e autoajuda",
+  "scouting": "Movimento escoteiro",
+  "management": "Gestão e engenharia",
+  "popular": "Ditos populares / anônimos",
+  "rationalism": "Racionalismo",
+  "transcendentalism": "Transcendentalismo",
+  "philosophy-history": "Filosofia popular",
+  "taoism": "Taoismo",
+  "greek-philosophy": "Filosofia grega",
+  "hinduism": "Hinduísmo",
+  "islam": "Islã",
+  "english-poetry": "Poesia e literatura inglesas",
+  "greek-epic": "Épica e drama da Grécia antiga",
+  "jainism": "Jainismo",
+  "hippocratic": "Medicina hipocrática",
+  "enlightenment": "Pensamento iluminista",
+  "renaissance": "Arte e ciência do Renascimento",
+  "russian-literature": "Literatura e pensamento russos",
+  "german-philosophy": "Filosofia alemã do século XIX",
+  "renaissance-humanism": "Humanismo renascentista",
+  "comparative-mythology": "Mitologia comparada",
+  "computer-science": "Ciência da computação",
+  "ancient-egypt": "Literatura sapiencial do antigo Egito",
+  "dakota": "Tradição dakota (sioux)",
+  "tamil-ethics": "Ética tâmil (Tirukkural)",
+  "persian-literature": "Poesia e literatura persas",
+  "bahai": "Bahaísmo",
+  "zoroastrianism": "Zoroastrismo",
+  "yoruba": "Tradição iorubá",
+  "akan": "Tradição akan (axânti)",
+  "mohism": "Moísmo",
+  "japanese-thought": "Pensamento japonês antigo (Shōtoku)",
+  "haudenosaunee": "Tradição haudenosaunee (iroquesa)",
+  "mesopotamia": "Mesopotâmia antiga (direito babilônico)",
+  "american-statecraft": "Arte de governar nos Estados Unidos"
+ }
+}
