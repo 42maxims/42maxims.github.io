@@ -12,6 +12,8 @@ _Owner: the maintainers (from 14 Oct 2026). Update after every PR._
 - **Daily maxim outside the site (15 Dec 2026):** `/daily.json` with a dated schedule, RSS `/feed.xml` with autodiscovery, embeddable `/widget.js` and `/embed/`, and the `/anywhere/` page linked from the footer (SPEC §3.3).
 - **SEO and AI search (22 Oct 2026, branch `seo-geo`):** intent-based titles and descriptions from data, schema.org JSON-LD on every page (WebSite, Dataset, ItemPage with Quotations, ProfilePage/Person, CollectionPage), theme pages (`/themes/`, data in `data/themes.json`), tradition pages (`/traditions/`), `llms.txt` and `llms-full.txt`, AI crawlers named in `robots.txt`.
 
+- **Maxim stories (15 Dec 2026):** optional 300–500 word "story" on each maxim page, validated against the maxim's own quotes. The first five (the top five by Moral Rank) await owner approval.
+
 ## Next (GitHub issues)
 - [#1](https://github.com/42maxims/42maxims.github.io/issues/1) YouTube clip embeds (start/end, no timeline)
 - [#2](https://github.com/42maxims/42maxims.github.io/issues/2) Sort options for The 42 and Emerging

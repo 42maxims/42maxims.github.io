@@ -103,6 +103,62 @@ def short(text, n=50):
     return text if len(text) <= n else text[: n - 1] + "…"
 
 
+# Stories (optional `story` on a concept): 300–500 words of plain prose in our own words that explain a maxim and end with a
+# practical takeaway. They are new content awaiting owner approval (DECISIONS.md). Quoted text is only ever a quote from the
+# dataset for the same maxim (word for word, in “curly quotes”) and its paragraph names who said it.
+STORY_MIN_WORDS, STORY_MAX_WORDS = 250, 600
+STORY_VERS = ("verified", "probable")  # never quote an unverified, disputed or misattributed line in a story
+STORY_QUOTE = re.compile("\u201c([^\u201d]*)\u201d")
+
+
+def story_names(q, V, S):
+    """Names that count as attributing quote q inside a story paragraph (lowercase, apostrophes and punctuation ignored)."""
+    out = set()
+    for raw in (q.get("thinker", ""), V.get(q.get("voice"), {}).get("name", ""), S.get(q.get("source_id"), {}).get("title", "")):
+        for part in re.split(r"[()]", raw):
+            part = re.sub(r"^the\s+", "", part.strip(), flags=re.I)
+            if part:
+                out.add(norm(part))
+                last = norm(part).split(" ")[-1]
+                if len(last) >= 5:
+                    out.add(last)
+    return {n for n in out if n}
+
+
+def check_story(where, c, qs, V, S, err):
+    """Errors for a concept's optional `story` (see SPEC §3.1 and AGENTS.md)."""
+    st = c["story"]
+    if not (isinstance(st, str) and st.strip()):
+        err(f"{where}: 'story' must be a non-empty string (or remove it)")
+        return
+    if st != st.strip():
+        err(f"{where}: 'story' has leading or trailing whitespace")
+    if re.search(r"[<>]|\"", st):
+        err(f"{where}: 'story' is plain text: no HTML, and no straight double quotes (quote dataset text in “curly quotes” only)")
+    n = len(st.split())
+    if not STORY_MIN_WORDS <= n <= STORY_MAX_WORDS:
+        err(f"{where}: story is {n} words; it must be {STORY_MIN_WORDS}–{STORY_MAX_WORDS} (aim for 300–500)")
+    if st.count("\u201c") != st.count("\u201d"):
+        err(f"{where}: story has unbalanced “ ” quotation marks")
+    pool = [q for q in qs if q.get("ver") in STORY_VERS]
+    for para in re.split(r"\n\s*\n", st):
+        for span in STORY_QUOTE.findall(para):
+            frags = [norm(f) for f in re.split(r"…|\.\.\.", span) if norm(f)]
+            label = short(span, 60)
+            if not frags:
+                err(f"{where}: story has an empty quotation")
+                continue
+            hits = [q for q in pool if all(f" {f} " in f" {norm(q['text'])} " for f in frags)]
+            if not hits:
+                err(f"{where}: story quotes “{label}” but no verified or probable quote under this maxim contains those exact words; "
+                    "quote only dataset text, word for word (use … for a gap), or remove the quotation marks")
+                continue
+            p = norm(para)
+            if not any(f" {nm} " in f" {p} " for q in hits for nm in story_names(q, V, S)):
+                err(f"{where}: story quotes “{label}” but its paragraph does not name who said it "
+                    f"({', '.join(sorted({q['thinker'] for q in hits}))}) or the work")
+
+
 def validate(root=ROOT):
     """Return (errors, warnings): lists of human-readable strings."""
     errors, warnings = [], []
@@ -180,6 +236,8 @@ def validate(root=ROOT):
             check_books(where, c["books"], V, S, err)
         if "hold" in c and not (isinstance(c["hold"], str) and c["hold"].strip()):
             err(f"{where}: 'hold' must be a short reason string (or remove it)")
+        if "story" in c:
+            check_story(where, c, [q for q in D["quotes"] if q.get("concept") == s], V, S, err)
 
     # quotes
     per_concept = {}

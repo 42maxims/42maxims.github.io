@@ -54,6 +54,9 @@ CI runs the same on every PR and fails if the committed HTML differs from `build
 5. **Verify the source** (rules below), set `ver` honestly.
 6. `python3 scripts/validate.py && python3 build.py && python3 -m unittest discover -s tests`, commit data + generated HTML together, open a PR (one concept or a small batch per PR). Merging to `master` deploys.
 
+### Stories
+Optional `"story"` on a concept (after `summary`): 300–500 words of plain, warm prose that explains the maxim, shows how different traditions reach it and ends with a practical takeaway; a cut of it can later be a 45–60 second video script. Paragraphs are separated by a blank line. Quote only text from that maxim's own `verified` or `probable` quotes, word for word, inside “curly quotes”, and name the speaker or work in the same paragraph; `validate.py` fails otherwise. No invented anecdotes, dates or history; no straight double quotes or HTML. Stories are new content: the project owner approves the wording before merge (DECISIONS.md). Details: SPEC §3.1 and §4.1.
+
 ### Go deeper books
 Optional `books` on a concept: books that teach how to live the maxim, shown as **Go deeper** after the score on the maxim page (with any plain `links` under a small "Links" label) and as schema.org `Book` entries in the page's `citation`. Display only: books never affect Moral Rank.
 ```json
