@@ -288,18 +288,6 @@
       "https://en.wikipedia.org/wiki/The_Paradox_of_Choice"
     ]
   },
-  "buddhist-monastic-routine": {
-    "name": "Buddhist monastic routine (popular summary)",
-    "kind": "collective",
-    "dates": "unknown",
-    "tradition": "buddhism",
-    "period": "contemporary",
-    "summary": "A present-day popular summary of the daily rhythm kept in Buddhist monasteries, noted from a video in the project's seed notes. It has not yet been checked against the monastic code (Vinaya) or any other Buddhist text, so it is shown as unverified.",
-    "confidence": "uncertain",
-    "refs": [
-      "https://en.wikipedia.org/wiki/Vinaya"
-    ]
-  },
   "author-of-job": {
     "name": "Author of the Book of Job",
     "kind": "scripture",
