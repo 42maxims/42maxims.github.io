@@ -1,935 +1,1865 @@
 {
- "_about": "UI strings for the translated site (es, fr, zh). The en column documents the English original; English pages are generated from build.py. Placeholders {x} and HTML tags must match the en column.",
+ "_about": "UI strings for the translated site (every language other than English). The en column documents the English original; English pages are generated from build.py. Placeholders {x} and HTML tags must match the en column.",
  "strings": {
   "lang.name": {
    "en": "English",
    "es": "Español",
    "fr": "Français",
-   "zh": "中文"
+   "de": "Deutsch",
+   "pt": "Português (Brasil)",
+   "ru": "Русский",
+   "zh": "中文",
+   "ja": "日本語",
+   "hi": "हिन्दी",
+   "ar": "العربية"
   },
   "langs.aria": {
    "en": "Language",
    "es": "Idioma",
    "fr": "Langue",
-   "zh": "语言"
+   "de": "Sprache",
+   "pt": "Idioma",
+   "ru": "Язык",
+   "zh": "语言",
+   "ja": "言語",
+   "hi": "भाषा",
+   "ar": "اللغة"
   },
   "nav.aria": {
    "en": "Main",
    "es": "Principal",
    "fr": "Principale",
-   "zh": "主导航"
+   "de": "Hauptnavigation",
+   "pt": "Principal",
+   "ru": "Основное меню",
+   "zh": "主导航",
+   "ja": "メイン",
+   "hi": "मुख्य",
+   "ar": "القائمة الرئيسية"
   },
   "nav.home": {
    "en": "Home",
    "es": "Inicio",
    "fr": "Accueil",
-   "zh": "首页"
+   "de": "Start",
+   "pt": "Início",
+   "ru": "Главная",
+   "zh": "首页",
+   "ja": "ホーム",
+   "hi": "मुखपृष्ठ",
+   "ar": "الرئيسية"
   },
   "nav.voices": {
    "en": "Voices",
    "es": "Voces",
    "fr": "Voix",
-   "zh": "人物"
+   "de": "Stimmen",
+   "pt": "Vozes",
+   "ru": "Голоса",
+   "zh": "人物",
+   "ja": "人物",
+   "hi": "स्वर",
+   "ar": "الأصوات"
   },
   "nav.sources": {
    "en": "Sources",
    "es": "Fuentes",
    "fr": "Sources",
-   "zh": "出处"
+   "de": "Quellen",
+   "pt": "Fontes",
+   "ru": "Источники",
+   "zh": "出处",
+   "ja": "出典",
+   "hi": "स्रोत",
+   "ar": "المصادر"
   },
   "nav.themes": {
    "en": "Themes",
    "es": "Temas",
    "fr": "Thèmes",
-   "zh": "主题"
+   "de": "Themen",
+   "pt": "Temas",
+   "ru": "Темы",
+   "zh": "主题",
+   "ja": "テーマ",
+   "hi": "विषय",
+   "ar": "الموضوعات"
   },
   "nav.traditions": {
    "en": "Traditions",
    "es": "Tradiciones",
    "fr": "Traditions",
-   "zh": "传统"
+   "de": "Traditionen",
+   "pt": "Tradições",
+   "ru": "Традиции",
+   "zh": "传统",
+   "ja": "伝統",
+   "hi": "परंपराएँ",
+   "ar": "التقاليد"
   },
   "nav.daily": {
    "en": "Daily",
    "es": "Del día",
    "fr": "Du jour",
-   "zh": "每日"
+   "de": "Heute",
+   "pt": "Do dia",
+   "ru": "Сегодня",
+   "zh": "每日",
+   "ja": "今日の格言",
+   "hi": "आज की",
+   "ar": "حكمة اليوم"
   },
   "nav.daily.aria": {
    "en": "Maxim of the day",
    "es": "Máxima del día",
    "fr": "Maxime du jour",
-   "zh": "每日准则"
+   "de": "Maxime des Tages",
+   "pt": "Máxima do dia",
+   "ru": "Максима дня",
+   "zh": "每日准则",
+   "ja": "今日の格言",
+   "hi": "आज की सूक्ति",
+   "ar": "حكمة اليوم"
   },
   "nav.method": {
    "en": "Method",
    "es": "Método",
    "fr": "Méthode",
-   "zh": "方法"
+   "de": "Methode",
+   "pt": "Método",
+   "ru": "Метод",
+   "zh": "方法",
+   "ja": "方法",
+   "hi": "पद्धति",
+   "ar": "المنهج"
   },
   "nav.about": {
    "en": "About",
    "es": "Acerca de",
    "fr": "À propos",
-   "zh": "关于"
+   "de": "Über uns",
+   "pt": "Sobre",
+   "ru": "О проекте",
+   "zh": "关于",
+   "ja": "概要",
+   "hi": "परिचय",
+   "ar": "عن الموقع"
   },
   "en.only": {
    "en": "in English",
    "es": "en inglés",
    "fr": "en anglais",
-   "zh": "英文"
+   "de": "auf Englisch",
+   "pt": "em inglês",
+   "ru": "на английском",
+   "zh": "英文",
+   "ja": "英語のみ",
+   "hi": "अंग्रेज़ी में",
+   "ar": "بالإنجليزية"
   },
   "footer": {
    "en": "Content licensed <a href=\"{license}\">CC BY-SA 4.0</a>. Quotes remain the property of their authors and translators. Found an error? <a href=\"{repo}\">Open an issue or pull request</a>. <a href=\"{anywhere}\">Use 42 Maxims anywhere</a> · <a href=\"{rss}\">RSS</a>.",
    "es": "Contenido con licencia <a href=\"{license}\">CC BY-SA 4.0</a>. Las citas siguen siendo propiedad de sus autores y traductores. ¿Has visto un error? <a href=\"{repo}\">Abre una incidencia o una pull request</a>. <a href=\"{anywhere}\">Usa 42 Maxims en cualquier sitio</a> · <a href=\"{rss}\">RSS</a>.",
    "fr": "Contenu sous licence <a href=\"{license}\">CC BY-SA 4.0</a>. Les citations restent la propriété de leurs auteurs et traducteurs. Une erreur ? <a href=\"{repo}\">Ouvrez une issue ou une pull request</a>. <a href=\"{anywhere}\">Utiliser 42 Maxims ailleurs</a> · <a href=\"{rss}\">RSS</a>.",
-   "zh": "内容采用 <a href=\"{license}\">CC BY-SA 4.0</a> 许可。引文的权利仍归其作者和译者所有。发现错误？<a href=\"{repo}\">提交 issue 或 pull request</a>。<a href=\"{anywhere}\">在任何地方使用 42 Maxims</a> · <a href=\"{rss}\">RSS</a>。"
+   "de": "Inhalte lizenziert unter <a href=\"{license}\">CC BY-SA 4.0</a>. Zitate bleiben Eigentum ihrer Autoren und Übersetzer. Einen Fehler gefunden? <a href=\"{repo}\">Eröffne ein Issue oder einen Pull Request</a>. <a href=\"{anywhere}\">42 Maxims überall nutzen</a> · <a href=\"{rss}\">RSS</a>.",
+   "pt": "Conteúdo licenciado sob <a href=\"{license}\">CC BY-SA 4.0</a>. As citações continuam sendo propriedade de seus autores e tradutores. Encontrou um erro? <a href=\"{repo}\">Abra uma issue ou um pull request</a>. <a href=\"{anywhere}\">Use o 42 Maxims em qualquer lugar</a> · <a href=\"{rss}\">RSS</a>.",
+   "ru": "Материалы распространяются по лицензии <a href=\"{license}\">CC BY-SA 4.0</a>. Права на цитаты сохраняются за их авторами и переводчиками. Нашли ошибку? <a href=\"{repo}\">Создайте issue или pull request</a>. <a href=\"{anywhere}\">Используйте 42 Maxims где угодно</a> · <a href=\"{rss}\">RSS</a>.",
+   "zh": "内容采用 <a href=\"{license}\">CC BY-SA 4.0</a> 许可。引文的权利仍归其作者和译者所有。发现错误？<a href=\"{repo}\">提交 issue 或 pull request</a>。<a href=\"{anywhere}\">在任何地方使用 42 Maxims</a> · <a href=\"{rss}\">RSS</a>。",
+   "ja": "コンテンツは<a href=\"{license}\">CC BY-SA 4.0</a>のもとで提供されています。引用文の権利は各著者・翻訳者に帰属します。誤りを見つけましたか？<a href=\"{repo}\">issueまたはプルリクエストを作成してください</a>。<a href=\"{anywhere}\">42 Maximsをどこでも使う</a> · <a href=\"{rss}\">RSS</a>。",
+   "hi": "सामग्री <a href=\"{license}\">CC BY-SA 4.0</a> लाइसेंस के अंतर्गत है। उद्धरण अपने लेखकों और अनुवादकों की संपत्ति बने रहते हैं। कोई त्रुटि दिखी? <a href=\"{repo}\">इश्यू या पुल रिक्वेस्ट खोलें</a>। <a href=\"{anywhere}\">42 Maxims को कहीं भी इस्तेमाल करें</a> · <a href=\"{rss}\">RSS</a>।",
+   "ar": "المحتوى مرخّص بموجب <a href=\"{license}\">CC BY-SA 4.0</a>. تبقى الاقتباسات ملكًا لأصحابها ومترجميها. هل وجدت خطأ؟ <a href=\"{repo}\">افتح بلاغًا أو طلب دمج</a>. <a href=\"{anywhere}\">استخدم 42 Maxims في أي مكان</a> · <a href=\"{rss}\">RSS</a>."
   },
   "tr.note": {
    "en": "Translated from the English original with AI assistance. Quotes stay in their verified English wording.",
    "es": "Traducido del original inglés con ayuda de IA. Las citas se mantienen en su texto inglés verificado.",
    "fr": "Traduit de l’original anglais avec l’aide de l’IA. Les citations restent dans leur texte anglais vérifié.",
-   "zh": "本页由英文原文在人工智能辅助下翻译。引文保留经核实的英文原文。"
+   "de": "Mit Hilfe von KI aus dem englischen Original übersetzt. Zitate bleiben in ihrem geprüften englischen Wortlaut.",
+   "pt": "Traduzido do original em inglês com auxílio de IA. As citações permanecem em seu texto inglês verificado.",
+   "ru": "Переведено с английского оригинала с помощью ИИ. Цитаты приводятся в проверенной английской редакции.",
+   "zh": "本页由英文原文在人工智能辅助下翻译。引文保留经核实的英文原文。",
+   "ja": "英語の原文からAIの支援を受けて翻訳しました。引用文は検証済みの英語の文言のまま掲載しています。",
+   "hi": "अंग्रेज़ी मूल से AI की सहायता से अनूदित। उद्धरण अपने सत्यापित अंग्रेज़ी पाठ में ही रखे गए हैं।",
+   "ar": "تُرجمت هذه الصفحة عن الأصل الإنجليزي بمساعدة الذكاء الاصطناعي. تبقى الاقتباسات بنصّها الإنجليزي الموثَّق."
   },
   "tr.link": {
    "en": "Read the English page",
    "es": "Ver la página en inglés",
    "fr": "Voir la page en anglais",
-   "zh": "查看英文页面"
+   "de": "Englische Seite lesen",
+   "pt": "Ler a página em inglês",
+   "ru": "Открыть английскую страницу",
+   "zh": "查看英文页面",
+   "ja": "英語版のページを読む",
+   "hi": "अंग्रेज़ी पृष्ठ पढ़ें",
+   "ar": "اقرأ الصفحة الإنجليزية"
   },
   "ver.verified": {
    "en": "Verified",
    "es": "Verificada",
    "fr": "Vérifiée",
-   "zh": "已核实"
+   "de": "Verifiziert",
+   "pt": "Verificada",
+   "ru": "Проверена",
+   "zh": "已核实",
+   "ja": "検証済み",
+   "hi": "सत्यापित",
+   "ar": "موثَّق"
   },
   "ver.probable": {
    "en": "Probable",
    "es": "Probable",
    "fr": "Probable",
-   "zh": "较可信"
+   "de": "Wahrscheinlich",
+   "pt": "Provável",
+   "ru": "Вероятна",
+   "zh": "较可信",
+   "ja": "ほぼ確実",
+   "hi": "संभावित",
+   "ar": "مرجَّح"
   },
   "ver.disputed": {
    "en": "Disputed",
    "es": "Discutida",
    "fr": "Contestée",
-   "zh": "有争议"
+   "de": "Umstritten",
+   "pt": "Contestada",
+   "ru": "Спорная",
+   "zh": "有争议",
+   "ja": "異論あり",
+   "hi": "विवादित",
+   "ar": "مختلَف فيه"
   },
   "ver.unverified": {
    "en": "Unverified",
    "es": "Sin verificar",
    "fr": "Non vérifiée",
-   "zh": "未核实"
+   "de": "Unbestätigt",
+   "pt": "Não verificada",
+   "ru": "Не проверена",
+   "zh": "未核实",
+   "ja": "未検証",
+   "hi": "असत्यापित",
+   "ar": "غير موثَّق"
   },
   "ver.misattributed": {
    "en": "Misattributed",
    "es": "Mal atribuida",
    "fr": "Mal attribuée",
-   "zh": "误归属"
+   "de": "Falsch zugeschrieben",
+   "pt": "Atribuição errada",
+   "ru": "Ложно приписана",
+   "zh": "误归属",
+   "ja": "誤った帰属",
+   "hi": "गलत श्रेय",
+   "ar": "منسوب خطأً"
   },
   "vert.verified": {
    "en": "Checked against a primary text or reputable translation",
    "es": "Cotejada con un texto primario o una traducción fiable",
    "fr": "Vérifiée sur un texte source ou une traduction reconnue",
-   "zh": "已对照原始文本或可靠译本核实"
+   "de": "Mit einem Primärtext oder einer anerkannten Übersetzung abgeglichen",
+   "pt": "Conferida com um texto primário ou uma tradução confiável",
+   "ru": "Сверена с первоисточником или авторитетным переводом",
+   "zh": "已对照原始文本或可靠译本核实",
+   "ja": "一次資料または信頼できる翻訳と照合済みです",
+   "hi": "मूल पाठ या किसी विश्वसनीय अनुवाद से मिलान किया गया",
+   "ar": "رُوجع على نصّ أصلي أو ترجمة معتمدة"
   },
   "vert.probable": {
    "en": "Checked against a reliable secondary source only",
    "es": "Cotejada solo con una fuente secundaria fiable",
    "fr": "Vérifiée seulement sur une source secondaire fiable",
-   "zh": "仅对照可靠的二手来源核实"
+   "de": "Nur mit einer verlässlichen Sekundärquelle abgeglichen",
+   "pt": "Conferida apenas com uma fonte secundária confiável",
+   "ru": "Сверена только с надёжным вторичным источником",
+   "zh": "仅对照可靠的二手来源核实",
+   "ja": "信頼できる二次資料とのみ照合済みです",
+   "hi": "केवल किसी विश्वसनीय द्वितीयक स्रोत से मिलान किया गया",
+   "ar": "رُوجع على مصدر ثانوي موثوق فحسب"
   },
   "vert.disputed": {
    "en": "Credible sources disagree about this attribution",
    "es": "Fuentes fiables no coinciden sobre esta atribución",
    "fr": "Des sources sérieuses divergent sur cette attribution",
-   "zh": "可靠来源对此归属意见不一"
+   "de": "Glaubwürdige Quellen sind sich über diese Zuschreibung uneins",
+   "pt": "Fontes confiáveis divergem sobre esta atribuição",
+   "ru": "Авторитетные источники расходятся в атрибуции",
+   "zh": "可靠来源对此归属意见不一",
+   "ja": "この帰属については信頼できる資料の間で見解が分かれています",
+   "hi": "विश्वसनीय स्रोत इस श्रेय पर एकमत नहीं हैं",
+   "ar": "تختلف المصادر الموثوقة في صحة هذه النسبة"
   },
   "vert.unverified": {
    "en": "No traceable origin yet; scores zero",
    "es": "Aún sin origen rastreable; puntúa cero",
    "fr": "Origine encore introuvable ; compte zéro",
-   "zh": "尚无可追溯的出处；计零分"
+   "de": "Noch kein nachweisbarer Ursprung; zählt null Punkte",
+   "pt": "Ainda sem origem rastreável; pontua zero",
+   "ru": "Происхождение пока не прослежено; 0 баллов",
+   "zh": "尚无可追溯的出处；计零分",
+   "ja": "出典をまだたどれていません。得点はゼロです",
+   "hi": "अभी तक कोई खोजने योग्य मूल नहीं; अंक शून्य",
+   "ar": "لم يُعثر له بعدُ على أصل يمكن تتبّعه؛ درجته صفر"
   },
   "vert.misattributed": {
    "en": "Attribution known to be wrong; scores zero",
    "es": "Se sabe que la atribución es errónea; puntúa cero",
    "fr": "Attribution connue pour être fausse ; compte zéro",
-   "zh": "已知归属有误；计零分"
+   "de": "Zuschreibung erwiesenermaßen falsch; zählt null Punkte",
+   "pt": "Atribuição sabidamente errada; pontua zero",
+   "ru": "Атрибуция заведомо ошибочна; 0 баллов",
+   "zh": "已知归属有误；计零分",
+   "ja": "帰属が誤りであることがわかっています。得点はゼロです",
+   "hi": "श्रेय गलत होना ज्ञात है; अंक शून्य",
+   "ar": "ثبت خطأ نسبته؛ درجته صفر"
   },
   "era.axial": {
    "en": "Ancient (before 200 BCE)",
    "es": "Antigüedad (antes de 200 a. e. c.)",
    "fr": "Antiquité (avant 200 AEC)",
-   "zh": "上古（公元前 200 年以前）"
+   "de": "Antike (vor 200 v. Chr.)",
+   "pt": "Antiguidade (antes de 200 AEC)",
+   "ru": "Древность (до 200 г. до н. э.)",
+   "zh": "上古（公元前 200 年以前）",
+   "ja": "古代（紀元前200年以前）",
+   "hi": "प्राचीन (200 ईसा पूर्व से पहले)",
+   "ar": "العصور القديمة (قبل 200 ق.م)"
   },
   "era.classical": {
    "en": "Classical (200 BCE – 600 CE)",
    "es": "Época clásica (200 a. e. c. – 600 e. c.)",
    "fr": "Période classique (200 AEC – 600 EC)",
-   "zh": "古典时期（公元前 200 年—公元 600 年）"
+   "de": "Klassische Zeit (200 v. Chr. – 600 n. Chr.)",
+   "pt": "Período clássico (200 AEC – 600 EC)",
+   "ru": "Классическая эпоха (200 г. до н. э. – 600 г. н. э.)",
+   "zh": "古典时期（公元前 200 年—公元 600 年）",
+   "ja": "古典期（紀元前200年 – 600年）",
+   "hi": "शास्त्रीय काल (200 ईसा पूर्व – 600 ईसवी)",
+   "ar": "العصر الكلاسيكي (200 ق.م – 600 م)"
   },
   "era.medieval": {
    "en": "Medieval (600 – 1500)",
    "es": "Edad Media (600 – 1500)",
    "fr": "Moyen Âge (600 – 1500)",
-   "zh": "中世纪（600—1500 年）"
+   "de": "Mittelalter (600 – 1500)",
+   "pt": "Idade Média (600 – 1500)",
+   "ru": "Средние века (600 – 1500)",
+   "zh": "中世纪（600—1500 年）",
+   "ja": "中世（600年 – 1500年）",
+   "hi": "मध्यकाल (600 – 1500)",
+   "ar": "العصور الوسطى (600 – 1500)"
   },
   "era.early-modern": {
    "en": "Early modern (1500 – 1800)",
    "es": "Edad Moderna (1500 – 1800)",
    "fr": "Époque moderne (1500 – 1800)",
-   "zh": "近代早期（1500—1800 年）"
+   "de": "Frühe Neuzeit (1500 – 1800)",
+   "pt": "Início da Idade Moderna (1500 – 1800)",
+   "ru": "Раннее Новое время (1500 – 1800)",
+   "zh": "近代早期（1500—1800 年）",
+   "ja": "近世（1500年 – 1800年）",
+   "hi": "आरंभिक आधुनिक काल (1500 – 1800)",
+   "ar": "مطلع العصر الحديث (1500 – 1800)"
   },
   "era.modern": {
    "en": "Modern (1800 – 1950)",
    "es": "Época contemporánea temprana (1800 – 1950)",
    "fr": "XIXe et début du XXe siècle (1800 – 1950)",
-   "zh": "近现代（1800—1950 年）"
+   "de": "Moderne (1800 – 1950)",
+   "pt": "Período moderno (1800 – 1950)",
+   "ru": "Новое время (1800 – 1950)",
+   "zh": "近现代（1800—1950 年）",
+   "ja": "近代（1800年 – 1950年）",
+   "hi": "आधुनिक काल (1800 – 1950)",
+   "ar": "العصر الحديث (1800 – 1950)"
   },
   "era.contemporary": {
    "en": "Contemporary (1950 – today)",
    "es": "Actualidad (1950 – hoy)",
    "fr": "Époque contemporaine (1950 – aujourd’hui)",
-   "zh": "当代（1950 年至今）"
+   "de": "Gegenwart (1950 – heute)",
+   "pt": "Contemporâneo (1950 – hoje)",
+   "ru": "Современность (1950 – наши дни)",
+   "zh": "当代（1950 年至今）",
+   "ja": "現代（1950年 – 現在）",
+   "hi": "समकालीन (1950 – आज तक)",
+   "ar": "العصر المعاصر (1950 – اليوم)"
   },
   "rel.expresses": {
    "en": "relation: expresses",
    "es": "relación: la expresa",
    "fr": "relation : l’exprime",
-   "zh": "关系：直接表达"
+   "de": "Beziehung: drückt sie aus",
+   "pt": "relação: expressa",
+   "ru": "связь: выражает",
+   "zh": "关系：直接表达",
+   "ja": "関係：表現している",
+   "hi": "संबंध: व्यक्त करता है",
+   "ar": "العلاقة: يعبّر عنها"
   },
   "rel.similar": {
    "en": "relation: similar",
    "es": "relación: similar",
    "fr": "relation : proche",
-   "zh": "关系：相近"
+   "de": "Beziehung: ähnlich",
+   "pt": "relação: semelhante",
+   "ru": "связь: сходная",
+   "zh": "关系：相近",
+   "ja": "関係：類似",
+   "hi": "संबंध: समान",
+   "ar": "العلاقة: مشابه"
   },
   "rel.partial": {
    "en": "relation: partial",
    "es": "relación: parcial",
    "fr": "relation : partielle",
-   "zh": "关系：部分相关"
+   "de": "Beziehung: teilweise",
+   "pt": "relação: parcial",
+   "ru": "связь: частичная",
+   "zh": "关系：部分相关",
+   "ja": "関係：部分的",
+   "hi": "संबंध: आंशिक",
+   "ar": "العلاقة: جزئي"
   },
   "rel.contrasts": {
    "en": "relation: contrasts",
    "es": "relación: contrasta",
    "fr": "relation : contraste",
-   "zh": "关系：形成对照"
+   "de": "Beziehung: Gegensatz",
+   "pt": "relação: contrasta",
+   "ru": "связь: контрастирует",
+   "zh": "关系：形成对照",
+   "ja": "関係：対照的",
+   "hi": "संबंध: विपरीत",
+   "ar": "العلاقة: يخالفها"
   },
   "src.link": {
    "en": "source",
    "es": "fuente",
    "fr": "source",
-   "zh": "出处"
+   "de": "Quelle",
+   "pt": "fonte",
+   "ru": "источник",
+   "zh": "出处",
+   "ja": "出典",
+   "hi": "स्रोत",
+   "ar": "المصدر"
   },
   "src.none": {
    "en": "no source yet",
    "es": "sin fuente aún",
    "fr": "pas encore de source",
-   "zh": "暂无出处"
+   "de": "noch keine Quelle",
+   "pt": "ainda sem fonte",
+   "ru": "источника пока нет",
+   "zh": "暂无出处",
+   "ja": "出典はまだありません",
+   "hi": "अभी कोई स्रोत नहीं",
+   "ar": "لا مصدر بعد"
   },
   "src.translation": {
    "en": "Translation: {t}",
    "es": "Traducción: {t}",
    "fr": "Traduction : {t}",
-   "zh": "译本：{t}"
+   "de": "Übersetzung: {t}",
+   "pt": "Tradução: {t}",
+   "ru": "Перевод: {t}",
+   "zh": "译本：{t}",
+   "ja": "翻訳：{t}",
+   "hi": "अनुवाद: {t}",
+   "ar": "الترجمة: {t}"
   },
   "echoes": {
    "en": "Echoes {e}",
    "es": "Eco de {e}",
    "fr": "Fait écho à {e}",
-   "zh": "呼应：{e}"
+   "de": "Anklang an {e}",
+   "pt": "Ecoa {e}",
+   "ru": "Перекликается с: {e}",
+   "zh": "呼应：{e}",
+   "ja": "{e}と響き合う",
+   "hi": "{e} की प्रतिध्वनि",
+   "ar": "صدى لـ{e}"
   },
   "q.english": {
    "en": "Verified English text",
    "es": "Texto inglés verificado",
    "fr": "Texte anglais vérifié",
-   "zh": "经核实的英文文本"
+   "de": "Geprüfter englischer Text",
+   "pt": "Texto inglês verificado",
+   "ru": "Проверенный английский текст",
+   "zh": "经核实的英文文本",
+   "ja": "検証済みの英語原文",
+   "hi": "सत्यापित अंग्रेज़ी पाठ",
+   "ar": "النص الإنجليزي الموثَّق"
   },
   "q.note": {
    "en": "Quotes are shown in their verified English wording. We do not translate them ourselves, so that no one’s words are changed.",
    "es": "Las citas aparecen en su texto inglés verificado. No las traducimos nosotros, para no cambiar las palabras de nadie.",
    "fr": "Les citations sont données dans leur texte anglais vérifié. Nous ne les traduisons pas nous-mêmes, pour ne changer les mots de personne.",
-   "zh": "引文均以经核实的英文文本呈现。我们不自行翻译引文，以免改动任何人的原话。"
+   "de": "Zitate erscheinen in ihrem geprüften englischen Wortlaut. Wir übersetzen sie nicht selbst, damit niemandem die Worte verändert werden.",
+   "pt": "As citações aparecem em seu texto inglês verificado. Não as traduzimos nós mesmos, para que as palavras de ninguém sejam alteradas.",
+   "ru": "Цитаты приводятся в проверенной английской редакции. Мы не переводим их сами, чтобы ничьи слова не были искажены.",
+   "zh": "引文均以经核实的英文文本呈现。我们不自行翻译引文，以免改动任何人的原话。",
+   "ja": "引用文は検証済みの英語の文言で掲載しています。誰の言葉も変えてしまわないよう、私たち自身では翻訳していません。",
+   "hi": "उद्धरण अपने सत्यापित अंग्रेज़ी पाठ में दिखाए जाते हैं। हम उनका अनुवाद स्वयं नहीं करते, ताकि किसी के शब्द न बदलें।",
+   "ar": "تُعرض الاقتباسات بنصّها الإنجليزي الموثَّق. لا نترجمها بأنفسنا، حتى لا يُغيَّر كلام أحد."
   },
   "q.note.bible": {
    "en": "For Bible verses we also show {version}, a published public-domain translation.",
    "es": "En los versículos bíblicos mostramos también la {version}, una traducción publicada de dominio público.",
    "fr": "Pour les versets bibliques, nous donnons aussi la {version}, une traduction publiée du domaine public.",
-   "zh": "圣经经文另附{version}，这是已出版的公有领域译本。"
+   "de": "Bei Bibelversen zeigen wir zusätzlich {version}, eine veröffentlichte, gemeinfreie Übersetzung.",
+   "pt": "Nos versículos bíblicos mostramos também a {version}, uma tradução publicada de domínio público.",
+   "ru": "Для библейских стихов мы также приводим {version} — опубликованный перевод, находящийся в общественном достоянии.",
+   "zh": "圣经经文另附{version}，这是已出版的公有领域译本。",
+   "ja": "聖書の節については、パブリックドメインの既刊訳である{version}もあわせて掲載しています。",
+   "hi": "बाइबल के पदों के लिए हम {version} भी दिखाते हैं, जो एक प्रकाशित, सार्वजनिक डोमेन अनुवाद है।",
+   "ar": "في آيات الكتاب المقدس نعرض أيضًا {version}، وهي ترجمة منشورة في الملك العام."
   },
   "pd.whole": {
    "en": "whole verse",
    "es": "versículo completo",
    "fr": "verset entier",
-   "zh": "整节经文"
+   "de": "ganzer Vers",
+   "pt": "versículo inteiro",
+   "ru": "стих целиком",
+   "zh": "整节经文",
+   "ja": "節全体",
+   "hi": "पूरा पद",
+   "ar": "الآية كاملة"
   },
   "label.maxim": {
    "en": "Maxim",
    "es": "Máxima",
    "fr": "Maxime",
-   "zh": "准则"
+   "de": "Maxime",
+   "pt": "Máxima",
+   "ru": "Максима",
+   "zh": "准则",
+   "ja": "格言",
+   "hi": "सूक्ति",
+   "ar": "الحكمة"
   },
   "label.themes": {
    "en": "Themes:",
    "es": "Temas:",
    "fr": "Thèmes :",
-   "zh": "主题："
+   "de": "Themen:",
+   "pt": "Temas:",
+   "ru": "Темы:",
+   "zh": "主题：",
+   "ja": "テーマ：",
+   "hi": "विषय:",
+   "ar": "الموضوعات:"
   },
   "share.label": {
    "en": "Share",
    "es": "Compartir",
    "fr": "Partager",
-   "zh": "分享"
+   "de": "Teilen",
+   "pt": "Compartilhar",
+   "ru": "Поделиться",
+   "zh": "分享",
+   "ja": "共有",
+   "hi": "साझा करें",
+   "ar": "مشاركة"
   },
   "share.aria": {
    "en": "Share this maxim",
    "es": "Compartir esta máxima",
    "fr": "Partager cette maxime",
-   "zh": "分享这条准则"
+   "de": "Diese Maxime teilen",
+   "pt": "Compartilhar esta máxima",
+   "ru": "Поделиться этой максимой",
+   "zh": "分享这条准则",
+   "ja": "この格言を共有する",
+   "hi": "यह सूक्ति साझा करें",
+   "ar": "شارك هذه الحكمة"
   },
   "share.x": {
    "en": "Share on X (opens in a new tab)",
    "es": "Compartir en X (se abre en una pestaña nueva)",
    "fr": "Partager sur X (s’ouvre dans un nouvel onglet)",
-   "zh": "分享到 X（在新标签页打开）"
+   "de": "Auf X teilen (öffnet in einem neuen Tab)",
+   "pt": "Compartilhar no X (abre em nova aba)",
+   "ru": "Поделиться в X (откроется в новой вкладке)",
+   "zh": "分享到 X（在新标签页打开）",
+   "ja": "Xで共有（新しいタブで開きます）",
+   "hi": "X पर साझा करें (नए टैब में खुलता है)",
+   "ar": "شارك على X (يُفتح في علامة تبويب جديدة)"
   },
   "share.li": {
    "en": "Share on LinkedIn (opens in a new tab)",
    "es": "Compartir en LinkedIn (se abre en una pestaña nueva)",
    "fr": "Partager sur LinkedIn (s’ouvre dans un nouvel onglet)",
-   "zh": "分享到 LinkedIn（在新标签页打开）"
+   "de": "Auf LinkedIn teilen (öffnet in einem neuen Tab)",
+   "pt": "Compartilhar no LinkedIn (abre em nova aba)",
+   "ru": "Поделиться в LinkedIn (откроется в новой вкладке)",
+   "zh": "分享到 LinkedIn（在新标签页打开）",
+   "ja": "LinkedInで共有（新しいタブで開きます）",
+   "hi": "LinkedIn पर साझा करें (नए टैब में खुलता है)",
+   "ar": "شارك على LinkedIn (يُفتح في علامة تبويب جديدة)"
   },
   "share.link": {
    "en": "Link",
    "es": "Enlace",
    "fr": "Lien",
-   "zh": "链接"
+   "de": "Link",
+   "pt": "Link",
+   "ru": "Ссылка",
+   "zh": "链接",
+   "ja": "リンク",
+   "hi": "लिंक",
+   "ar": "رابط"
   },
   "share.link.aria": {
    "en": "Link to this maxim",
    "es": "Enlace a esta máxima",
    "fr": "Lien vers cette maxime",
-   "zh": "这条准则的链接"
+   "de": "Link zu dieser Maxime",
+   "pt": "Link para esta máxima",
+   "ru": "Ссылка на эту максиму",
+   "zh": "这条准则的链接",
+   "ja": "この格言へのリンク",
+   "hi": "इस सूक्ति का लिंक",
+   "ar": "رابط هذه الحكمة"
   },
   "share.copy": {
    "en": "Copy link",
    "es": "Copiar enlace",
    "fr": "Copier le lien",
-   "zh": "复制链接"
+   "de": "Link kopieren",
+   "pt": "Copiar link",
+   "ru": "Копировать ссылку",
+   "zh": "复制链接",
+   "ja": "リンクをコピー",
+   "hi": "लिंक कॉपी करें",
+   "ar": "انسخ الرابط"
   },
   "share.copy.aria": {
    "en": "Copy link to this maxim",
    "es": "Copiar el enlace a esta máxima",
    "fr": "Copier le lien vers cette maxime",
-   "zh": "复制这条准则的链接"
+   "de": "Link zu dieser Maxime kopieren",
+   "pt": "Copiar o link desta máxima",
+   "ru": "Копировать ссылку на эту максиму",
+   "zh": "复制这条准则的链接",
+   "ja": "この格言へのリンクをコピー",
+   "hi": "इस सूक्ति का लिंक कॉपी करें",
+   "ar": "انسخ رابط هذه الحكمة"
   },
   "share.copied": {
    "en": "Copied",
    "es": "Copiado",
    "fr": "Copié",
-   "zh": "已复制"
+   "de": "Kopiert",
+   "pt": "Copiado",
+   "ru": "Скопировано",
+   "zh": "已复制",
+   "ja": "コピーしました",
+   "hi": "कॉपी हो गया",
+   "ar": "نُسخ"
   },
   "hold": {
    "en": "On hold for The 42:",
    "es": "En espera para Las 42:",
    "fr": "En attente pour Les 42 :",
-   "zh": "暂不列入 42 条准则："
+   "de": "Zurückgestellt für Die 42:",
+   "pt": "Em espera para As 42:",
+   "ru": "Кандидат в Главные 42:",
+   "zh": "暂不列入 42 条准则：",
+   "ja": "The 42への掲載を保留中：",
+   "hi": "शीर्ष 42 के लिए प्रतीक्षा में:",
+   "ar": "معلّقة في انتظار دخول الـ42:"
   },
   "story.h": {
    "en": "Story",
    "es": "Historia",
    "fr": "Histoire",
-   "zh": "故事"
+   "de": "Geschichte",
+   "pt": "História",
+   "ru": "История",
+   "zh": "故事",
+   "ja": "物語",
+   "hi": "कथा",
+   "ar": "القصة"
   },
   "story.more": {
    "en": "Read the full story",
    "es": "Leer la historia completa",
    "fr": "Lire l’histoire en entier",
-   "zh": "阅读完整故事"
+   "de": "Die ganze Geschichte lesen",
+   "pt": "Ler a história completa",
+   "ru": "Читать историю полностью",
+   "zh": "阅读完整故事",
+   "ja": "物語の全文を読む",
+   "hi": "पूरी कथा पढ़ें",
+   "ar": "اقرأ القصة كاملة"
   },
   "story.en": {
    "en": "This maxim’s story is so far only in English: <a href=\"{url}\">read it on the English page</a>.",
    "es": "Por ahora, la historia de esta máxima solo está en inglés: <a href=\"{url}\">léela en la página en inglés</a>.",
    "fr": "Pour l’instant, l’histoire de cette maxime n’existe qu’en anglais : <a href=\"{url}\">la lire sur la page en anglais</a>.",
-   "zh": "这条准则的故事目前只有英文版：<a href=\"{url}\">在英文页面阅读</a>。"
+   "de": "Die Geschichte dieser Maxime gibt es bisher nur auf Englisch: <a href=\"{url}\">lies sie auf der englischen Seite</a>.",
+   "pt": "Por enquanto, a história desta máxima existe apenas em inglês: <a href=\"{url}\">leia-a na página em inglês</a>.",
+   "ru": "История этой максимы пока есть только на английском: <a href=\"{url}\">прочитать её на английской странице</a>.",
+   "zh": "这条准则的故事目前只有英文版：<a href=\"{url}\">在英文页面阅读</a>。",
+   "ja": "この格言の物語は、今のところ英語版のみです。<a href=\"{url}\">英語版のページで読む</a>。",
+   "hi": "इस सूक्ति की कथा अभी केवल अंग्रेज़ी में है: <a href=\"{url}\">इसे अंग्रेज़ी पृष्ठ पर पढ़ें</a>।",
+   "ar": "قصة هذه الحكمة متاحة حتى الآن بالإنجليزية فقط: <a href=\"{url}\">اقرأها في الصفحة الإنجليزية</a>."
   },
   "related.h": {
    "en": "Other voices",
    "es": "Otras voces",
    "fr": "Autres voix",
-   "zh": "其他声音"
+   "de": "Weitere Stimmen",
+   "pt": "Outras vozes",
+   "ru": "Другие голоса",
+   "zh": "其他声音",
+   "ja": "ほかの声",
+   "hi": "अन्य स्वर",
+   "ar": "أصوات أخرى"
   },
   "fold": {
    "en": "More from {t} ({n})",
    "es": "Más de {t} ({n})",
    "fr": "Autres citations : {t} ({n})",
-   "zh": "{t}的更多引文（{n}）"
+   "de": "Mehr von {t} ({n})",
+   "pt": "Mais de {t} ({n})",
+   "ru": "Ещё: {t} ({n})",
+   "zh": "{t}的更多引文（{n}）",
+   "ja": "{t}をもっと見る（{n}）",
+   "hi": "{t} से और ({n})",
+   "ar": "المزيد من {t} ({n})"
   },
   "score.h": {
    "en": "Score",
    "es": "Puntuación",
    "fr": "Score",
-   "zh": "评分"
+   "de": "Bewertung",
+   "pt": "Pontuação",
+   "ru": "Оценка",
+   "zh": "评分",
+   "ja": "得点",
+   "hi": "अंक",
+   "ar": "الدرجة"
   },
   "mr": {
    "en": "Moral Rank",
    "es": "Rango moral",
    "fr": "Rang moral",
-   "zh": "道德排名"
+   "de": "Moralischer Rang",
+   "pt": "Posição moral",
+   "ru": "Моральный ранг",
+   "zh": "道德排名",
+   "ja": "道徳ランク",
+   "hi": "नैतिक रैंक",
+   "ar": "الرتبة الأخلاقية"
   },
   "score.line": {
    "en": "Moral Rank <strong>{mr}</strong> · Evidence E = {e}",
    "es": "Rango moral <strong>{mr}</strong> · Evidencia E = {e}",
    "fr": "Rang moral <strong>{mr}</strong> · Indice de preuve E = {e}",
-   "zh": "道德排名 <strong>{mr}</strong> · 证据分 E = {e}"
+   "de": "Moralischer Rang <strong>{mr}</strong> · Evidenz E = {e}",
+   "pt": "Posição moral <strong>{mr}</strong> · Evidência E = {e}",
+   "ru": "Моральный ранг <strong>{mr}</strong> · Доказательность E = {e}",
+   "zh": "道德排名 <strong>{mr}</strong> · 证据分 E = {e}",
+   "ja": "道徳ランク <strong>{mr}</strong> · 証拠 E = {e}",
+   "hi": "नैतिक रैंक <strong>{mr}</strong> · साक्ष्य E = {e}",
+   "ar": "الرتبة الأخلاقية <strong>{mr}</strong> · الأدلة E = {e}"
   },
   "howto": {
    "en": "How this is scored",
    "es": "Cómo se puntúa",
    "fr": "Comment ce score est calculé",
-   "zh": "评分方法"
+   "de": "Wie bewertet wird",
+   "pt": "Como é feita a pontuação",
+   "ru": "Как считается оценка",
+   "zh": "评分方法",
+   "ja": "得点の付け方",
+   "hi": "अंक कैसे दिए जाते हैं",
+   "ar": "كيف تُحسب الدرجة"
   },
   "formal.link": {
    "en": "Formalized in Lean",
    "es": "Formalizada en Lean",
    "fr": "Formalisée en Lean",
-   "zh": "已用 Lean 形式化"
+   "de": "In Lean formalisiert",
+   "pt": "Formalizada em Lean",
+   "ru": "Формализовано в Lean",
+   "zh": "已用 Lean 形式化",
+   "ja": "Leanで形式化",
+   "hi": "Lean में औपचारिक रूप दिया गया",
+   "ar": "صياغة صورية في Lean"
   },
   "deeper.en": {
    "en": "Books and links to go deeper are on the <a href=\"{url}\">English page</a>.",
    "es": "Los libros y enlaces para profundizar están en la <a href=\"{url}\">página en inglés</a>.",
    "fr": "Les livres et liens pour aller plus loin sont sur la <a href=\"{url}\">page en anglais</a>.",
-   "zh": "延伸阅读的书目和链接见<a href=\"{url}\">英文页面</a>。"
+   "de": "Bücher und Links zum Weiterlesen findest du auf der <a href=\"{url}\">englischen Seite</a>.",
+   "pt": "Livros e links para se aprofundar estão na <a href=\"{url}\">página em inglês</a>.",
+   "ru": "Книги и ссылки для углублённого изучения — на <a href=\"{url}\">английской странице</a>.",
+   "zh": "延伸阅读的书目和链接见<a href=\"{url}\">英文页面</a>。",
+   "ja": "さらに深く知るための本やリンクは<a href=\"{url}\">英語版のページ</a>にあります。",
+   "hi": "गहराई से जानने के लिए पुस्तकें और लिंक <a href=\"{url}\">अंग्रेज़ी पृष्ठ</a> पर हैं।",
+   "ar": "الكتب والروابط للتعمّق موجودة في <a href=\"{url}\">الصفحة الإنجليزية</a>."
   },
   "maxim.title": {
    "en": "{m} — what {n} traditions say",
    "es": "{m}: lo que dicen {n} tradiciones",
    "fr": "{m} : ce qu’en disent {n} traditions",
-   "zh": "{m}——{n} 种传统怎么说"
+   "de": "{m} – was {n} Traditionen sagen",
+   "pt": "{m}: o que dizem {n} tradições",
+   "ru": "{m} — что говорят традиции ({n})",
+   "zh": "{m}——{n} 种传统怎么说",
+   "ja": "{m} — {n}の伝統が語ること",
+   "hi": "{m} — {n} परंपराएँ क्या कहती हैं",
+   "ar": "{m} — أقوال {n} من التقاليد"
   },
   "maxim.title1": {
    "en": "{m} — quotes and sources",
    "es": "{m}: citas y fuentes",
    "fr": "{m} : citations et sources",
-   "zh": "{m}——引文与出处"
+   "de": "{m} – Zitate und Quellen",
+   "pt": "{m}: citações e fontes",
+   "ru": "{m} — цитаты и источники",
+   "zh": "{m}——引文与出处",
+   "ja": "{m} — 引用と出典",
+   "hi": "{m} — उद्धरण और स्रोत",
+   "ar": "{m} — اقتباسات ومصادر"
   },
   "home.title": {
    "en": "42 Maxims — rules for life, with sources",
    "es": "42 Maxims: reglas para la vida, con sus fuentes",
    "fr": "42 Maxims : des règles de vie, avec leurs sources",
-   "zh": "42 Maxims：人生准则及其出处"
+   "de": "42 Maxims – Lebensregeln, mit Quellen",
+   "pt": "42 Maxims: regras para a vida, com fontes",
+   "ru": "42 Maxims — правила жизни с источниками",
+   "zh": "42 Maxims：人生准则及其出处",
+   "ja": "42 Maxims — 出典つきの人生の規則",
+   "hi": "42 Maxims — जीवन के नियम, स्रोतों सहित",
+   "ar": "42 Maxims — قواعد للحياة، بمصادرها"
   },
   "home.desc": {
    "en": "Some ideas keep turning up in different centuries and languages. 42 Maxims ranks them by how widely and independently humanity arrived at them, with sources.",
    "es": "Algunas ideas reaparecen en siglos y lenguas distintos. 42 Maxims las ordena según cuán amplia e independientemente llegó a ellas la humanidad, con fuentes.",
    "fr": "Certaines idées reviennent à travers les siècles et les langues. 42 Maxims les classe selon l’ampleur et l’indépendance avec lesquelles l’humanité y est parvenue.",
-   "zh": "有些观念在不同的世纪、不同的语言中反复出现。42 Maxims 按人类在多大范围内、多么独立地得出这些观念来为它们排序，并附上出处。"
+   "de": "Manche Gedanken tauchen in verschiedenen Jahrhunderten und Sprachen immer wieder auf. 42 Maxims ordnet sie danach, wie weit verbreitet und unabhängig voneinander die Menschheit zu ihnen gelangt ist, mit Quellen.",
+   "pt": "Algumas ideias reaparecem em séculos e línguas diferentes. O 42 Maxims as classifica pela amplitude e independência com que a humanidade chegou a elas, com fontes.",
+   "ru": "Некоторые идеи снова и снова возникают в разные века и на разных языках. 42 Maxims ранжирует их по тому, насколько широко и независимо к ним приходило человечество, с указанием источников.",
+   "zh": "有些观念在不同的世纪、不同的语言中反复出现。42 Maxims 按人类在多大范围内、多么独立地得出这些观念来为它们排序，并附上出处。",
+   "ja": "異なる時代や言語で繰り返し現れる考えがあります。42 Maximsは、人類がどれほど広く、互いに独立してそこへ至ったかによって、それらを出典つきで順位づけしています。",
+   "hi": "कुछ विचार अलग-अलग सदियों और भाषाओं में बार-बार सामने आते हैं। 42 Maxims उन्हें इस आधार पर क्रम देता है कि मानवता कितने व्यापक और स्वतंत्र रूप से उन तक पहुँची, स्रोतों सहित।",
+   "ar": "بعض الأفكار تعود إلى الظهور في قرون ولغات مختلفة. يرتّبها موقع 42 Maxims بحسب مدى اتساع وصول البشرية إليها واستقلالها في ذلك، مع ذكر المصادر."
   },
   "home.lede": {
    "en": "Some ideas keep turning up, in different centuries and different languages, from people who never met. This is a slow, careful collection of them: each maxim with its sources, ranked by how widely and independently humanity has arrived at it.",
    "es": "Algunas ideas reaparecen una y otra vez, en siglos y lenguas distintos, en boca de personas que nunca se conocieron. Esta es una colección lenta y cuidadosa de esas ideas: cada máxima con sus fuentes, ordenada según cuán amplia e independientemente ha llegado a ella la humanidad.",
    "fr": "Certaines idées reviennent sans cesse, à des siècles et dans des langues différents, chez des gens qui ne se sont jamais rencontrés. Voici un recueil patient et soigneux de ces idées : chaque maxime avec ses sources, classée selon l’ampleur et l’indépendance avec lesquelles l’humanité y est parvenue.",
-   "zh": "有些观念不断出现在不同的世纪、不同的语言里，出自素未谋面的人之口。这里慢慢地、细心地把它们收集起来：每条准则都附有出处，并按人类在多大范围内、多么独立地得出它来排序。"
+   "de": "Manche Gedanken tauchen immer wieder auf, in verschiedenen Jahrhunderten und Sprachen, bei Menschen, die einander nie begegnet sind. Dies ist eine langsame, sorgfältige Sammlung solcher Gedanken: jede Maxime mit ihren Quellen, geordnet danach, wie weit verbreitet und unabhängig voneinander die Menschheit zu ihr gelangt ist.",
+   "pt": "Algumas ideias reaparecem sempre, em séculos e línguas diferentes, vindas de pessoas que nunca se conheceram. Esta é uma coleção lenta e cuidadosa dessas ideias: cada máxima com suas fontes, classificada pela amplitude e independência com que a humanidade chegou a ela.",
+   "ru": "Некоторые идеи возникают снова и снова, в разные века и на разных языках, у людей, которые никогда не встречались. Это неспешное и тщательное собрание таких идей: каждая максима — со своими источниками и местом в рейтинге, которое зависит от того, насколько широко и независимо человечество к ней пришло.",
+   "zh": "有些观念不断出现在不同的世纪、不同的语言里，出自素未谋面的人之口。这里慢慢地、细心地把它们收集起来：每条准则都附有出处，并按人类在多大范围内、多么独立地得出它来排序。",
+   "ja": "異なる時代、異なる言語で、互いに出会うことのなかった人々のあいだから、繰り返し現れる考えがあります。ここは、そうした考えをゆっくりと丁寧に集めたコレクションです。それぞれの格言を出典とともに示し、人類がどれほど広く、互いに独立してそこへ至ったかによって順位づけています。",
+   "hi": "कुछ विचार बार-बार सामने आते हैं, अलग-अलग सदियों और अलग-अलग भाषाओं में, ऐसे लोगों से जो कभी एक-दूसरे से नहीं मिले। यह उन्हीं विचारों का धीमा, सावधान संग्रह है: हर सूक्ति अपने स्रोतों के साथ, इस आधार पर क्रमबद्ध कि मानवता कितने व्यापक और स्वतंत्र रूप से उस तक पहुँची है।",
+   "ar": "بعض الأفكار تعود إلى الظهور مرة بعد مرة، في قرون مختلفة ولغات مختلفة، على ألسنة أناس لم يلتقوا قط. هذه مجموعة متأنّية ودقيقة منها: كل حكمة مع مصادرها، مرتّبةً بحسب مدى اتساع وصول البشرية إليها واستقلالها في ذلك."
   },
   "home.h1": {
    "en": "The 42",
    "es": "Las 42",
    "fr": "Les 42",
-   "zh": "42 条准则"
+   "de": "Die 42",
+   "pt": "As 42",
+   "ru": "Главные 42",
+   "zh": "42 条准则",
+   "ja": "The 42",
+   "hi": "शीर्ष 42",
+   "ar": "الـ42"
   },
   "home.sub": {
    "en": "The 42 highest-ranked maxims",
    "es": "Las 42 máximas mejor clasificadas",
    "fr": "Les 42 maximes les mieux classées",
-   "zh": "排名最高的 42 条准则"
+   "de": "Die 42 am höchsten eingestuften Maximen",
+   "pt": "As 42 máximas mais bem classificadas",
+   "ru": "42 максимы с самым высоким рангом",
+   "zh": "排名最高的 42 条准则",
+   "ja": "上位42の格言",
+   "hi": "सबसे ऊँचे क्रम वाली 42 सूक्तियाँ",
+   "ar": "الحِكم الـ42 الأعلى ترتيبًا"
   },
   "home.note": {
    "en": "Of the maxims collected so far, {q} are shared by at least two independent traditions. The {m} highest-ranked of those are listed here; the other {r} appear under Emerging, along with ideas still waiting for a second tradition. The ranking will evolve as new sources are added.",
    "es": "De las máximas reunidas hasta ahora, {q} las comparten al menos dos tradiciones independientes. Aquí aparecen las {m} mejor clasificadas; las otras {r} figuran en Emergentes, junto con ideas que aún esperan una segunda tradición. La clasificación irá cambiando a medida que se añadan fuentes.",
    "fr": "Parmi les maximes recueillies jusqu’ici, {q} sont partagées par au moins deux traditions indépendantes. Les {m} mieux classées figurent ici ; les {r} autres apparaissent dans Émergentes, avec les idées qui attendent encore une deuxième tradition. Le classement évoluera à mesure que de nouvelles sources seront ajoutées.",
-   "zh": "目前收集的准则中，有 {q} 条至少得到两个独立传统的共同支持。这里列出其中排名最高的 {m} 条；其余 {r} 条与尚待第二个传统支持的观念一起列在“候选准则”中。随着新出处的加入，排名会不断变化。"
+   "de": "Von den bisher gesammelten Maximen werden {q} von mindestens zwei unabhängigen Traditionen geteilt. Die {m} am höchsten eingestuften davon stehen hier; die übrigen {r} erscheinen unter Im Kommen, zusammen mit Gedanken, die noch auf eine zweite Tradition warten. Die Rangfolge wird sich ändern, sobald neue Quellen hinzukommen.",
+   "pt": "Das máximas reunidas até agora, {q} são compartilhadas por pelo menos duas tradições independentes. As {m} mais bem classificadas aparecem aqui; as outras {r} estão em Emergentes, junto com ideias que ainda aguardam uma segunda tradição. A classificação vai mudar à medida que novas fontes forem acrescentadas.",
+   "ru": "Из уже собранных максим как минимум две независимые традиции разделяют {q}. Здесь приведены {m} из них с самым высоким рангом; остальные ({r}) представлены в разделе На подходе вместе с идеями, которые ещё ждут второй традиции. Рейтинг будет меняться по мере добавления новых источников.",
+   "zh": "目前收集的准则中，有 {q} 条至少得到两个独立传统的共同支持。这里列出其中排名最高的 {m} 条；其余 {r} 条与尚待第二个传统支持的观念一起列在“候选准则”中。随着新出处的加入，排名会不断变化。",
+   "ja": "これまでに集めた格言のうち、{q}件は少なくとも二つの独立した伝統に共通しています。ここにはそのうち上位{m}件を掲載しています。残りの{r}件は、二つ目の伝統の裏づけを待っている考えとともに、注目の格言の欄に掲載しています。順位は新しい出典が加わるにつれて変わっていきます。",
+   "hi": "अब तक संकलित सूक्तियों में से {q} कम से कम दो स्वतंत्र परंपराओं में समान रूप से मिलती हैं। उनमें से सबसे ऊँचे क्रम वाली {m} यहाँ दी गई हैं; शेष {r} उभरती सूक्तियों में दिखाई देती हैं, उन विचारों के साथ जो अभी किसी दूसरी परंपरा की प्रतीक्षा में हैं। नए स्रोत जुड़ने के साथ यह क्रम बदलता रहेगा।",
+   "ar": "من بين الحِكم التي جُمعت حتى الآن، يتشارك تقليدان مستقلان على الأقل في عدد منها يبلغ {q}. تُعرض هنا أعلاها ترتيبًا، وعددها {m}؛ أما البقية، وعددها {r}، فتظهر في قسم الحِكم الناشئة، إلى جانب أفكار ما زالت تنتظر تقليدًا ثانيًا. سيتغيّر الترتيب مع إضافة مصادر جديدة."
   },
   "th.n": {
    "en": "#",
    "es": "#",
    "fr": "#",
-   "zh": "#"
+   "de": "#",
+   "pt": "#",
+   "ru": "№",
+   "zh": "#",
+   "ja": "#",
+   "hi": "#",
+   "ar": "#"
   },
   "th.maxim": {
    "en": "Maxim",
    "es": "Máxima",
    "fr": "Maxime",
-   "zh": "准则"
+   "de": "Maxime",
+   "pt": "Máxima",
+   "ru": "Максима",
+   "zh": "准则",
+   "ja": "格言",
+   "hi": "सूक्ति",
+   "ar": "الحكمة"
   },
   "emerging.h": {
    "en": "Emerging",
    "es": "Emergentes",
    "fr": "Émergentes",
-   "zh": "候选准则"
+   "de": "Im Kommen",
+   "pt": "Emergentes",
+   "ru": "На подходе",
+   "zh": "候选准则",
+   "ja": "注目の格言",
+   "hi": "उभरती सूक्तियाँ",
+   "ar": "الحِكم الناشئة"
   },
   "emerging.p": {
    "en": "Maxims just outside The 42. Some rank just below the top; others are waiting for stronger backing from a second tradition. Each is marked with its reason, and any of them can join as new sources are found.",
    "es": "Máximas que se quedan justo fuera de Las 42. Algunas están justo por debajo de las primeras; otras esperan un respaldo más firme de una segunda tradición. Cada una indica su motivo, y cualquiera puede entrar cuando aparezcan nuevas fuentes.",
    "fr": "Des maximes juste en dehors des 42. Certaines se classent juste en dessous ; d’autres attendent un appui plus solide d’une deuxième tradition. Chacune indique sa raison, et toutes peuvent entrer à mesure que de nouvelles sources apparaissent.",
-   "zh": "刚好排在 42 条之外的准则。有些仅略低于前列；有些还在等待第二个传统更有力的支持。每条都标明了原因，随着新出处的发现，其中任何一条都可能入选。"
+   "de": "Maximen knapp außerhalb von Die 42. Manche liegen knapp unter der Spitze; andere warten auf stärkeren Rückhalt durch eine zweite Tradition. Bei jeder ist der Grund vermerkt, und jede kann aufrücken, sobald neue Quellen gefunden werden.",
+   "pt": "Máximas que ficam logo fora de As 42. Algumas estão logo abaixo das primeiras; outras aguardam um respaldo mais sólido de uma segunda tradição. Cada uma traz indicado o seu motivo, e qualquer uma pode entrar quando novas fontes forem encontradas.",
+   "ru": "Максимы, которым немного не хватило до Главных 42. Одни стоят в рейтинге сразу за лидерами, другие ждут более веской поддержки от второй традиции. У каждой указана причина, и любая из них может войти в список, когда найдутся новые источники.",
+   "zh": "刚好排在 42 条之外的准则。有些仅略低于前列；有些还在等待第二个传统更有力的支持。每条都标明了原因，随着新出处的发现，其中任何一条都可能入选。",
+   "ja": "The 42にあと一歩で入らない格言です。上位のすぐ下に位置するものもあれば、二つ目の伝統からのより確かな裏づけを待っているものもあります。それぞれに理由を記しており、新しい出典が見つかればどれもThe 42に加わる可能性があります。",
+   "hi": "वे सूक्तियाँ जो शीर्ष 42 से ठीक बाहर हैं। कुछ का क्रम शीर्ष से ठीक नीचे है; कुछ किसी दूसरी परंपरा से अधिक ठोस समर्थन की प्रतीक्षा में हैं। हर एक के साथ उसका कारण दिया गया है, और नए स्रोत मिलने पर इनमें से कोई भी शामिल हो सकती है।",
+   "ar": "حِكم تقف خارج الـ42 مباشرة. بعضها يأتي ترتيبه دون القمة بقليل، وبعضها ينتظر سندًا أقوى من تقليد ثانٍ. لكل منها سببه المذكور، وأيٌّ منها قد ينضم إليها كلما عُثر على مصادر جديدة."
   },
   "reason.hold": {
    "en": "awaiting a stronger second source",
    "es": "a la espera de una segunda fuente más sólida",
    "fr": "en attente d’une deuxième source plus solide",
-   "zh": "等待更有力的第二出处"
+   "de": "wartet auf eine stärkere zweite Quelle",
+   "pt": "aguardando uma segunda fonte mais sólida",
+   "ru": "ждёт более надёжного второго источника",
+   "zh": "等待更有力的第二出处",
+   "ja": "より確かな二つ目の出典を待っています",
+   "hi": "किसी अधिक ठोस दूसरे स्रोत की प्रतीक्षा में",
+   "ar": "في انتظار مصدر ثانٍ أقوى"
   },
   "reason.second": {
    "en": "awaiting a second tradition",
    "es": "a la espera de una segunda tradición",
    "fr": "en attente d’une deuxième tradition",
-   "zh": "等待第二个传统"
+   "de": "wartet auf eine zweite Tradition",
+   "pt": "à espera de uma segunda tradição",
+   "ru": "ждёт подтверждения из второй традиции",
+   "zh": "等待第二个传统",
+   "ja": "2つ目の伝統による裏づけを待っています",
+   "hi": "दूसरी परंपरा की प्रतीक्षा में",
+   "ar": "بانتظار تقليد ثانٍ"
   },
   "reason.below": {
    "en": "ranked just below the top {n}",
    "es": "justo por debajo de las {n} primeras",
    "fr": "juste après les {n} premières",
-   "zh": "紧随前 {n} 条之后"
+   "de": "knapp hinter den ersten {n} eingestuft",
+   "pt": "logo abaixo das {n} primeiras",
+   "ru": "сразу после первых {n}",
+   "zh": "紧随前 {n} 条之后",
+   "ja": "上位{n}位のすぐ下に位置します",
+   "hi": "शीर्ष {n} से ठीक नीचे",
+   "ar": "تأتي مباشرةً بعد أول {n}"
   },
   "n.quote": {
    "en": "{n} quote|{n} quotes",
    "es": "{n} cita|{n} citas",
    "fr": "{n} citation|{n} citations",
-   "zh": "{n} 条引文|{n} 条引文"
+   "de": "{n} Zitat|{n} Zitate",
+   "pt": "{n} citação|{n} citações",
+   "ru": "{n} цитата|цитат: {n}",
+   "zh": "{n} 条引文|{n} 条引文",
+   "ja": "{n}件の引用|{n}件の引用",
+   "hi": "{n} उद्धरण|{n} उद्धरण",
+   "ar": "{n} اقتباس|{n} من الاقتباسات"
   },
   "n.voice": {
    "en": "{n} voice|{n} voices",
    "es": "{n} voz|{n} voces",
    "fr": "{n} voix|{n} voix",
-   "zh": "{n} 位人物|{n} 位人物"
+   "de": "{n} Stimme|{n} Stimmen",
+   "pt": "{n} voz|{n} vozes",
+   "ru": "{n} голос|голосов: {n}",
+   "zh": "{n} 位人物|{n} 位人物",
+   "ja": "{n}人の語り手|{n}人の語り手",
+   "hi": "{n} वक्ता|{n} वक्ता",
+   "ar": "{n} صوت|{n} من الأصوات"
   },
   "n.tradition": {
    "en": "{n} tradition|{n} traditions",
    "es": "{n} tradición|{n} tradiciones",
    "fr": "{n} tradition|{n} traditions",
-   "zh": "{n} 个传统|{n} 个传统"
+   "de": "{n} Tradition|{n} Traditionen",
+   "pt": "{n} tradição|{n} tradições",
+   "ru": "{n} традиция|традиций: {n}",
+   "zh": "{n} 个传统|{n} 个传统",
+   "ja": "{n}の伝統|{n}の伝統",
+   "hi": "{n} परंपरा|{n} परंपराएँ",
+   "ar": "{n} تقليد|{n} من التقاليد"
   },
   "n.period": {
    "en": "{n} period|{n} periods",
    "es": "{n} período|{n} períodos",
    "fr": "{n} période|{n} périodes",
-   "zh": "{n} 个时期|{n} 个时期"
+   "de": "{n} Epoche|{n} Epochen",
+   "pt": "{n} período|{n} períodos",
+   "ru": "{n} период|периодов: {n}",
+   "zh": "{n} 个时期|{n} 个时期",
+   "ja": "{n}の時代|{n}の時代",
+   "hi": "{n} काल|{n} काल",
+   "ar": "{n} حقبة|{n} من الحقب"
   },
   "n.maxim": {
    "en": "{n} maxim|{n} maxims",
    "es": "{n} máxima|{n} máximas",
    "fr": "{n} maxime|{n} maximes",
-   "zh": "{n} 条准则|{n} 条准则"
+   "de": "{n} Maxime|{n} Maximen",
+   "pt": "{n} máxima|{n} máximas",
+   "ru": "{n} максима|максим: {n}",
+   "zh": "{n} 条准则|{n} 条准则",
+   "ja": "{n}の格言|{n}の格言",
+   "hi": "{n} सूक्ति|{n} सूक्तियाँ",
+   "ar": "{n} حكمة|{n} من الحِكم"
   },
   "n.rule": {
    "en": "{n} rule|{n} rules",
    "es": "{n} regla|{n} reglas",
    "fr": "{n} règle|{n} règles",
-   "zh": "{n} 条准则|{n} 条准则"
+   "de": "{n} Regel|{n} Regeln",
+   "pt": "{n} regra|{n} regras",
+   "ru": "{n} правило|правил: {n}",
+   "zh": "{n} 条准则|{n} 条准则",
+   "ja": "{n}の人生訓|{n}の人生訓",
+   "hi": "{n} नियम|{n} नियम",
+   "ar": "{n} قاعدة|{n} من القواعد"
   },
   "and": {
    "en": "and",
    "es": "y",
    "fr": "et",
-   "zh": "和"
+   "de": "und",
+   "pt": "e",
+   "ru": "и",
+   "zh": "和",
+   "ja": "と",
+   "hi": "और",
+   "ar": "و"
   },
   "and.others": {
    "en": "and others",
    "es": "y otros",
    "fr": "et d’autres",
-   "zh": "等"
+   "de": "und andere",
+   "pt": "e outros",
+   "ru": "и другие",
+   "zh": "等",
+   "ja": "ほか",
+   "hi": "और अन्य",
+   "ar": "وغيرهم"
   },
   "themes.title": {
    "en": "Themes — 42 Maxims",
    "es": "Temas — 42 Maxims",
    "fr": "Thèmes — 42 Maxims",
-   "zh": "主题 — 42 Maxims"
+   "de": "Themen — 42 Maxims",
+   "pt": "Temas — 42 Maxims",
+   "ru": "Темы — 42 Maxims",
+   "zh": "主题 — 42 Maxims",
+   "ja": "テーマ — 42 Maxims",
+   "hi": "विषय — 42 Maxims",
+   "ar": "الموضوعات — 42 Maxims"
   },
   "themes.intro": {
    "en": "The maxims grouped by what they are about, for readers who arrive with a question rather than a quote. A maxim can sit in more than one theme.",
    "es": "Las máximas agrupadas por su tema, para quien llega con una pregunta y no con una cita. Una máxima puede estar en más de un tema.",
    "fr": "Les maximes regroupées par sujet, pour qui arrive avec une question plutôt qu’avec une citation. Une maxime peut figurer dans plusieurs thèmes.",
-   "zh": "按主题归类的准则，方便带着问题而不是带着某句引文前来的读者。一条准则可以同时属于多个主题。"
+   "de": "Die Maximen nach ihrem Gegenstand geordnet, für alle, die mit einer Frage statt mit einem Zitat kommen. Eine Maxime kann zu mehr als einem Thema gehören.",
+   "pt": "As máximas agrupadas pelo assunto, para quem chega com uma pergunta e não com uma citação. Uma máxima pode estar em mais de um tema.",
+   "ru": "Максимы, сгруппированные по темам, — для тех, кто приходит с вопросом, а не с цитатой. Одна максима может входить в несколько тем.",
+   "zh": "按主题归类的准则，方便带着问题而不是带着某句引文前来的读者。一条准则可以同时属于多个主题。",
+   "ja": "格言を内容ごとにまとめました。引用からではなく、問いを手にして訪れた方のためのページです。1つの格言が複数のテーマに入ることもあります。",
+   "hi": "सूक्तियाँ उनके विषय के अनुसार समूहों में, उन पाठकों के लिए जो किसी उद्धरण के बजाय कोई प्रश्न लेकर आते हैं। एक सूक्ति एक से अधिक विषयों में हो सकती है।",
+   "ar": "الحِكم مصنّفة بحسب موضوعها، للقرّاء الذين يأتون بسؤال لا باقتباس. وقد تندرج الحكمة الواحدة تحت أكثر من موضوع."
   },
   "theme.label": {
    "en": "Theme",
    "es": "Tema",
    "fr": "Thème",
-   "zh": "主题"
+   "de": "Thema",
+   "pt": "Tema",
+   "ru": "Тема",
+   "zh": "主题",
+   "ja": "テーマ",
+   "hi": "विषय",
+   "ar": "موضوع"
   },
   "theme.note": {
    "en": "{maxims} from {trads}, strongest-supported first. Each shows one quote; the maxim page has every source.",
    "es": "{maxims} de {trads}, primero las de mayor respaldo. Cada una muestra una cita; la página de la máxima tiene todas las fuentes.",
    "fr": "{maxims} issues de {trads}, les mieux étayées d’abord. Chacune montre une citation ; la page de la maxime donne toutes les sources.",
-   "zh": "{maxims}，来自 {trads}，支持最充分的排在前面。每条只展示一句引文；准则页面列出全部出处。"
+   "de": "{maxims} aus {trads}, die am besten gestützten zuerst. Zu jeder wird ein Zitat gezeigt; die Seite der Maxime enthält alle Quellen.",
+   "pt": "{maxims} de {trads}, primeiro as de maior respaldo. Cada uma mostra uma citação; a página da máxima traz todas as fontes.",
+   "ru": "{maxims}, {trads}; сначала идут максимы с самой сильной поддержкой. У каждой показана одна цитата, все источники есть на странице максимы.",
+   "zh": "{maxims}，来自 {trads}，支持最充分的排在前面。每条只展示一句引文；准则页面列出全部出处。",
+   "ja": "{trads}にわたる{maxims}を、裏づけの強い順に並べています。各格言には引用を1つ示しています。すべての出典は格言のページにあります。",
+   "hi": "{maxims}; स्रोत परंपराएँ: {trads}। सबसे मज़बूत समर्थन वाली पहले। हर सूक्ति के साथ एक उद्धरण है; सूक्ति के पृष्ठ पर सभी स्रोत हैं।",
+   "ar": "{maxims} تستند إلى {trads}، والأقوى سندًا أولًا. تعرض كل حكمة اقتباسًا واحدًا، وفي صفحة الحكمة جميع المصادر."
   },
   "theme.more": {
    "en": "Every quote for this maxim",
    "es": "Todas las citas de esta máxima",
    "fr": "Toutes les citations de cette maxime",
-   "zh": "这条准则的全部引文"
+   "de": "Alle Zitate zu dieser Maxime",
+   "pt": "Todas as citações desta máxima",
+   "ru": "Все цитаты к этой максиме",
+   "zh": "这条准则的全部引文",
+   "ja": "この格言のすべての引用",
+   "hi": "इस सूक्ति के सभी उद्धरण",
+   "ar": "كل الاقتباسات لهذه الحكمة"
   },
   "theme.others": {
    "en": "Other themes",
    "es": "Otros temas",
    "fr": "Autres thèmes",
-   "zh": "其他主题"
+   "de": "Weitere Themen",
+   "pt": "Outros temas",
+   "ru": "Другие темы",
+   "zh": "其他主题",
+   "ja": "ほかのテーマ",
+   "hi": "अन्य विषय",
+   "ar": "موضوعات أخرى"
   },
   "theme.title": {
    "en": "{t}: what {n} traditions say",
    "es": "{t}: lo que dicen {n} tradiciones",
    "fr": "{t} : ce qu’en disent {n} traditions",
-   "zh": "{t}：{n} 种传统怎么说"
+   "de": "{t}: was {n} Traditionen sagen",
+   "pt": "{t}: o que dizem {n} tradições",
+   "ru": "{t}: что говорят традиции ({n})",
+   "zh": "{t}：{n} 种传统怎么说",
+   "ja": "{t}：{n}の伝統が語ること",
+   "hi": "{t}: {n} परंपराएँ क्या कहती हैं",
+   "ar": "{t}: ماذا تقول {n} من التقاليد"
   },
   "theme.desc": {
    "en": "{t}: {rules} for life from {n} traditions, each with exact, sourced quotes.",
    "es": "{t}: {rules} para la vida de {n} tradiciones, cada una con citas exactas y sus fuentes.",
    "fr": "{t} : {rules} de vie issues de {n} traditions, chacune avec des citations exactes et sourcées.",
-   "zh": "{t}：来自 {n} 个传统的 {rules}人生准则，每条都附有准确且注明出处的引文。"
+   "de": "{t}: {rules} fürs Leben aus {n} Traditionen, jeweils mit genauen, belegten Zitaten.",
+   "pt": "{t}: {rules} para a vida vindas de {n} tradições, cada uma com citações exatas e suas fontes.",
+   "ru": "{t}: правила жизни из разных традиций ({rules}; традиций: {n}), к каждому даны точные цитаты с источниками.",
+   "zh": "{t}：来自 {n} 个传统的 {rules}人生准则，每条都附有准确且注明出处的引文。",
+   "ja": "{t}：{n}の伝統から集めた{rules}。いずれも出典を明記した正確な引用つきです。",
+   "hi": "{t}: {n} परंपराओं से जीवन के {rules}, हर एक के साथ सटीक, स्रोत-सहित उद्धरण।",
+   "ar": "{t}: {rules} للحياة مستقاة من {n} من التقاليد، لكلٍّ منها اقتباسات دقيقة موثّقة المصادر."
   },
   "trads.title": {
    "en": "Traditions — 42 Maxims",
    "es": "Tradiciones — 42 Maxims",
    "fr": "Les traditions — 42 Maxims",
-   "zh": "传统 — 42 Maxims"
+   "de": "Traditionen — 42 Maxims",
+   "pt": "Tradições — 42 Maxims",
+   "ru": "Традиции — 42 Maxims",
+   "zh": "传统 — 42 Maxims",
+   "ja": "伝統 — 42 Maxims",
+   "hi": "परंपराएँ — 42 Maxims",
+   "ar": "التقاليد — 42 Maxims"
   },
   "trads.intro": {
    "en": "Every tradition the quotes come from, with the maxims each one supports. Many rules for life turn up in several traditions that never met; that convergence is what Moral Rank measures.",
    "es": "Todas las tradiciones de las que proceden las citas, con las máximas que respalda cada una. Muchas reglas para la vida aparecen en varias tradiciones que nunca se conocieron; esa convergencia es lo que mide el Rango moral.",
    "fr": "Toutes les traditions dont viennent les citations, avec les maximes que chacune soutient. Bien des règles de vie apparaissent dans plusieurs traditions qui ne se sont jamais rencontrées ; c’est cette convergence que mesure le Rang moral.",
-   "zh": "引文所来自的全部传统，以及每个传统所支持的准则。许多人生准则出现在彼此从未接触的几个传统中；道德排名衡量的正是这种趋同。"
+   "de": "Alle Traditionen, aus denen die Zitate stammen, mit den Maximen, die jede von ihnen stützt. Viele Lebensregeln tauchen in mehreren Traditionen auf, die einander nie begegnet sind; diese Übereinstimmung misst der Moralische Rang.",
+   "pt": "Todas as tradições de onde vêm as citações, com as máximas que cada uma respalda. Muitas regras para a vida aparecem em várias tradições que nunca se encontraram; essa convergência é o que o Ranking moral mede.",
+   "ru": "Все традиции, из которых взяты цитаты, и максимы, которые поддерживает каждая из них. Многие правила жизни встречаются в нескольких традициях, никогда не соприкасавшихся друг с другом; именно это схождение и измеряет Моральный ранг.",
+   "zh": "引文所来自的全部传统，以及每个传统所支持的准则。许多人生准则出现在彼此从未接触的几个传统中；道德排名衡量的正是这种趋同。",
+   "ja": "引用の出どころとなっているすべての伝統と、それぞれが支持する格言の一覧です。人生訓の多くは、互いに出会うことのなかった複数の伝統に現れます。その一致こそ、モラルランクが測るものです。",
+   "hi": "वे सभी परंपराएँ जिनसे उद्धरण लिए गए हैं, और हर एक जिन सूक्तियों का समर्थन करती है। जीवन के कई नियम ऐसी अनेक परंपराओं में मिलते हैं जो कभी एक-दूसरे से मिलीं ही नहीं; नैतिक रैंक इसी अभिसरण को मापती है।",
+   "ar": "كل التقاليد التي جاءت منها الاقتباسات، مع الحِكم التي يدعمها كلٌّ منها. كثير من قواعد الحياة يظهر في تقاليد عدة لم يلتقِ بعضها ببعض قط؛ وهذا التلاقي هو ما تقيسه المرتبة الأخلاقية."
   },
   "trad.label": {
    "en": "Tradition",
    "es": "Tradición",
    "fr": "Tradition",
-   "zh": "传统"
+   "de": "Tradition",
+   "pt": "Tradição",
+   "ru": "Традиция",
+   "zh": "传统",
+   "ja": "伝統",
+   "hi": "परंपरा",
+   "ar": "تقليد"
   },
   "trad.lede": {
    "en": "Quotes from {name} appear under {maxims} on 42 Maxims: {quotes} from {voices}.",
    "es": "Las citas de la tradición «{name}» aparecen en {maxims} de 42 Maxims: {quotes} de {voices}.",
    "fr": "Les citations de la tradition « {name} » figurent sous {maxims} de 42 Maxims : {quotes} de {voices}.",
-   "zh": "42 Maxims 中有 {maxims}收录了来自“{name}”的引文：共 {quotes}，出自 {voices}。"
+   "de": "Zitate aus der Tradition {name} erscheinen bei 42 Maxims unter {maxims}: {quotes} von {voices}.",
+   "pt": "As citações de {name} aparecem em {maxims} do 42 Maxims: {quotes} de {voices}.",
+   "ru": "{name}: на 42 Maxims цитаты из этой традиции приводятся в максимах ({maxims}); в общей сложности {quotes}, {voices}.",
+   "zh": "42 Maxims 中有 {maxims}收录了来自“{name}”的引文：共 {quotes}，出自 {voices}。",
+   "ja": "42 Maximsでは、{name}からの引用が{maxims}に登場します。内訳は、{voices}による{quotes}です。",
+   "hi": "42 Maxims पर {name} के उद्धरण इतनी सूक्तियों के अंतर्गत आते हैं: {maxims}। इनमें कुल {quotes} हैं, और वक्ताओं की संख्या है: {voices}।",
+   "ar": "تظهر اقتباسات تقليد {name} تحت {maxims} في 42 Maxims: {quotes} عن {voices}."
   },
   "trad.derives": {
    "en": "For scoring, {name} is treated as having grown out of {parents}, so on a maxim that {parents} also supports it counts at half weight (see <a href=\"{method}\">Method</a>).",
    "es": "Para la puntuación, se considera que «{name}» surgió de {parents}, así que en una máxima que {parents} también respalda cuenta la mitad (véase <a href=\"{method}\">Método</a>).",
    "fr": "Pour le score, on considère que « {name} » est issu de {parents} ; sur une maxime que {parents} soutient aussi, il compte donc pour moitié (voir <a href=\"{method}\">Méthode</a>).",
-   "zh": "评分时，“{name}”被视为源自{parents}，因此在{parents}同样支持的准则上，它只按一半计分（见<a href=\"{method}\">方法</a>）。"
+   "de": "Für die Wertung gilt {parents} als Ursprung der Tradition {name}; bei einer Maxime, die auch {parents} stützt, zählt sie daher nur zur Hälfte (siehe <a href=\"{method}\">Methode</a>).",
+   "pt": "Para a pontuação, considera-se que {name} surgiu de {parents}; assim, numa máxima que {parents} também respalda, conta com metade do peso (veja <a href=\"{method}\">Método</a>).",
+   "ru": "При подсчёте считается, что традиция {name} выросла из более ранней ({parents}), поэтому в максиме, которую поддерживает также {parents}, она учитывается с половинным весом (см. <a href=\"{method}\">Метод</a>).",
+   "zh": "评分时，“{name}”被视为源自{parents}，因此在{parents}同样支持的准则上，它只按一半计分（见<a href=\"{method}\">方法</a>）。",
+   "ja": "スコア計算では、{name}は{parents}から派生したものとして扱います。そのため、{parents}も支持している格言では、重みが半分になります（<a href=\"{method}\">評価方法</a>を参照）。",
+   "hi": "स्कोर की गणना में {name} को {parents} से विकसित हुई परंपरा माना जाता है, इसलिए जिस सूक्ति को {parents} का भी समर्थन मिलता है, उस पर इसका भार आधा गिना जाता है (देखें <a href=\"{method}\">पद्धति</a>)।",
+   "ar": "لأغراض التقييم، يُعدّ تقليد {name} ناشئًا من {parents}، ولذلك يُحتسب بنصف الوزن في كل حكمة يدعمها {parents} أيضًا (انظر <a href=\"{method}\">المنهج</a>)."
   },
   "trad.note": {
    "en": "Each maxim shows this tradition’s strongest quote for it, strongest-supported maxims first. Moral Rank scores ideas, never traditions.",
    "es": "Cada máxima muestra la cita más sólida de esta tradición, con las máximas de mayor respaldo primero. El Rango moral puntúa ideas, nunca tradiciones.",
    "fr": "Chaque maxime montre la citation la plus solide de cette tradition, les maximes les mieux étayées d’abord. Le Rang moral note des idées, jamais des traditions.",
-   "zh": "每条准则展示该传统中最有力的一句引文，支持最充分的准则排在前面。道德排名只评价观念，从不评价传统。"
+   "de": "Zu jeder Maxime wird das stärkste Zitat dieser Tradition gezeigt, die am besten gestützten Maximen zuerst. Der Moralische Rang bewertet Ideen, niemals Traditionen.",
+   "pt": "Cada máxima mostra a citação mais forte desta tradição sobre ela, com as máximas de maior respaldo primeiro. O Ranking moral pontua ideias, nunca tradições.",
+   "ru": "Для каждой максимы показана самая сильная цитата этой традиции; сначала идут максимы с самой сильной поддержкой. Моральный ранг оценивает идеи, но никогда не традиции.",
+   "zh": "每条准则展示该传统中最有力的一句引文，支持最充分的准则排在前面。道德排名只评价观念，从不评价传统。",
+   "ja": "各格言には、この伝統の中で最も確かな引用を示し、裏づけの強い格言から順に並べています。モラルランクが評価するのは考えであり、伝統ではありません。",
+   "hi": "हर सूक्ति के साथ इस परंपरा का उसके लिए सबसे मज़बूत उद्धरण दिखाया गया है, और सबसे मज़बूत समर्थन वाली सूक्तियाँ पहले हैं। नैतिक रैंक विचारों को अंक देती है, परंपराओं को कभी नहीं।",
+   "ar": "تعرض كل حكمة أقوى اقتباس لهذا التقليد فيها، والحِكم الأقوى سندًا أولًا. المرتبة الأخلاقية تقيّم الأفكار، لا التقاليد أبدًا."
   },
   "trad.more": {
    "en": "This maxim across every tradition",
    "es": "Esta máxima en todas las tradiciones",
    "fr": "Cette maxime dans toutes les traditions",
-   "zh": "这条准则在各传统中的表述"
+   "de": "Diese Maxime in allen Traditionen",
+   "pt": "Esta máxima em todas as tradições",
+   "ru": "Эта максима во всех традициях",
+   "zh": "这条准则在各传统中的表述",
+   "ja": "すべての伝統に見るこの格言",
+   "hi": "सभी परंपराओं में यह सूक्ति",
+   "ar": "هذه الحكمة في جميع التقاليد"
   },
   "trad.more.n": {
    "en": " ({quotes} from {name})",
    "es": " ({quotes} de «{name}»)",
    "fr": " ({quotes} de « {name} »)",
-   "zh": "（其中 {quotes}来自“{name}”）"
+   "de": " ({quotes} aus der Tradition {name})",
+   "pt": " ({quotes} de {name})",
+   "ru": " ({name}: {quotes})",
+   "zh": "（其中 {quotes}来自“{name}”）",
+   "ja": "（{name}から{quotes}）",
+   "hi": " ({name} से {quotes})",
+   "ar": " ({quotes} من تقليد {name})"
   },
   "trad.all": {
    "en": "All traditions",
    "es": "Todas las tradiciones",
    "fr": "Toutes les traditions",
-   "zh": "全部传统"
+   "de": "Alle Traditionen",
+   "pt": "Todas as tradições",
+   "ru": "Все традиции",
+   "zh": "全部传统",
+   "ja": "すべての伝統",
+   "hi": "सभी परंपराएँ",
+   "ar": "جميع التقاليد"
   },
   "trad.title": {
    "en": "{name}: {rules} for life, with sources",
    "es": "{name}: {rules} para la vida, con fuentes",
    "fr": "{name} : {rules} de vie, avec leurs sources",
-   "zh": "{name}：{rules}人生准则及出处"
+   "de": "{name}: {rules} fürs Leben, mit Quellen",
+   "pt": "{name}: {rules} para a vida, com fontes",
+   "ru": "{name}: правила жизни ({rules}) с источниками",
+   "zh": "{name}：{rules}人生准则及出处",
+   "ja": "{name}：{rules}とその出典",
+   "hi": "{name}: जीवन के {rules}, स्रोतों सहित",
+   "ar": "{name}: {rules} للحياة، مع المصادر"
   },
   "trad.desc": {
    "en": "What {name} says on {rules} for life: {quotes}, each cited and labelled.",
    "es": "Lo que dice la tradición «{name}» sobre {rules} para la vida: {quotes}, cada una citada y etiquetada.",
    "fr": "Ce que dit la tradition « {name} » sur {rules} de vie : {quotes}, chacune citée et étiquetée.",
-   "zh": "“{name}”对 {rules}人生准则的论述：共 {quotes}，每条都注明出处并标注核实程度。"
+   "de": "Was die Tradition {name} zu {rules} fürs Leben sagt: {quotes}, jeweils belegt und gekennzeichnet.",
+   "pt": "O que {name} diz sobre {rules} para a vida: {quotes}, cada uma citada e classificada.",
+   "ru": "Что говорит традиция {name} о правилах жизни ({rules}): {quotes}, у каждой указан источник и стоит метка проверки.",
+   "zh": "“{name}”对 {rules}人生准则的论述：共 {quotes}，每条都注明出处并标注核实程度。",
+   "ja": "{name}が説く{rules}：{quotes}。それぞれに出典とラベルを付けています。",
+   "hi": "{name} की दृष्टि में जीवन के {rules}: {quotes}, हर एक का स्रोत और लेबल दिया गया है।",
+   "ar": "ما يقوله تقليد {name} في {rules} للحياة: {quotes}، لكلٍّ منها مصدر وتصنيف."
   },
   "motd.title": {
    "en": "Maxim of the Day — 42 Maxims",
    "es": "Máxima del día — 42 Maxims",
    "fr": "Maxime du jour — 42 Maxims",
-   "zh": "每日准则 — 42 Maxims"
+   "de": "Maxime des Tages — 42 Maxims",
+   "pt": "Máxima do dia — 42 Maxims",
+   "ru": "Максима дня — 42 Maxims",
+   "zh": "每日准则 — 42 Maxims",
+   "ja": "今日の格言 — 42 Maxims",
+   "hi": "आज की सूक्ति — 42 Maxims",
+   "ar": "حكمة اليوم — 42 Maxims"
   },
   "motd.desc": {
    "en": "One maxim a day, the same for everyone, each with a verified quote and its sources. It changes at midnight UTC.",
    "es": "Una máxima al día, la misma para todos, cada una con una cita verificada y sus fuentes. Cambia a medianoche UTC.",
    "fr": "Une maxime par jour, la même pour tous, chacune avec une citation vérifiée et ses sources. Elle change à minuit UTC.",
-   "zh": "每天一条准则，人人相同，每条都附有经核实的引文及出处。每天 UTC 零点更换。"
+   "de": "Jeden Tag eine Maxime, für alle dieselbe, jeweils mit einem verifizierten Zitat und seinen Quellen. Sie wechselt um Mitternacht UTC.",
+   "pt": "Uma máxima por dia, a mesma para todos, cada uma com uma citação verificada e suas fontes. Muda à meia-noite UTC.",
+   "ru": "Одна максима в день, общая для всех, с проверенной цитатой и источниками. Меняется в полночь по UTC.",
+   "zh": "每天一条准则，人人相同，每条都附有经核实的引文及出处。每天 UTC 零点更换。",
+   "ja": "1日に1つ、誰にとっても同じ格言を、検証済みの引用と出典とともにお届けします。協定世界時（UTC）の午前0時に切り替わります。",
+   "hi": "हर दिन एक सूक्ति, सबके लिए एक ही, हर एक के साथ सत्यापित उद्धरण और उसके स्रोत। यह UTC आधी रात को बदलती है।",
+   "ar": "حكمة واحدة كل يوم، هي نفسها للجميع، مع اقتباس موثَّق ومصادره. تتغير عند منتصف الليل بتوقيت UTC."
   },
   "motd.more": {
    "en": "Read the full maxim, with every source →",
    "es": "Leer la máxima completa, con todas sus fuentes →",
    "fr": "Lire la maxime complète, avec toutes ses sources →",
-   "zh": "阅读完整准则及全部出处 →"
+   "de": "Die ganze Maxime lesen, mit allen Quellen →",
+   "pt": "Leia a máxima completa, com todas as fontes →",
+   "ru": "Читать максиму целиком, со всеми источниками →",
+   "zh": "阅读完整准则及全部出处 →",
+   "ja": "すべての出典を含む格言の全文を読む →",
+   "hi": "सभी स्रोतों के साथ पूरी सूक्ति पढ़ें →",
+   "ar": "اقرأ الحكمة كاملة مع جميع مصادرها ←"
   },
   "motd.note": {
    "en": "One maxim a day, the same for everyone: it changes at midnight UTC and cycles through the {n} maxims that have a verified quote.",
    "es": "Una máxima al día, la misma para todos: cambia a medianoche UTC y recorre las {n} máximas que tienen una cita verificada.",
    "fr": "Une maxime par jour, la même pour tous : elle change à minuit UTC et passe en revue les {n} maximes qui ont une citation vérifiée.",
-   "zh": "每天一条准则，人人相同：每天 UTC 零点更换，在拥有经核实引文的 {n} 条准则之间轮换。"
+   "de": "Jeden Tag eine Maxime, für alle dieselbe: Sie wechselt um Mitternacht UTC und durchläuft reihum die {n} Maximen, zu denen es ein verifiziertes Zitat gibt.",
+   "pt": "Uma máxima por dia, a mesma para todos: muda à meia-noite UTC e percorre as {n} máximas que têm uma citação verificada.",
+   "ru": "Одна максима в день, общая для всех: она меняется в полночь по UTC и по кругу проходит все максимы с проверенной цитатой (их {n}).",
+   "zh": "每天一条准则，人人相同：每天 UTC 零点更换，在拥有经核实引文的 {n} 条准则之间轮换。",
+   "ja": "1日に1つ、誰にとっても同じ格言です。UTCの午前0時に切り替わり、検証済みの引用がある{n}の格言を順にめぐります。",
+   "hi": "हर दिन एक सूक्ति, सबके लिए एक ही: यह UTC आधी रात को बदलती है और उन {n} सूक्तियों में बारी-बारी से घूमती है जिनका कोई सत्यापित उद्धरण है।",
+   "ar": "حكمة واحدة كل يوم، هي نفسها للجميع: تتغير عند منتصف الليل بتوقيت UTC، وتتناوب على الحِكم التي لها اقتباس موثَّق، وعددها {n}."
   },
   "motd.noscript": {
    "en": "With JavaScript off, this page shows a fixed maxim; <a href=\"{home}\">browse The 42</a> for the full list.",
    "es": "Sin JavaScript, esta página muestra una máxima fija; <a href=\"{home}\">consulta Las 42</a> para ver la lista completa.",
    "fr": "Sans JavaScript, cette page affiche une maxime fixe ; <a href=\"{home}\">parcourez Les 42</a> pour la liste complète.",
-   "zh": "关闭 JavaScript 时，本页显示固定的一条准则；<a href=\"{home}\">浏览 42 条准则</a>查看完整列表。"
+   "de": "Ohne JavaScript zeigt diese Seite eine feste Maxime; <a href=\"{home}\">blättere durch Die 42</a>, um die vollständige Liste zu sehen.",
+   "pt": "Com o JavaScript desativado, esta página mostra uma máxima fixa; <a href=\"{home}\">consulte As 42</a> para ver a lista completa.",
+   "ru": "Когда JavaScript отключён, на этой странице показывается одна и та же максима; полный список — в разделе <a href=\"{home}\">Список 42</a>.",
+   "zh": "关闭 JavaScript 时，本页显示固定的一条准则；<a href=\"{home}\">浏览 42 条准则</a>查看完整列表。",
+   "ja": "JavaScriptが無効の場合、このページには固定の格言が表示されます。一覧は<a href=\"{home}\">42選</a>をご覧ください。",
+   "hi": "JavaScript बंद होने पर यह पृष्ठ एक निश्चित सूक्ति दिखाता है; पूरी सूची के लिए <a href=\"{home}\">शीर्ष 42 देखें</a>।",
+   "ar": "حين يكون JavaScript معطّلًا تعرض هذه الصفحة حكمة ثابتة؛ <a href=\"{home}\">تصفّح قائمة الـ42</a> للاطلاع على القائمة كاملة."
   },
   "about.title": {
    "en": "About — 42 Maxims",
    "es": "Acerca de — 42 Maxims",
    "fr": "À propos — 42 Maxims",
-   "zh": "关于 — 42 Maxims"
+   "de": "Über das Projekt — 42 Maxims",
+   "pt": "Sobre — 42 Maxims",
+   "ru": "О проекте — 42 Maxims",
+   "zh": "关于 — 42 Maxims",
+   "ja": "このサイトについて — 42 Maxims",
+   "hi": "परिचय — 42 Maxims",
+   "ar": "حول الموقع — 42 Maxims"
   },
   "about.desc": {
    "en": "A maxim is a short, memorable rule for how to live. 42 Maxims gathers the ones that keep reappearing across traditions and links each to its sources.",
    "es": "Una máxima es una regla breve y fácil de recordar sobre cómo vivir. 42 Maxims reúne las que reaparecen en distintas tradiciones y enlaza cada una con sus fuentes.",
    "fr": "Une maxime est une règle de vie courte et facile à retenir. 42 Maxims réunit celles qui reviennent d’une tradition à l’autre et relie chacune à ses sources.",
-   "zh": "准则是一条简短好记、关于如何生活的规则。42 Maxims 收集在各个传统中反复出现的准则，并为每一条附上出处。"
+   "de": "Eine Maxime ist eine kurze, einprägsame Regel dafür, wie man leben soll. 42 Maxims sammelt jene, die in verschiedenen Traditionen immer wieder auftauchen, und verknüpft jede mit ihren Quellen.",
+   "pt": "Uma máxima é uma regra curta e fácil de lembrar sobre como viver. O 42 Maxims reúne as que reaparecem em várias tradições e liga cada uma às suas fontes.",
+   "ru": "Максима — это короткое, легко запоминающееся правило о том, как жить. 42 Maxims собирает те, что раз за разом встречаются в разных традициях, и к каждой даёт ссылки на источники.",
+   "zh": "准则是一条简短好记、关于如何生活的规则。42 Maxims 收集在各个传统中反复出现的准则，并为每一条附上出处。",
+   "ja": "格言とは、生き方についての短く覚えやすい教えです。42 Maximsは、さまざまな伝統に繰り返し現れる格言を集め、それぞれを出典と結びつけています。",
+   "hi": "सूक्ति जीने के ढंग के बारे में एक छोटा, याद रहने वाला नियम है। 42 Maxims उन सूक्तियों को इकट्ठा करता है जो अलग-अलग परंपराओं में बार-बार सामने आती हैं, और हर एक को उसके स्रोतों से जोड़ता है।",
+   "ar": "الحكمة قاعدة قصيرة سهلة الحفظ في كيفية العيش. يجمع 42 Maxims الحِكم التي تتكرر عبر التقاليد، ويربط كلًّا منها بمصادرها."
   },
   "about.body": {
    "en": "<h1>About</h1><p>A maxim is a short, memorable rule for how to live. Each one here gathers the quotes, from many thinkers, traditions and periods, that express the same idea.</p><p>42 Maxims gathers the short rules for living that keep reappearing across religions, philosophies, science and popular wisdom, and links every one to its sources.</p><p>It is an open project. Anyone can suggest a maxim, a quote or a correction by opening an issue or pull request on <a href=\"{repo}\">GitHub</a>.</p><p>You can also write to <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a>.</p><p>{lang_note}</p><p>Our own writing is licensed CC BY-SA 4.0. Short quotations from modern authors are included with attribution for commentary.</p>",
    "es": "<h1>Acerca de</h1><p>Una máxima es una regla breve y fácil de recordar sobre cómo vivir. Cada una de las que hay aquí reúne las citas, de muchos pensadores, tradiciones y épocas, que expresan la misma idea.</p><p>42 Maxims reúne las reglas breves para la vida que reaparecen una y otra vez en religiones, filosofías, la ciencia y la sabiduría popular, y enlaza cada una con sus fuentes.</p><p>Es un proyecto abierto. Cualquiera puede proponer una máxima, una cita o una corrección abriendo una incidencia o una pull request en <a href=\"{repo}\">GitHub</a>.</p><p>También puedes escribir a <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a> (en inglés o en español).</p><p>{lang_note}</p><p>Nuestros textos propios tienen licencia CC BY-SA 4.0. Las citas breves de autores modernos se incluyen con atribución, a modo de comentario.</p>",
    "fr": "<h1>À propos</h1><p>Une maxime est une règle de vie courte et facile à retenir. Chacune de celles qui figurent ici rassemble les citations, de nombreux penseurs, traditions et époques, qui expriment la même idée.</p><p>42 Maxims réunit les courtes règles de vie qui reviennent sans cesse dans les religions, les philosophies, la science et la sagesse populaire, et relie chacune à ses sources.</p><p>C’est un projet ouvert. Chacun peut proposer une maxime, une citation ou une correction en ouvrant une issue ou une pull request sur <a href=\"{repo}\">GitHub</a>.</p><p>Vous pouvez aussi écrire à <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a> (en anglais ou en français).</p><p>{lang_note}</p><p>Nos propres textes sont sous licence CC BY-SA 4.0. De courtes citations d’auteurs modernes sont reproduites avec attribution, à titre de commentaire.</p>",
-   "zh": "<h1>关于</h1><p>准则是一条简短好记、关于如何生活的规则。这里的每条准则都汇集了表达同一观念的引文，它们来自许多思想家、传统和时代。</p><p>42 Maxims 收集在宗教、哲学、科学和民间智慧中反复出现的简短人生准则，并为每一条附上出处。</p><p>这是一个开放项目。任何人都可以在 <a href=\"{repo}\">GitHub</a> 上提交 issue 或 pull request，推荐准则、引文或指出错误。</p><p>也可以写信到 <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a>（请用英文或中文）。</p><p>{lang_note}</p><p>本站原创文字采用 CC BY-SA 4.0 许可。现代作者的简短引文附有署名，用于评论。</p>"
+   "de": "<h1>Über das Projekt</h1><p>Eine Maxime ist eine kurze, einprägsame Regel dafür, wie man leben soll. Jede Maxime hier versammelt die Zitate von vielen Denkern, aus vielen Traditionen und Epochen, die dieselbe Idee ausdrücken.</p><p>42 Maxims sammelt die kurzen Lebensregeln, die in Religionen, Philosophien, Wissenschaft und Volksweisheit immer wieder auftauchen, und verknüpft jede einzelne mit ihren Quellen.</p><p>Es ist ein offenes Projekt. Jeder kann eine Maxime, ein Zitat oder eine Korrektur vorschlagen, indem er auf <a href=\"{repo}\">GitHub</a> ein Issue oder einen Pull Request eröffnet.</p><p>Du kannst auch an <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a> schreiben.</p><p>{lang_note}</p><p>Unsere eigenen Texte stehen unter der Lizenz CC BY-SA 4.0. Kurze Zitate moderner Autoren werden mit Quellenangabe zum Zweck der Kommentierung wiedergegeben.</p>",
+   "pt": "<h1>Sobre</h1><p>Uma máxima é uma regra curta e fácil de lembrar sobre como viver. Cada uma aqui reúne as citações, de muitos pensadores, tradições e épocas, que expressam a mesma ideia.</p><p>O 42 Maxims reúne as regras curtas para a vida que reaparecem sem cessar em religiões, filosofias, na ciência e na sabedoria popular, e liga cada uma às suas fontes.</p><p>É um projeto aberto. Qualquer pessoa pode sugerir uma máxima, uma citação ou uma correção abrindo uma issue ou um pull request no <a href=\"{repo}\">GitHub</a>.</p><p>Você também pode escrever para <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a>.</p><p>{lang_note}</p><p>Nossos próprios textos estão sob a licença CC BY-SA 4.0. Citações breves de autores modernos são incluídas com atribuição, a título de comentário.</p>",
+   "ru": "<h1>О проекте</h1><p>Максима — это короткое, легко запоминающееся правило о том, как жить. Каждая максима здесь объединяет цитаты разных мыслителей, традиций и эпох, выражающие одну и ту же мысль.</p><p>42 Maxims собирает короткие правила жизни, которые снова и снова появляются в религиях, философии, науке и народной мудрости, и к каждому даёт ссылки на источники.</p><p>Это открытый проект. Любой может предложить максиму, цитату или исправление, открыв issue или pull request на <a href=\"{repo}\">GitHub</a>.</p><p>Можно также написать на <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a>.</p><p>{lang_note}</p><p>Наши собственные тексты распространяются по лицензии CC BY-SA 4.0. Короткие цитаты современных авторов приводятся с указанием авторства в целях комментария.</p>",
+   "zh": "<h1>关于</h1><p>准则是一条简短好记、关于如何生活的规则。这里的每条准则都汇集了表达同一观念的引文，它们来自许多思想家、传统和时代。</p><p>42 Maxims 收集在宗教、哲学、科学和民间智慧中反复出现的简短人生准则，并为每一条附上出处。</p><p>这是一个开放项目。任何人都可以在 <a href=\"{repo}\">GitHub</a> 上提交 issue 或 pull request，推荐准则、引文或指出错误。</p><p>也可以写信到 <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a>（请用英文或中文）。</p><p>{lang_note}</p><p>本站原创文字采用 CC BY-SA 4.0 许可。现代作者的简短引文附有署名，用于评论。</p>",
+   "ja": "<h1>このサイトについて</h1><p>格言とは、生き方についての短く覚えやすい教えです。ここに載せた格言はそれぞれ、同じ考えを表す、多くの思想家・伝統・時代からの引用をまとめています。</p><p>42 Maximsは、宗教、哲学、科学、そして民間の知恵に繰り返し現れる短い人生訓を集め、そのすべてを出典と結びつけています。</p><p>これはオープンなプロジェクトです。<a href=\"{repo}\">GitHub</a>でissueやプルリクエストを作成すれば、誰でも格言や引用、訂正を提案できます。</p><p><a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a>宛てにご連絡いただくこともできます。</p><p>{lang_note}</p><p>私たち自身の文章はCC BY-SA 4.0でライセンスしています。現代の著者による短い引用は、論評のために出典を明記して掲載しています。</p>",
+   "hi": "<h1>परिचय</h1><p>सूक्ति जीने के ढंग के बारे में एक छोटा, याद रहने वाला नियम है। यहाँ हर सूक्ति अनेक विचारकों, परंपराओं और कालों के वे उद्धरण एक जगह लाती है जो एक ही विचार को व्यक्त करते हैं।</p><p>42 Maxims जीने के वे छोटे नियम इकट्ठा करता है जो धर्मों, दर्शनों, विज्ञान और लोक-ज्ञान में बार-बार सामने आते हैं, और हर एक को उसके स्रोतों से जोड़ता है।</p><p>यह एक खुली परियोजना है। कोई भी <a href=\"{repo}\">GitHub</a> पर issue या pull request खोलकर कोई सूक्ति, उद्धरण या सुधार सुझा सकता है।</p><p>आप <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a> पर लिख भी सकते हैं।</p><p>{lang_note}</p><p>हमारा अपना लेखन CC BY-SA 4.0 लाइसेंस के अंतर्गत है। आधुनिक लेखकों के छोटे उद्धरण टिप्पणी के उद्देश्य से, श्रेय के साथ शामिल किए गए हैं।</p>",
+   "ar": "<h1>حول الموقع</h1><p>الحكمة قاعدة قصيرة سهلة الحفظ في كيفية العيش. وكل حكمة هنا تجمع الاقتباسات التي تعبّر عن الفكرة نفسها، من مفكرين وتقاليد وحقب كثيرة.</p><p>يجمع 42 Maxims قواعد العيش القصيرة التي تتكرر في الأديان والفلسفات والعلم والحكمة الشعبية، ويربط كلًّا منها بمصادرها.</p><p>إنه مشروع مفتوح. يمكن لأي شخص أن يقترح حكمة أو اقتباسًا أو تصحيحًا بفتح بلاغ (issue) أو طلب دمج (pull request) على <a href=\"{repo}\">GitHub</a>.</p><p>ويمكنك أيضًا مراسلتنا على <a href=\"mailto:42maxims@gmail.com\">42maxims@gmail.com</a>.</p><p>{lang_note}</p><p>كتاباتنا الخاصة مرخّصة بموجب CC BY-SA 4.0. وتُدرَج الاقتباسات القصيرة من المؤلفين المعاصرين منسوبةً إلى أصحابها لغرض التعليق.</p>"
   },
   "about.lang": {
    "en": "The site is written in English first. The Spanish, French and Chinese versions translate our own writing: maxims, summaries, stories and page text. Quotes are never translated by us: they stay in their verified English wording, and Bible verses also appear in a published public-domain translation.",
    "es": "El sitio se escribe primero en inglés. Las versiones en español, francés y chino traducen nuestros propios textos: máximas, resúmenes, historias y textos de las páginas. Nunca traducimos las citas: se mantienen en su texto inglés verificado, y los versículos bíblicos aparecen además en una traducción publicada de dominio público.",
    "fr": "Le site est d’abord écrit en anglais. Les versions espagnole, française et chinoise traduisent nos propres textes : maximes, résumés, histoires et textes des pages. Nous ne traduisons jamais les citations : elles restent dans leur texte anglais vérifié, et les versets bibliques figurent aussi dans une traduction publiée du domaine public.",
-   "zh": "本站首先以英文撰写。西班牙文、法文和中文版翻译的是我们自己的文字：准则、摘要、故事和页面文字。我们从不自行翻译引文：引文保留经核实的英文文本，圣经经文另附已出版的公有领域译本。"
+   "de": "Die Website wird zuerst auf Englisch geschrieben. Die spanische, französische und chinesische Fassung übersetzen unsere eigenen Texte: Maximen, Zusammenfassungen, Geschichten und Seitentexte. Zitate übersetzen wir nie selbst: Sie bleiben in ihrem verifizierten englischen Wortlaut, und Bibelverse erscheinen zusätzlich in einer veröffentlichten gemeinfreien Übersetzung.",
+   "pt": "O site é escrito primeiro em inglês. As versões em espanhol, francês e chinês traduzem nossos próprios textos: máximas, resumos, histórias e textos das páginas. Nunca traduzimos as citações: elas permanecem em sua redação inglesa verificada, e os versículos bíblicos aparecem também numa tradução publicada de domínio público.",
+   "ru": "Сайт пишется сначала на английском. Испанская, французская и китайская версии — это переводы наших собственных текстов: максим, кратких изложений, историй и текста страниц. Цитаты мы никогда не переводим сами: они остаются в проверенной английской формулировке, а библейские стихи приводятся также в опубликованном переводе, находящемся в общественном достоянии.",
+   "zh": "本站首先以英文撰写。西班牙文、法文和中文版翻译的是我们自己的文字：准则、摘要、故事和页面文字。我们从不自行翻译引文：引文保留经核实的英文文本，圣经经文另附已出版的公有领域译本。",
+   "ja": "このサイトはまず英語で書かれています。スペイン語版、フランス語版、中国語版では、格言、要約、エピソード、ページの本文といった私たち自身の文章を翻訳しています。引用を私たちが翻訳することはありません。引用は検証済みの英語の文言のまま掲載し、聖書の節については、刊行済みのパブリックドメインの翻訳もあわせて示しています。",
+   "hi": "यह साइट पहले अंग्रेज़ी में लिखी जाती है। स्पेनिश, फ़्रेंच और चीनी संस्करण हमारे अपने लेखन का अनुवाद करते हैं: सूक्तियाँ, सारांश, कथाएँ और पृष्ठों का पाठ। उद्धरणों का अनुवाद हम कभी नहीं करते: वे अपने सत्यापित अंग्रेज़ी रूप में ही रहते हैं, और बाइबल के पद किसी प्रकाशित, सार्वजनिक डोमेन अनुवाद में भी दिए जाते हैं।",
+   "ar": "يُكتب الموقع بالإنجليزية أولًا. وتترجم النسخ الإسبانية والفرنسية والصينية كتاباتنا الخاصة: الحِكم والملخصات والقصص ونصوص الصفحات. أما الاقتباسات فلا نترجمها أبدًا: تبقى بصيغتها الإنجليزية الموثّقة، وتظهر آيات الكتاب المقدس أيضًا في ترجمة منشورة من الملك العام."
   },
   "method.title": {
    "en": "Method — 42 Maxims",
    "es": "Método — 42 Maxims",
    "fr": "Méthode — 42 Maxims",
-   "zh": "方法 — 42 Maxims"
+   "de": "Methode — 42 Maxims",
+   "pt": "Método — 42 Maxims",
+   "ru": "Метод — 42 Maxims",
+   "zh": "方法 — 42 Maxims",
+   "ja": "評価方法 — 42 Maxims",
+   "hi": "पद्धति — 42 Maxims",
+   "ar": "المنهج — 42 Maxims"
   },
   "method.desc": {
    "en": "How Moral Rank works: each maxim is scored on how many quotes, thinkers, independent traditions and time periods express it, with verification labels explained.",
    "es": "Cómo funciona el Rango moral: cada máxima se puntúa según cuántas citas, pensadores, tradiciones independientes y épocas la expresan. Etiquetas explicadas.",
    "fr": "Comment fonctionne le Rang moral : chaque maxime est notée selon le nombre de citations, de penseurs, de traditions indépendantes et d’époques qui l’expriment.",
-   "zh": "道德排名如何计算：每条准则依据表达它的引文、思想家、独立传统和时期的数量来评分，并说明各种核实标签的含义。"
+   "de": "Wie der Moralische Rang funktioniert: Jede Maxime wird danach bewertet, wie viele Zitate, Denker, unabhängige Traditionen und Epochen sie ausdrücken. Mit Erläuterung der Verifizierungsstufen.",
+   "pt": "Como funciona o Ranking moral: cada máxima é pontuada por quantas citações, pensadores, tradições independentes e épocas a expressam. Rótulos de verificação explicados.",
+   "ru": "Как устроен Моральный ранг: каждая максима оценивается по тому, сколько цитат, мыслителей, независимых традиций и периодов её выражают. С пояснением меток проверки.",
+   "zh": "道德排名如何计算：每条准则依据表达它的引文、思想家、独立传统和时期的数量来评分，并说明各种核实标签的含义。",
+   "ja": "モラルランクの仕組み：各格言を、それを表す引用、思想家、独立した伝統、時代の数で採点します。検証ラベルについても説明します。",
+   "hi": "नैतिक रैंक कैसे काम करती है: हर सूक्ति को इस आधार पर अंक मिलते हैं कि कितने उद्धरण, विचारक, स्वतंत्र परंपराएँ और काल उसे व्यक्त करते हैं; सत्यापन लेबलों की व्याख्या सहित।",
+   "ar": "كيف تعمل المرتبة الأخلاقية: تُقيَّم كل حكمة بحسب عدد الاقتباسات والمفكرين والتقاليد المستقلة والحقب الزمنية التي تعبّر عنها، مع شرح تصنيفات التحقق."
   },
   "method.body": {
    "en": "<h1>How Moral Rank works</h1><p>Moral Rank asks one question: <strong>how widely, independently and reliably has humanity arrived at this idea?</strong></p><p>Breadth matters more than volume: each independent tradition adds a lot, each time period adds a good deal, while extra quotes and thinkers add less and less.</p>{formula}{terms}<p>The score measures <em>convergence</em>, not truth or moral worth. We never rank traditions or thinkers, only ideas. Full details are in <a href=\"{spec}\">the spec</a> (in English).</p><h2>Formally checked</h2><p>The scoring and ranking procedure is also written in the proof language Lean 4, and its key properties are machine-checked: every Moral Rank lies between 0 and 100, the order is total and deterministic, The 42 is exactly the top qualifying maxims, and adding a quote cannot lower a score except through the shared-ancestry discount (which can, and that is proved too). A test checks that the Lean model gives the same scores and order as this site’s code. <a href=\"{formal}\">See the proofs</a>. This checks the procedure, not the wisdom of any maxim.</p><h2>Time periods</h2><p>Each quote is placed in one period by when it was written or first recorded:</p><ul>{periods}</ul><h2>Verification labels</h2><dl class=\"legend\">{legend}</dl><p>Translations of non-English texts are public-domain or credited translations. Where we make our own, they are AI-assisted and labelled as such.</p><h2>Translations of this site</h2><p>{lang_note}</p>",
    "es": "<h1>Cómo funciona el Rango moral</h1><p>El Rango moral se hace una sola pregunta: <strong>¿con qué amplitud, independencia y fiabilidad ha llegado la humanidad a esta idea?</strong></p><p>La amplitud pesa más que la cantidad: cada tradición independiente suma mucho, cada época suma bastante, mientras que cada cita o pensador adicional suma cada vez menos.</p>{formula}{terms}<p>La puntuación mide la <em>convergencia</em>, no la verdad ni el valor moral. Nunca clasificamos tradiciones ni pensadores, solo ideas. Todos los detalles están en <a href=\"{spec}\">la especificación</a> (en inglés).</p><h2>Comprobado formalmente</h2><p>El procedimiento de puntuación y clasificación también está escrito en el lenguaje de demostración Lean 4, y sus propiedades clave están verificadas por ordenador: todo Rango moral está entre 0 y 100, el orden es total y determinista, Las 42 son exactamente las primeras máximas que cumplen los requisitos, y añadir una cita no puede bajar una puntuación salvo por el descuento de ascendencia compartida (que sí puede, y eso también está demostrado). Una prueba comprueba que el modelo en Lean da las mismas puntuaciones y el mismo orden que el código de este sitio. <a href=\"{formal}\">Ver las demostraciones</a>. Esto comprueba el procedimiento, no la sabiduría de ninguna máxima.</p><h2>Épocas</h2><p>Cada cita se sitúa en una época según cuándo se escribió o se registró por primera vez:</p><ul>{periods}</ul><h2>Etiquetas de verificación</h2><dl class=\"legend\">{legend}</dl><p>Los textos que no están en inglés se citan en traducciones de dominio público o con traductor acreditado. Cuando hacemos una propia, es asistida por IA y se indica así.</p><h2>Traducciones de este sitio</h2><p>{lang_note}</p>",
    "fr": "<h1>Comment fonctionne le Rang moral</h1><p>Le Rang moral pose une seule question : <strong>avec quelle ampleur, quelle indépendance et quelle fiabilité l’humanité est-elle parvenue à cette idée ?</strong></p><p>L’étendue compte plus que le volume : chaque tradition indépendante pèse beaucoup, chaque époque pèse nettement, tandis que chaque citation ou penseur supplémentaire ajoute de moins en moins.</p>{formula}{terms}<p>Le score mesure la <em>convergence</em>, non la vérité ni la valeur morale. Nous ne classons jamais les traditions ni les penseurs, seulement les idées. Tous les détails figurent dans <a href=\"{spec}\">la spécification</a> (en anglais).</p><h2>Vérifié formellement</h2><p>La procédure de calcul et de classement est aussi écrite dans le langage de preuve Lean 4, et ses propriétés essentielles sont vérifiées par ordinateur : tout Rang moral est compris entre 0 et 100, l’ordre est total et déterministe, Les 42 sont exactement les premières maximes qui remplissent les conditions, et ajouter une citation ne peut pas faire baisser un score, sauf par la réduction pour ascendance commune (qui le peut, et cela aussi est démontré). Un test vérifie que le modèle Lean donne les mêmes scores et le même ordre que le code de ce site. <a href=\"{formal}\">Voir les preuves</a>. Cela vérifie la procédure, pas la sagesse d’une maxime.</p><h2>Époques</h2><p>Chaque citation est placée dans une époque selon la date où elle a été écrite ou consignée pour la première fois :</p><ul>{periods}</ul><h2>Étiquettes de vérification</h2><dl class=\"legend\">{legend}</dl><p>Les textes non anglais sont cités dans des traductions du domaine public ou créditées. Quand nous traduisons nous-mêmes, c’est avec l’aide de l’IA, et c’est indiqué.</p><h2>Traductions de ce site</h2><p>{lang_note}</p>",
-   "zh": "<h1>道德排名如何计算</h1><p>道德排名只问一个问题：<strong>人类在多大范围内、多么独立、多么可靠地得出了这个观念？</strong></p><p>广度比数量更重要：每增加一个独立传统，分数增加很多；每增加一个时期，也增加不少；而额外的引文和思想家带来的增益则越来越小。</p>{formula}{terms}<p>这个分数衡量的是<em>趋同</em>，而不是真理或道德价值。我们从不为传统或思想家排名，只为观念排名。完整细节见<a href=\"{spec}\">规格说明</a>（英文）。</p><h2>形式化验证</h2><p>评分和排名程序也用证明语言 Lean 4 写成，其关键性质由计算机检验：每个道德排名都在 0 到 100 之间；排序是全序且确定的；42 条准则恰好是符合条件的排名最前者；增加一条引文不会降低分数，唯一的例外是共同渊源折算（它可以降低分数，这一点也已证明）。另有测试检查 Lean 模型与本站代码给出相同的分数和顺序。<a href=\"{formal}\">查看证明</a>。这检验的是程序，而不是任何准则的智慧。</p><h2>时期</h2><p>每条引文按其写成或首次被记录的时间归入一个时期：</p><ul>{periods}</ul><h2>核实标签</h2><dl class=\"legend\">{legend}</dl><p>非英文文本采用公有领域译本或署名译本。我们自己翻译的，均为人工智能辅助翻译，并如此标注。</p><h2>本站的译本</h2><p>{lang_note}</p>"
+   "de": "<h1>Wie der Moralische Rang funktioniert</h1><p>Der Moralische Rang stellt eine einzige Frage: <strong>Wie breit, wie unabhängig und wie verlässlich ist die Menschheit zu dieser Idee gelangt?</strong></p><p>Breite zählt mehr als Menge: Jede unabhängige Tradition trägt viel bei, jede Epoche einiges, während zusätzliche Zitate und Denker immer weniger beitragen.</p>{formula}{terms}<p>Die Wertung misst <em>Konvergenz</em>, nicht Wahrheit oder moralischen Wert. Wir bringen nie Traditionen oder Denker in eine Rangfolge, nur Ideen. Alle Einzelheiten stehen in <a href=\"{spec}\">der Spezifikation</a> (auf Englisch).</p><h2>Formal geprüft</h2><p>Das Bewertungs- und Ranglistenverfahren ist außerdem in der Beweissprache Lean 4 formuliert, und seine wesentlichen Eigenschaften sind maschinell geprüft: Jeder Moralische Rang liegt zwischen 0 und 100, die Ordnung ist total und deterministisch, Die 42 sind genau die bestplatzierten qualifizierten Maximen, und ein zusätzliches Zitat kann eine Wertung nicht senken, außer durch den Abschlag für gemeinsame Herkunft (der das kann, und auch das ist bewiesen). Ein Test prüft, dass das Lean-Modell dieselben Wertungen und dieselbe Reihenfolge liefert wie der Code dieser Website. <a href=\"{formal}\">Zu den Beweisen</a>. Geprüft wird damit das Verfahren, nicht die Weisheit irgendeiner Maxime.</p><h2>Epochen</h2><p>Jedes Zitat wird einer Epoche zugeordnet, je nachdem, wann es geschrieben oder zuerst überliefert wurde:</p><ul>{periods}</ul><h2>Verifizierungsstufen</h2><dl class=\"legend\">{legend}</dl><p>Übersetzungen nicht englischsprachiger Texte sind gemeinfrei oder mit Nennung der Übersetzer versehen. Wo wir selbst übersetzen, geschieht das mit KI-Unterstützung und ist entsprechend gekennzeichnet.</p><h2>Übersetzungen dieser Website</h2><p>{lang_note}</p>",
+   "pt": "<h1>Como funciona o Ranking moral</h1><p>O Ranking moral faz uma única pergunta: <strong>com que amplitude, independência e confiabilidade a humanidade chegou a esta ideia?</strong></p><p>A amplitude pesa mais que o volume: cada tradição independente soma muito, cada época soma bastante, enquanto citações e pensadores adicionais somam cada vez menos.</p>{formula}{terms}<p>A pontuação mede a <em>convergência</em>, não a verdade nem o valor moral. Nunca classificamos tradições ou pensadores, apenas ideias. Todos os detalhes estão na <a href=\"{spec}\">especificação</a> (em inglês).</p><h2>Verificado formalmente</h2><p>O procedimento de pontuação e classificação também está escrito na linguagem de provas Lean 4, e suas propriedades principais são verificadas por máquina: todo Ranking moral fica entre 0 e 100, a ordem é total e determinística, As 42 são exatamente as primeiras máximas que cumprem os requisitos, e acrescentar uma citação não pode baixar uma pontuação, exceto pelo desconto de ancestralidade comum (que pode, e isso também está provado). Um teste confere se o modelo em Lean dá as mesmas pontuações e a mesma ordem que o código deste site. <a href=\"{formal}\">Veja as provas</a>. Isso verifica o procedimento, não a sabedoria de nenhuma máxima.</p><h2>Épocas</h2><p>Cada citação é situada em uma época conforme a data em que foi escrita ou registrada pela primeira vez:</p><ul>{periods}</ul><h2>Rótulos de verificação</h2><dl class=\"legend\">{legend}</dl><p>Os textos que não estão em inglês são citados em traduções de domínio público ou com tradutor creditado. Quando fazemos uma tradução própria, ela é assistida por IA e indicada como tal.</p><h2>Traduções deste site</h2><p>{lang_note}</p>",
+   "ru": "<h1>Как устроен Моральный ранг</h1><p>Моральный ранг задаёт один вопрос: <strong>насколько широко, независимо и достоверно человечество приходило к этой мысли?</strong></p><p>Широта важнее количества: каждая независимая традиция добавляет много, каждый период — немало, а каждая дополнительная цитата или мыслитель — всё меньше и меньше.</p>{formula}{terms}<p>Оценка измеряет <em>схождение</em>, а не истинность или нравственную ценность. Мы никогда не ранжируем традиции или мыслителей — только идеи. Все подробности — в <a href=\"{spec}\">спецификации</a> (на английском).</p><h2>Формальная проверка</h2><p>Процедура подсчёта и ранжирования записана также на языке доказательств Lean 4, и её ключевые свойства проверены машиной: любой Моральный ранг лежит в пределах от 0 до 100, порядок полный и детерминированный, Список 42 — это в точности первые максимы, отвечающие требованиям, а добавление цитаты не может понизить оценку, кроме как через скидку за общее происхождение (которая может, и это тоже доказано). Тест проверяет, что модель на Lean даёт те же оценки и тот же порядок, что и код этого сайта. <a href=\"{formal}\">Посмотреть доказательства</a>. Это проверка процедуры, а не мудрости какой-либо максимы.</p><h2>Периоды</h2><p>Каждая цитата относится к одному периоду — по времени, когда она была написана или впервые записана:</p><ul>{periods}</ul><h2>Метки проверки</h2><dl class=\"legend\">{legend}</dl><p>Тексты не на английском приводятся в переводах, находящихся в общественном достоянии, или в переводах с указанием переводчика. Если перевод наш собственный, он сделан с помощью ИИ и помечен соответствующим образом.</p><h2>Переводы сайта</h2><p>{lang_note}</p>",
+   "zh": "<h1>道德排名如何计算</h1><p>道德排名只问一个问题：<strong>人类在多大范围内、多么独立、多么可靠地得出了这个观念？</strong></p><p>广度比数量更重要：每增加一个独立传统，分数增加很多；每增加一个时期，也增加不少；而额外的引文和思想家带来的增益则越来越小。</p>{formula}{terms}<p>这个分数衡量的是<em>趋同</em>，而不是真理或道德价值。我们从不为传统或思想家排名，只为观念排名。完整细节见<a href=\"{spec}\">规格说明</a>（英文）。</p><h2>形式化验证</h2><p>评分和排名程序也用证明语言 Lean 4 写成，其关键性质由计算机检验：每个道德排名都在 0 到 100 之间；排序是全序且确定的；42 条准则恰好是符合条件的排名最前者；增加一条引文不会降低分数，唯一的例外是共同渊源折算（它可以降低分数，这一点也已证明）。另有测试检查 Lean 模型与本站代码给出相同的分数和顺序。<a href=\"{formal}\">查看证明</a>。这检验的是程序，而不是任何准则的智慧。</p><h2>时期</h2><p>每条引文按其写成或首次被记录的时间归入一个时期：</p><ul>{periods}</ul><h2>核实标签</h2><dl class=\"legend\">{legend}</dl><p>非英文文本采用公有领域译本或署名译本。我们自己翻译的，均为人工智能辅助翻译，并如此标注。</p><h2>本站的译本</h2><p>{lang_note}</p>",
+   "ja": "<h1>モラルランクの仕組み</h1><p>モラルランクが問うのはただ一つ、<strong>人類はこの考えに、どれほど広く、独立に、そして確かにたどり着いてきたか</strong>ということです。</p><p>量よりも広がりを重視します。独立した伝統が1つ加わるごとに大きく、時代が1つ加わるごとにかなり加点されますが、引用や思想家が増えるほど、1件あたりの加点は小さくなります。</p>{formula}{terms}<p>このスコアが測るのは<em>収束</em>であり、真理や道徳的な価値ではありません。私たちが順位をつけるのは考えだけで、伝統や思想家に順位をつけることはありません。詳細は<a href=\"{spec}\">仕様書</a>（英語）をご覧ください。</p><h2>形式的な検証</h2><p>採点と順位づけの手順は、証明言語Lean 4でも記述されており、その主要な性質は機械的に検証されています。すなわち、どのモラルランクも0から100の間に収まること、順序は全順序かつ決定的であること、42選は条件を満たす上位の格言とちょうど一致すること、そして引用を追加してもスコアは下がらないこと（ただし共通の系譜による割引は例外で、下がりうること自体も証明されています）です。Leanのモデルがこのサイトのコードと同じスコアと順序を出すことは、テストで確認しています。<a href=\"{formal}\">証明を見る</a>。これが検証するのは手順であり、個々の格言の知恵ではありません。</p><h2>時代区分</h2><p>各引用は、書かれた時期、または初めて記録された時期によって、いずれか1つの時代に分類されます。</p><ul>{periods}</ul><h2>検証ラベル</h2><dl class=\"legend\">{legend}</dl><p>英語以外の文献の翻訳には、パブリックドメインの翻訳か、訳者を明記した翻訳を用いています。私たち自身が訳す場合は、AIの支援を受けたものであり、その旨を表示しています。</p><h2>このサイトの翻訳について</h2><p>{lang_note}</p>",
+   "hi": "<h1>नैतिक रैंक कैसे काम करती है</h1><p>नैतिक रैंक एक ही प्रश्न पूछती है: <strong>मानवता इस विचार तक कितने व्यापक रूप से, कितनी स्वतंत्रता से और कितनी विश्वसनीयता से पहुँची है?</strong></p><p>मात्रा से अधिक महत्त्व व्यापकता का है: हर स्वतंत्र परंपरा बहुत कुछ जोड़ती है, हर काल काफ़ी कुछ जोड़ता है, जबकि अतिरिक्त उद्धरण और विचारक उत्तरोत्तर कम जोड़ते हैं।</p>{formula}{terms}<p>यह स्कोर <em>अभिसरण</em> को मापता है, सत्य या नैतिक मूल्य को नहीं। हम परंपराओं या विचारकों की रैंकिंग कभी नहीं करते, केवल विचारों की। पूरा विवरण <a href=\"{spec}\">विनिर्देश</a> (अंग्रेज़ी में) में है।</p><h2>औपचारिक रूप से जाँचा गया</h2><p>स्कोर और रैंकिंग की प्रक्रिया प्रमाण-भाषा Lean 4 में भी लिखी गई है, और इसके मुख्य गुण कंप्यूटर द्वारा जाँचे गए हैं: हर नैतिक रैंक 0 और 100 के बीच होती है, क्रम पूर्ण और नियतात्मक है, शीर्ष 42 ठीक-ठीक वे सबसे ऊपर की सूक्तियाँ हैं जो शर्तें पूरी करती हैं, और कोई उद्धरण जोड़ने से स्कोर घट नहीं सकता, सिवाय साझा वंश वाली कटौती के (जिससे घट सकता है, और यह भी सिद्ध किया गया है)। एक परीक्षण जाँचता है कि Lean मॉडल वही स्कोर और वही क्रम देता है जो इस साइट का कोड देता है। <a href=\"{formal}\">प्रमाण देखें</a>। यह प्रक्रिया की जाँच है, किसी सूक्ति की बुद्धिमत्ता की नहीं।</p><h2>काल</h2><p>हर उद्धरण को इस आधार पर एक काल में रखा जाता है कि वह कब लिखा गया या पहली बार दर्ज हुआ:</p><ul>{periods}</ul><h2>सत्यापन लेबल</h2><dl class=\"legend\">{legend}</dl><p>गैर-अंग्रेज़ी ग्रंथों के अनुवाद सार्वजनिक डोमेन के हैं या उनके अनुवादक का श्रेय दिया गया है। जहाँ अनुवाद हमने स्वयं किया है, वह AI की सहायता से किया गया है और उस पर ऐसा लेबल लगा है।</p><h2>इस साइट के अनुवाद</h2><p>{lang_note}</p>",
+   "ar": "<h1>كيف تعمل المرتبة الأخلاقية</h1><p>تطرح المرتبة الأخلاقية سؤالًا واحدًا: <strong>إلى أي مدى بلغت البشرية هذه الفكرة على نطاق واسع، وبصورة مستقلة، وعلى نحو موثوق؟</strong></p><p>الاتساع أهم من الكثرة: كل تقليد مستقل يضيف الكثير، وكل حقبة زمنية تضيف قدرًا كبيرًا، أما الاقتباسات والمفكرون الإضافيون فيضيف كلٌّ منهم أقل فأقل.</p>{formula}{terms}<p>تقيس الدرجة <em>التلاقي</em>، لا الصواب ولا القيمة الأخلاقية. نحن لا نرتّب التقاليد ولا المفكرين أبدًا، بل الأفكار وحدها. والتفاصيل كاملة في <a href=\"{spec}\">المواصفة</a> (بالإنجليزية).</p><h2>تحقق صوري</h2><p>إجراء التقييم والترتيب مكتوب أيضًا بلغة البرهان Lean 4، وخصائصه الأساسية متحقَّق منها آليًا: كل مرتبة أخلاقية تقع بين 0 و100، والترتيب كلّي وحتمي، وقائمة الـ42 هي بالضبط الحِكم المؤهلة الأعلى مرتبة، وإضافة اقتباس لا يمكن أن تخفض الدرجة إلا عبر خصم الأصل المشترك (الذي يمكن أن يخفضها، وهذا مُثبت أيضًا). ويتحقق اختبار من أن نموذج Lean يعطي الدرجات والترتيب نفسها التي تعطيها شيفرة هذا الموقع. <a href=\"{formal}\">اطّلع على البراهين</a>. هذا يتحقق من الإجراء، لا من حكمة أي حكمة.</p><h2>الحقب الزمنية</h2><p>يوضع كل اقتباس في حقبة واحدة بحسب تاريخ كتابته أو أول تدوين له:</p><ul>{periods}</ul><h2>تصنيفات التحقق</h2><dl class=\"legend\">{legend}</dl><p>ترجمات النصوص غير الإنجليزية ترجمات من الملك العام أو منسوبة إلى مترجميها. وحين نُعدّ ترجمة بأنفسنا، تكون بمساعدة الذكاء الاصطناعي ونشير إلى ذلك.</p><h2>ترجمات هذا الموقع</h2><p>{lang_note}</p>"
   },
   "terms.w": {
    "en": "<strong>Quote weight w</strong> = verification (verified 1.0, probable 0.6, disputed 0.2, unverified 0, misattributed 0) × relation (expresses 1.0, similar 0.7, partial 0.4, contrasts 0) × our confidence that the quote fits the maxim.",
    "es": "<strong>Peso de la cita w</strong> = verificación (verificada 1,0; probable 0,6; discutida 0,2; sin verificar 0; mal atribuida 0) × relación (la expresa 1,0; similar 0,7; parcial 0,4; contrasta 0) × nuestra confianza en que la cita encaja con la máxima.",
    "fr": "<strong>Poids de la citation w</strong> = vérification (vérifiée 1,0 ; probable 0,6 ; contestée 0,2 ; non vérifiée 0 ; mal attribuée 0) × relation (l’exprime 1,0 ; proche 0,7 ; partielle 0,4 ; contraste 0) × notre confiance que la citation correspond à la maxime.",
-   "zh": "<strong>引文权重 w</strong> = 核实程度（已核实 1.0，较可信 0.6，有争议 0.2，未核实 0，误归属 0）× 关系（直接表达 1.0，相近 0.7，部分相关 0.4，形成对照 0）× 我们对该引文符合这条准则的把握。"
+   "de": "<strong>Zitatgewicht w</strong> = Verifizierung (verifiziert 1,0; wahrscheinlich 0,6; umstritten 0,2; unverifiziert 0; falsch zugeschrieben 0) × Bezug (drückt sie aus 1,0; ähnlich 0,7; teilweise 0,4; steht im Gegensatz 0) × unsere Zuversicht, dass das Zitat zur Maxime passt.",
+   "pt": "<strong>Peso da citação w</strong> = verificação (verificada 1,0; provável 0,6; contestada 0,2; não verificada 0; atribuição errada 0) × relação (expressa 1,0; semelhante 0,7; parcial 0,4; contrasta 0) × nossa confiança de que a citação corresponde à máxima.",
+   "ru": "<strong>Вес цитаты w</strong> = проверка (проверена 1,0; вероятна 0,6; спорна 0,2; не проверена 0; ложно приписана 0) × связь (выражает 1,0; близка 0,7; частично 0,4; противоположна 0) × наша уверенность в том, что цитата соответствует максиме.",
+   "zh": "<strong>引文权重 w</strong> = 核实程度（已核实 1.0，较可信 0.6，有争议 0.2，未核实 0，误归属 0）× 关系（直接表达 1.0，相近 0.7，部分相关 0.4，形成对照 0）× 我们对该引文符合这条准则的把握。",
+   "ja": "<strong>引用の重み w</strong> ＝ 検証度（検証済み 1.0、おそらく正しい 0.6、異論あり 0.2、未検証 0、誤った帰属 0）× 関係（そのまま表している 1.0、類似 0.7、部分的 0.4、対照的 0）× その引用が格言に合致するという私たちの確信度。",
+   "hi": "<strong>उद्धरण का भार w</strong> = सत्यापन (सत्यापित 1.0, संभावित 0.6, विवादित 0.2, असत्यापित 0, गलत श्रेय 0) × संबंध (व्यक्त करता है 1.0, मिलता-जुलता 0.7, आंशिक 0.4, विपरीत 0) × यह हमारा भरोसा कि उद्धरण सूक्ति पर सटीक बैठता है।",
+   "ar": "<strong>وزن الاقتباس w</strong> = التحقق (موثَّق 1.0، مرجَّح 0.6، متنازع فيه 0.2، غير موثَّق 0، منسوب خطأً 0) × العلاقة (يعبّر عنها 1.0، مشابه 0.7، جزئي 0.4، مخالف 0) × ثقتنا في أن الاقتباس يناسب الحكمة."
   },
   "terms.q": {
    "en": "<strong>Q</strong> is the sum of all quote weights. It sits under a logarithm, so each extra quote adds a little less than the last.",
    "es": "<strong>Q</strong> es la suma de los pesos de todas las citas. Va dentro de un logaritmo, así que cada cita adicional suma un poco menos que la anterior.",
    "fr": "<strong>Q</strong> est la somme des poids de toutes les citations. Elle est placée sous un logarithme : chaque citation supplémentaire ajoute un peu moins que la précédente.",
-   "zh": "<strong>Q</strong> 是所有引文权重之和。它位于对数之内，所以每多一条引文，增加的分数都比上一条略少。"
+   "de": "<strong>Q</strong> ist die Summe aller Zitatgewichte. Es steht unter einem Logarithmus, sodass jedes weitere Zitat etwas weniger beiträgt als das vorige.",
+   "pt": "<strong>Q</strong> é a soma dos pesos de todas as citações. Fica dentro de um logaritmo, de modo que cada citação a mais soma um pouco menos que a anterior.",
+   "ru": "<strong>Q</strong> — сумма весов всех цитат. Она стоит под логарифмом, поэтому каждая следующая цитата добавляет чуть меньше предыдущей.",
+   "zh": "<strong>Q</strong> 是所有引文权重之和。它位于对数之内，所以每多一条引文，增加的分数都比上一条略少。",
+   "ja": "<strong>Q</strong> はすべての引用の重みの合計です。対数の中に置かれるため、引用が1件増えるごとの加点は、前の1件より少しずつ小さくなります。",
+   "hi": "<strong>Q</strong> सभी उद्धरणों के भारों का योग है। यह लघुगणक के भीतर रहता है, इसलिए हर अतिरिक्त उद्धरण पिछले से थोड़ा कम जोड़ता है।",
+   "ar": "<strong>Q</strong> هو مجموع أوزان الاقتباسات كلها. ويوضع تحت لوغاريتم، فيضيف كل اقتباس إضافي أقل قليلًا مما أضافه سابقه."
   },
   "terms.k": {
    "en": "<strong>K</strong> counts each thinker once, at their strongest quote, under a square root: many voices matter, but with diminishing returns.",
    "es": "<strong>K</strong> cuenta a cada pensador una sola vez, por su cita más sólida, bajo una raíz cuadrada: muchas voces importan, pero con rendimientos decrecientes.",
    "fr": "<strong>K</strong> compte chaque penseur une seule fois, à sa citation la plus solide, sous une racine carrée : la pluralité des voix compte, mais avec des rendements décroissants.",
-   "zh": "<strong>K</strong> 对每位思想家只按其最有力的一句引文计一次，并取平方根：人物多很重要，但边际效益递减。"
+   "de": "<strong>K</strong> zählt jeden Denker einmal, mit seinem stärksten Zitat, unter einer Quadratwurzel: Viele Stimmen zählen, aber mit abnehmendem Ertrag.",
+   "pt": "<strong>K</strong> conta cada pensador uma só vez, por sua citação mais forte, sob uma raiz quadrada: muitas vozes importam, mas com retornos decrescentes.",
+   "ru": "<strong>K</strong> учитывает каждого мыслителя один раз, по его самой сильной цитате, под квадратным корнем: много голосов важно, но отдача от каждого нового убывает.",
+   "zh": "<strong>K</strong> 对每位思想家只按其最有力的一句引文计一次，并取平方根：人物多很重要，但边际效益递减。",
+   "ja": "<strong>K</strong> は各思想家を、その人の最も確かな引用で1回だけ数え、平方根をとったものです。多くの声は重要ですが、増えるほど効果は逓減します。",
+   "hi": "<strong>K</strong> हर विचारक को उसके सबसे मज़बूत उद्धरण के आधार पर केवल एक बार गिनता है, वर्गमूल के भीतर: अनेक आवाज़ें मायने रखती हैं, पर घटते प्रतिफल के साथ।",
+   "ar": "<strong>K</strong> يحسب كل مفكر مرة واحدة، بأقوى اقتباس له، تحت جذر تربيعي: كثرة الأصوات مهمة، لكن بعائد متناقص."
   },
   "terms.t": {
    "en": "<strong>T</strong> adds up the distinct traditions, each counted at its strongest quote, with weight {wt}. A tradition that grew out of another tradition already supporting the maxim (for example Christianity from Judaism) counts half (0.5).",
    "es": "<strong>T</strong> suma las tradiciones distintas, cada una contada por su cita más sólida, con peso {wt}. Una tradición surgida de otra que ya respalda la máxima (por ejemplo, el cristianismo respecto del judaísmo) cuenta la mitad (0,5).",
    "fr": "<strong>T</strong> additionne les traditions distinctes, chacune comptée à sa citation la plus solide, avec un poids de {wt}. Une tradition issue d’une autre qui soutient déjà la maxime (par exemple le christianisme par rapport au judaïsme) compte pour moitié (0,5).",
-   "zh": "<strong>T</strong> 累加不同的传统，每个传统按其最有力的引文计算，权重为 {wt}。若某传统源自另一个已支持该准则的传统（例如基督教源自犹太教），则只计一半（0.5）。"
+   "de": "<strong>T</strong> summiert die verschiedenen Traditionen, jede mit ihrem stärksten Zitat gezählt, mit dem Gewicht {wt}. Eine Tradition, die aus einer anderen hervorgegangen ist, welche die Maxime bereits stützt (etwa das Christentum aus dem Judentum), zählt halb (0,5).",
+   "pt": "<strong>T</strong> soma as tradições distintas, cada uma contada por sua citação mais forte, com peso {wt}. Uma tradição surgida de outra que já respalda a máxima (por exemplo, o cristianismo em relação ao judaísmo) conta pela metade (0,5).",
+   "ru": "<strong>T</strong> суммирует различные традиции, каждую по её самой сильной цитате, с весом {wt}. Традиция, выросшая из другой традиции, уже поддерживающей максиму (например, христианство из иудаизма), учитывается наполовину (0,5).",
+   "zh": "<strong>T</strong> 累加不同的传统，每个传统按其最有力的引文计算，权重为 {wt}。若某传统源自另一个已支持该准则的传统（例如基督教源自犹太教），则只计一半（0.5）。",
+   "ja": "<strong>T</strong> は異なる伝統の数を、それぞれ最も確かな引用で数えて合計し、重み{wt}を掛けたものです。その格言をすでに支持している別の伝統から派生した伝統（たとえばユダヤ教に対するキリスト教）は、半分（0.5）として数えます。",
+   "hi": "<strong>T</strong> अलग-अलग परंपराओं को जोड़ता है, हर एक को उसके सबसे मज़बूत उद्धरण के आधार पर, भार {wt} के साथ। जो परंपरा किसी ऐसी परंपरा से विकसित हुई हो जो पहले से उस सूक्ति का समर्थन करती है (जैसे यहूदी धर्म से ईसाई धर्म), वह आधी (0.5) गिनी जाती है।",
+   "ar": "<strong>T</strong> يجمع التقاليد المتمايزة، كلٌّ منها محسوب بأقوى اقتباس له، بوزن {wt}. والتقليد الذي نشأ من تقليد آخر يدعم الحكمة أصلًا (كالمسيحية من اليهودية) يُحتسب بالنصف (0.5)."
   },
   "terms.r": {
    "en": "<strong>R</strong> is the number of distinct time periods (listed below) with at least one quote weighing 0.3 or more, with weight {wr}.",
    "es": "<strong>R</strong> es el número de épocas distintas (enumeradas abajo) con al menos una cita de peso 0,3 o más, con peso {wr}.",
    "fr": "<strong>R</strong> est le nombre d’époques distinctes (listées plus bas) comptant au moins une citation de poids 0,3 ou plus, avec un poids de {wr}.",
-   "zh": "<strong>R</strong> 是至少有一条权重不低于 0.3 的引文的不同时期（见下文列表）的数量，权重为 {wr}。"
+   "de": "<strong>R</strong> ist die Zahl der verschiedenen Epochen (unten aufgeführt) mit mindestens einem Zitat vom Gewicht 0,3 oder mehr, mit dem Gewicht {wr}.",
+   "pt": "<strong>R</strong> é o número de épocas distintas (listadas abaixo) com pelo menos uma citação de peso 0,3 ou mais, com peso {wr}.",
+   "ru": "<strong>R</strong> — число различных периодов (перечислены ниже), в которых есть хотя бы одна цитата весом 0,3 или больше, с весом {wr}.",
+   "zh": "<strong>R</strong> 是至少有一条权重不低于 0.3 的引文的不同时期（见下文列表）的数量，权重为 {wr}。",
+   "ja": "<strong>R</strong> は、重み0.3以上の引用が少なくとも1件ある異なる時代（下記参照）の数で、重みは{wr}です。",
+   "hi": "<strong>R</strong> उन अलग-अलग कालों (नीचे सूचीबद्ध) की संख्या है जिनमें कम से कम एक उद्धरण का भार 0.3 या अधिक हो, भार {wr} के साथ।",
+   "ar": "<strong>R</strong> هو عدد الحقب الزمنية المتمايزة (المذكورة أدناه) التي فيها اقتباس واحد على الأقل وزنه 0.3 أو أكثر، بوزن {wr}."
   },
   "terms.mr": {
    "en": "<strong>Moral Rank</strong> divides E by the highest E on the site and scales to 100, so the best-supported maxim scores 100. Concepts are not linked to one another yet, so nothing propagates between them.",
    "es": "<strong>Rango moral</strong> divide E entre el E más alto del sitio y lo escala a 100, de modo que la máxima con más respaldo obtiene 100. Las máximas aún no están enlazadas entre sí, así que nada se propaga de una a otra.",
    "fr": "<strong>Rang moral</strong> divise E par le E le plus élevé du site et le ramène sur 100 : la maxime la mieux étayée obtient 100. Les maximes ne sont pas encore reliées entre elles, donc rien ne se propage de l’une à l’autre.",
-   "zh": "<strong>道德排名</strong>将 E 除以全站最高的 E，再换算为 100 分制，因此支持最充分的准则得 100 分。各准则之间尚未相互关联，所以分数不会在它们之间传递。"
+   "de": "<strong>Moralischer Rang</strong> teilt E durch das höchste E auf der Website und skaliert auf 100, sodass die am besten gestützte Maxime 100 erreicht. Die Konzepte sind noch nicht miteinander verknüpft, daher überträgt sich nichts zwischen ihnen.",
+   "pt": "<strong>Ranking moral</strong> divide E pelo maior E do site e o escala para 100, de modo que a máxima com mais respaldo obtém 100. Os conceitos ainda não estão ligados entre si, então nada se propaga de um para outro.",
+   "ru": "<strong>Моральный ранг</strong> — это E, делённое на наибольшее E на сайте и приведённое к шкале до 100, так что максима с самой сильной поддержкой получает 100. Понятия пока не связаны друг с другом, поэтому между ними ничего не передаётся.",
+   "zh": "<strong>道德排名</strong>将 E 除以全站最高的 E，再换算为 100 分制，因此支持最充分的准则得 100 分。各准则之间尚未相互关联，所以分数不会在它们之间传递。",
+   "ja": "<strong>モラルランク</strong> は、Eをサイト内で最も高いEで割り、100を満点とする尺度に換算したものです。したがって、最も裏づけの強い格言が100になります。格言どうしはまだ互いに結びつけられていないため、格言の間でスコアが波及することはありません。",
+   "hi": "<strong>नैतिक रैंक</strong> E को साइट के सबसे ऊँचे E से भाग देकर 100 के पैमाने पर लाती है, ताकि सबसे अधिक समर्थन वाली सूक्ति को 100 मिले। अवधारणाएँ अभी एक-दूसरे से जुड़ी नहीं हैं, इसलिए उनके बीच कुछ भी आगे नहीं बढ़ता।",
+   "ar": "<strong>المرتبة الأخلاقية</strong> تقسم E على أعلى قيمة لـE في الموقع وتحوّلها إلى مقياس من 100، فتنال الحكمة الأقوى سندًا 100. ولم تُربط المفاهيم بعضها ببعض بعد، فلا ينتقل شيء من واحد إلى آخر."
   },
   "legend.verified": {
    "en": "Wording checked against a primary text, a reputable or public-domain translation, or the author’s own book, site or recorded talk.",
    "es": "Texto cotejado con un texto primario, una traducción fiable o de dominio público, o el propio libro, sitio o charla grabada del autor.",
    "fr": "Formulation vérifiée sur un texte source, une traduction reconnue ou du domaine public, ou le livre, le site ou une conférence enregistrée de l’auteur.",
-   "zh": "措辞已对照原始文本、可靠或公有领域译本，或作者本人的书籍、网站或演讲录音核实。"
+   "de": "Wortlaut abgeglichen mit einem Primärtext, einer seriösen oder gemeinfreien Übersetzung oder mit Buch, Website oder aufgezeichnetem Vortrag des Autors selbst.",
+   "pt": "Redação conferida com um texto primário, uma tradução confiável ou de domínio público, ou o próprio livro, site ou palestra gravada do autor.",
+   "ru": "Формулировка сверена с первоисточником, авторитетным переводом или переводом из общественного достояния либо с собственной книгой, сайтом или записанным выступлением автора.",
+   "zh": "措辞已对照原始文本、可靠或公有领域译本，或作者本人的书籍、网站或演讲录音核实。",
+   "ja": "一次文献、信頼できる翻訳またはパブリックドメインの翻訳、あるいは著者自身の著書・サイト・録音された講演と照合して文言を確認したもの。",
+   "hi": "शब्दों का मिलान किसी मूल ग्रंथ, किसी प्रतिष्ठित या सार्वजनिक डोमेन अनुवाद, या लेखक की अपनी पुस्तक, साइट या रिकॉर्ड किए गए व्याख्यान से किया गया है।",
+   "ar": "صيغة مطابَقة لنص أصلي، أو لترجمة موثوقة أو من الملك العام، أو لكتاب المؤلف نفسه أو موقعه أو حديث مسجَّل له."
   },
   "legend.probable": {
    "en": "Wording found only in a reliable secondary source, such as Wikipedia or Wikiquote with a cited work. Counts at 0.6.",
    "es": "Texto encontrado solo en una fuente secundaria fiable, como Wikipedia o Wikiquote con la obra citada. Cuenta 0,6.",
    "fr": "Formulation trouvée seulement dans une source secondaire fiable, comme Wikipédia ou Wikiquote avec l’œuvre citée. Compte pour 0,6.",
-   "zh": "措辞仅见于可靠的二手来源，例如注明出处的维基百科或维基语录。按 0.6 计。"
+   "de": "Wortlaut nur in einer verlässlichen Sekundärquelle gefunden, etwa Wikipedia oder Wikiquote mit Angabe des Werks. Zählt mit 0,6.",
+   "pt": "Redação encontrada apenas numa fonte secundária confiável, como a Wikipédia ou o Wikiquote com a obra citada. Conta 0,6.",
+   "ru": "Формулировка найдена только в надёжном вторичном источнике, например в Википедии или Викицитатнике с указанием произведения. Учитывается с весом 0,6.",
+   "zh": "措辞仅见于可靠的二手来源，例如注明出处的维基百科或维基语录。按 0.6 计。",
+   "ja": "文言が、出典の作品を明記したWikipediaやWikiquoteなど、信頼できる二次資料でのみ確認できたもの。0.6として数えます。",
+   "hi": "शब्द केवल किसी विश्वसनीय द्वितीयक स्रोत में मिले हैं, जैसे Wikipedia या Wikiquote, जहाँ कृति का हवाला दिया गया हो। भार 0.6।",
+   "ar": "صيغة لم توجد إلا في مصدر ثانوي موثوق، مثل ويكيبيديا أو ويكي الاقتباس مع ذكر العمل. تُحتسب بـ0.6."
   },
   "legend.disputed": {
    "en": "Credible sources disagree about who said it or how. Counts at 0.2.",
    "es": "Fuentes fiables no coinciden sobre quién lo dijo o cómo. Cuenta 0,2.",
    "fr": "Des sources sérieuses divergent sur qui l’a dit ou comment. Compte pour 0,2.",
-   "zh": "可靠来源对说话者或措辞意见不一。按 0.2 计。"
+   "de": "Glaubwürdige Quellen sind sich uneins, wer es gesagt hat oder in welcher Form. Zählt mit 0,2.",
+   "pt": "Fontes confiáveis divergem sobre quem disse ou como disse. Conta 0,2.",
+   "ru": "Надёжные источники расходятся в том, кто это сказал или как. Учитывается с весом 0,2.",
+   "zh": "可靠来源对说话者或措辞意见不一。按 0.2 计。",
+   "ja": "誰がどのように言ったかについて、信頼できる資料の間で見解が分かれているもの。0.2として数えます。",
+   "hi": "विश्वसनीय स्रोतों में इस पर मतभेद है कि यह किसने कहा या किस रूप में कहा। भार 0.2।",
+   "ar": "تختلف مصادر موثوقة في قائله أو في صيغته. يُحتسب بـ0.2."
   },
   "legend.unverified": {
    "en": "A popular saying with no traceable origin. Shown, but scores zero.",
    "es": "Un dicho popular sin origen rastreable. Se muestra, pero puntúa cero.",
    "fr": "Un dicton populaire sans origine retrouvable. Affiché, mais compte zéro.",
-   "zh": "无法追溯出处的流行说法。予以展示，但计零分。"
+   "de": "Ein verbreiteter Spruch ohne nachweisbaren Ursprung. Wird angezeigt, zählt aber null.",
+   "pt": "Um dito popular sem origem rastreável. É mostrado, mas pontua zero.",
+   "ru": "Популярное изречение, происхождение которого не прослеживается. Показывается, но получает ноль.",
+   "zh": "无法追溯出处的流行说法。予以展示，但计零分。",
+   "ja": "起源をたどれない、よく知られた言い回し。表示はしますが、スコアは0です。",
+   "hi": "एक लोकप्रिय कहावत जिसका मूल खोजा नहीं जा सकता। दिखाई जाती है, पर उसका स्कोर शून्य है।",
+   "ar": "قول شائع لا يُعرف له أصل. يُعرض، لكن درجته صفر."
   },
   "legend.misattributed": {
    "en": "The saying is real but the attribution is known to be wrong. We show it because people will look for it, record the true origin where known, and give it no weight.",
    "es": "El dicho existe, pero se sabe que la atribución es errónea. Lo mostramos porque la gente lo buscará, indicamos su verdadero origen cuando se conoce y no le damos ningún peso.",
    "fr": "Le dicton existe, mais son attribution est connue pour être fausse. Nous l’affichons parce qu’on le cherchera, nous indiquons sa véritable origine quand elle est connue et nous ne lui donnons aucun poids.",
-   "zh": "这句话确实存在，但已知其归属有误。我们仍予展示，因为人们会搜索它；已知真实出处时会注明，且不计任何权重。"
+   "de": "Der Spruch ist echt, aber die Zuschreibung ist nachweislich falsch. Wir zeigen ihn, weil Leute danach suchen werden, nennen den tatsächlichen Ursprung, soweit bekannt, und geben ihm kein Gewicht.",
+   "pt": "O dito existe, mas sabe-se que a atribuição está errada. Nós o mostramos porque as pessoas vão procurá-lo, registramos a verdadeira origem quando conhecida e não lhe damos nenhum peso.",
+   "ru": "Изречение существует, но известно, что авторство указано неверно. Мы приводим его, потому что его будут искать, указываем настоящее происхождение, если оно известно, и не придаём ему никакого веса.",
+   "zh": "这句话确实存在，但已知其归属有误。我们仍予展示，因为人们会搜索它；已知真实出处时会注明，且不计任何权重。",
+   "ja": "言葉自体は実在しますが、帰属が誤りであると判明しているもの。探す人がいるため表示し、判明している場合は本当の出どころを記録しますが、重みは与えません。",
+   "hi": "कहावत वास्तविक है, पर उसका श्रेय गलत होना ज्ञात है। हम इसे दिखाते हैं क्योंकि लोग इसे खोजेंगे, जहाँ ज्ञात हो वहाँ इसका असली स्रोत दर्ज करते हैं, और इसे कोई भार नहीं देते।",
+   "ar": "القول موجود، لكن نسبته معروف أنها خاطئة. نعرضه لأن الناس سيبحثون عنه، ونذكر أصله الحقيقي إن كان معروفًا، ولا نعطيه أي وزن."
   },
   "formal.title": {
    "en": "Formal proofs in Lean 4 — 42 Maxims",
    "es": "Demostraciones formales en Lean 4 — 42 Maxims",
    "fr": "Preuves formelles en Lean 4 — 42 Maxims",
-   "zh": "Lean 4 形式化证明 — 42 Maxims"
+   "de": "Formale Beweise in Lean 4 — 42 Maxims",
+   "pt": "Provas formais em Lean 4 — 42 Maxims",
+   "ru": "Формальные доказательства на Lean 4 — 42 Maxims",
+   "zh": "Lean 4 形式化证明 — 42 Maxims",
+   "ja": "Lean 4による形式的証明 — 42 Maxims",
+   "hi": "Lean 4 में औपचारिक प्रमाण — 42 Maxims",
+   "ar": "براهين صورية في Lean 4 — 42 Maxims"
   },
   "formal.desc": {
    "en": "Lean 4 proofs about how the 42 Maxims ranking works, and a small logical model of person-to-person maxims. Logical structure, not moral truth.",
    "es": "Demostraciones en Lean 4 sobre cómo funciona la clasificación de 42 Maxims y un pequeño modelo lógico de máximas entre personas. Estructura lógica, no verdad moral.",
    "fr": "Des preuves en Lean 4 sur le fonctionnement du classement de 42 Maxims et un petit modèle logique de maximes entre personnes. Structure logique, non vérité morale.",
-   "zh": "关于 42 Maxims 排名如何运作的 Lean 4 证明，以及一个关于人际准则的小型逻辑模型。检验的是逻辑结构，而非道德真理。"
+   "de": "Lean-4-Beweise darüber, wie die Rangliste von 42 Maxims funktioniert, und ein kleines logisches Modell zwischenmenschlicher Maximen. Logische Struktur, keine moralische Wahrheit.",
+   "pt": "Provas em Lean 4 sobre como funciona a classificação do 42 Maxims e um pequeno modelo lógico de máximas entre pessoas. Estrutura lógica, não verdade moral.",
+   "ru": "Доказательства на Lean 4 о том, как устроено ранжирование 42 Maxims, и небольшая логическая модель максим об отношениях между людьми. Логическая структура, а не нравственная истина.",
+   "zh": "关于 42 Maxims 排名如何运作的 Lean 4 证明，以及一个关于人际准则的小型逻辑模型。检验的是逻辑结构，而非道德真理。",
+   "ja": "42 Maximsの順位づけの仕組みについてのLean 4による証明と、人と人との間の格言を扱う小さな論理モデル。示すのは論理構造であり、道徳的な真理ではありません。",
+   "hi": "42 Maxims की रैंकिंग कैसे काम करती है, इस पर Lean 4 में प्रमाण, और व्यक्ति-से-व्यक्ति संबंधी सूक्तियों का एक छोटा तार्किक मॉडल। तार्किक संरचना, नैतिक सत्य नहीं।",
+   "ar": "براهين في Lean 4 حول طريقة عمل ترتيب 42 Maxims، ونموذج منطقي صغير لحِكم التعامل بين الناس. بنية منطقية، لا حقيقة أخلاقية."
   },
   "formal.intro": {
    "en": "<h1>Formal proofs in Lean 4</h1><p class=\"note\"><strong>What this is, and what it is not.</strong> These proofs check <em>logical structure</em>: how the Moral Rank is computed, and what follows from what when a few maxims are written as precise rules. They do not prove that any maxim is true, wise or good. Moral Rank measures how widely traditions agree on an idea, not whether the idea is right.</p><p>Lean 4 is a proof assistant: a computer program checks every step of every proof, so a proof either holds or the build fails. Everything lives in the <a href=\"{lean}\">lean/ folder</a> of this site’s repository. It has two parts: proofs about the ranking procedure, and a small logical model of {n} person-to-person maxims. There are no unproved steps and no added axioms. The theorem statements below are in English, as written in the Lean sources; the full list is also available as data: <a href=\"{json}\">theorems.json</a>.</p>",
    "es": "<h1>Demostraciones formales en Lean 4</h1><p class=\"note\"><strong>Qué es esto y qué no es.</strong> Estas demostraciones comprueban la <em>estructura lógica</em>: cómo se calcula el Rango moral y qué se sigue de qué cuando unas pocas máximas se escriben como reglas precisas. No demuestran que ninguna máxima sea verdadera, sabia o buena. El Rango moral mide cuánto coinciden las tradiciones en una idea, no si la idea es correcta.</p><p>Lean 4 es un asistente de demostración: un programa comprueba cada paso de cada demostración, de modo que una demostración o se sostiene o la compilación falla. Todo está en la <a href=\"{lean}\">carpeta lean/</a> del repositorio de este sitio. Tiene dos partes: demostraciones sobre el procedimiento de clasificación y un pequeño modelo lógico de {n} máximas sobre cómo nos tratamos. No hay pasos sin demostrar ni axiomas añadidos. Los enunciados de los teoremas que siguen están en inglés, tal como figuran en el código Lean; la lista completa también está disponible como datos: <a href=\"{json}\">theorems.json</a>.</p>",
    "fr": "<h1>Preuves formelles en Lean 4</h1><p class=\"note\"><strong>Ce que c’est, et ce que ce n’est pas.</strong> Ces preuves vérifient une <em>structure logique</em> : comment le Rang moral est calculé, et ce qui découle de quoi quand quelques maximes sont écrites comme des règles précises. Elles ne prouvent pas qu’une maxime soit vraie, sage ou bonne. Le Rang moral mesure à quel point les traditions s’accordent sur une idée, pas si cette idée est juste.</p><p>Lean 4 est un assistant de preuve : un programme vérifie chaque étape de chaque preuve, si bien qu’une preuve tient ou que la compilation échoue. Tout se trouve dans le <a href=\"{lean}\">dossier lean/</a> du dépôt de ce site. Il comprend deux parties : des preuves sur la procédure de classement, et un petit modèle logique de {n} maximes sur nos rapports aux autres. Il n’y a aucune étape non démontrée ni aucun axiome ajouté. Les énoncés des théorèmes ci-dessous sont en anglais, tels qu’ils figurent dans le code Lean ; la liste complète existe aussi sous forme de données : <a href=\"{json}\">theorems.json</a>.</p>",
-   "zh": "<h1>Lean 4 形式化证明</h1><p class=\"note\"><strong>这是什么，不是什么。</strong>这些证明检验的是<em>逻辑结构</em>：道德排名如何计算，以及把几条准则写成精确规则后，哪些结论可以从哪些前提推出。它们并不证明任何准则是真的、明智的或善的。道德排名衡量的是各传统在一个观念上的一致程度，而不是这个观念是否正确。</p><p>Lean 4 是一种证明助手：由计算机程序检查每个证明的每一步，所以证明要么成立，要么构建失败。全部内容都在本站代码库的 <a href=\"{lean}\">lean/ 文件夹</a>中，分为两部分：关于排名程序的证明，以及一个关于 {n} 条人际准则的小型逻辑模型。其中没有未经证明的步骤，也没有额外添加的公理。下列定理陈述保留 Lean 源代码中的英文原文；完整列表也以数据形式提供：<a href=\"{json}\">theorems.json</a>。</p>"
+   "de": "<h1>Formale Beweise in Lean 4</h1><p class=\"note\"><strong>Was das ist und was nicht.</strong> Diese Beweise prüfen <em>logische Struktur</em>: wie der Moralische Rang berechnet wird und was woraus folgt, wenn einige Maximen als präzise Regeln formuliert werden. Sie beweisen nicht, dass irgendeine Maxime wahr, weise oder gut ist. Der Moralische Rang misst, wie weit Traditionen in einer Idee übereinstimmen, nicht, ob die Idee richtig ist.</p><p>Lean 4 ist ein Beweisassistent: Ein Computerprogramm prüft jeden Schritt jedes Beweises, sodass ein Beweis entweder gilt oder der Build fehlschlägt. Alles liegt im <a href=\"{lean}\">Ordner lean/</a> des Repositorys dieser Website. Es besteht aus zwei Teilen: Beweisen über das Ranglistenverfahren und einem kleinen logischen Modell von {n} zwischenmenschlichen Maximen. Es gibt keine unbewiesenen Schritte und keine zusätzlichen Axiome. Die folgenden Theoremaussagen sind auf Englisch, so wie sie in den Lean-Quellen stehen; die vollständige Liste gibt es auch als Daten: <a href=\"{json}\">theorems.json</a>.</p>",
+   "pt": "<h1>Provas formais em Lean 4</h1><p class=\"note\"><strong>O que isto é, e o que não é.</strong> Estas provas verificam a <em>estrutura lógica</em>: como o Ranking moral é calculado e o que decorre do quê quando algumas máximas são escritas como regras precisas. Elas não provam que alguma máxima seja verdadeira, sábia ou boa. O Ranking moral mede o quanto as tradições concordam sobre uma ideia, não se a ideia é correta.</p><p>Lean 4 é um assistente de provas: um programa de computador verifica cada passo de cada prova, de modo que uma prova ou se sustenta ou a compilação falha. Tudo está na <a href=\"{lean}\">pasta lean/</a> do repositório deste site. Há duas partes: provas sobre o procedimento de classificação e um pequeno modelo lógico de {n} máximas sobre como tratamos uns aos outros. Não há passos sem prova nem axiomas acrescentados. Os enunciados dos teoremas abaixo estão em inglês, como escritos no código Lean; a lista completa também está disponível como dados: <a href=\"{json}\">theorems.json</a>.</p>",
+   "ru": "<h1>Формальные доказательства на Lean 4</h1><p class=\"note\"><strong>Что это такое и чем это не является.</strong> Эти доказательства проверяют <em>логическую структуру</em>: как вычисляется Моральный ранг и что из чего следует, если несколько максим записать в виде точных правил. Они не доказывают, что какая-либо максима истинна, мудра или хороша. Моральный ранг измеряет, насколько широко традиции сходятся в какой-то мысли, а не то, верна ли она.</p><p>Lean 4 — это система интерактивного доказательства: компьютерная программа проверяет каждый шаг каждого доказательства, так что доказательство либо верно, либо сборка завершается ошибкой. Всё находится в <a href=\"{lean}\">папке lean/</a> репозитория сайта. Там две части: доказательства о процедуре ранжирования и небольшая логическая модель максим об отношениях между людьми (их {n}). Недоказанных шагов и добавленных аксиом нет. Формулировки теорем ниже приведены на английском, как в исходном коде Lean; полный список доступен также в виде данных: <a href=\"{json}\">theorems.json</a>.</p>",
+   "zh": "<h1>Lean 4 形式化证明</h1><p class=\"note\"><strong>这是什么，不是什么。</strong>这些证明检验的是<em>逻辑结构</em>：道德排名如何计算，以及把几条准则写成精确规则后，哪些结论可以从哪些前提推出。它们并不证明任何准则是真的、明智的或善的。道德排名衡量的是各传统在一个观念上的一致程度，而不是这个观念是否正确。</p><p>Lean 4 是一种证明助手：由计算机程序检查每个证明的每一步，所以证明要么成立，要么构建失败。全部内容都在本站代码库的 <a href=\"{lean}\">lean/ 文件夹</a>中，分为两部分：关于排名程序的证明，以及一个关于 {n} 条人际准则的小型逻辑模型。其中没有未经证明的步骤，也没有额外添加的公理。下列定理陈述保留 Lean 源代码中的英文原文；完整列表也以数据形式提供：<a href=\"{json}\">theorems.json</a>。</p>",
+   "ja": "<h1>Lean 4による形式的証明</h1><p class=\"note\"><strong>これが何であり、何でないか。</strong> これらの証明が確かめるのは<em>論理構造</em>です。つまり、モラルランクがどのように計算されるか、そしていくつかの格言を厳密な規則として書いたときに何から何が導かれるか、ということです。どの格言についても、それが真である、賢明である、善いということを証明するものではありません。モラルランクが測るのは、ある考えについて伝統がどれほど広く一致しているかであり、その考えが正しいかどうかではありません。</p><p>Lean 4は証明支援系です。すべての証明のすべてのステップをコンピュータープログラムが確認するため、証明は成り立つか、さもなければビルドが失敗するかのどちらかです。すべては、このサイトのリポジトリの<a href=\"{lean}\">lean/フォルダー</a>にあります。内容は2部構成で、順位づけの手順についての証明と、人と人との間の{n}の格言を扱う小さな論理モデルです。証明されていないステップも、追加された公理もありません。以下の定理の記述は、Leanのソースに書かれているとおり英語のままです。全一覧はデータとしても利用できます：<a href=\"{json}\">theorems.json</a>。</p>",
+   "hi": "<h1>Lean 4 में औपचारिक प्रमाण</h1><p class=\"note\"><strong>यह क्या है, और क्या नहीं है।</strong> ये प्रमाण <em>तार्किक संरचना</em> की जाँच करते हैं: नैतिक रैंक की गणना कैसे होती है, और जब कुछ सूक्तियों को सटीक नियमों के रूप में लिखा जाता है तो किससे क्या निकलता है। ये यह सिद्ध नहीं करते कि कोई सूक्ति सत्य, बुद्धिमत्तापूर्ण या अच्छी है। नैतिक रैंक यह मापती है कि परंपराएँ किसी विचार पर कितनी व्यापक रूप से सहमत हैं, यह नहीं कि विचार सही है या नहीं।</p><p>Lean 4 एक प्रमाण-सहायक है: एक कंप्यूटर प्रोग्राम हर प्रमाण का हर चरण जाँचता है, इसलिए या तो प्रमाण टिकता है या बिल्ड विफल हो जाता है। सब कुछ इस साइट की रिपॉज़िटरी के <a href=\"{lean}\">lean/ फ़ोल्डर</a> में है। इसके दो भाग हैं: रैंकिंग प्रक्रिया के बारे में प्रमाण, और व्यक्ति-से-व्यक्ति संबंधी {n} सूक्तियों का एक छोटा तार्किक मॉडल। इसमें न कोई असिद्ध चरण है, न कोई जोड़ा गया स्वयंसिद्ध। नीचे प्रमेयों के कथन अंग्रेज़ी में हैं, जैसे वे Lean स्रोतों में लिखे गए हैं; पूरी सूची डेटा के रूप में भी उपलब्ध है: <a href=\"{json}\">theorems.json</a>।</p>",
+   "ar": "<h1>براهين صورية في Lean 4</h1><p class=\"note\"><strong>ما هذا، وما ليس هو.</strong> تتحقق هذه البراهين من <em>البنية المنطقية</em>: كيف تُحسب المرتبة الأخلاقية، وما الذي يلزم عن ماذا حين تُكتب بضع حِكم في صورة قواعد دقيقة. وهي لا تُثبت أن أي حكمة صحيحة أو حكيمة أو خيّرة. فالمرتبة الأخلاقية تقيس مدى اتفاق التقاليد على فكرة، لا صواب الفكرة.</p><p>Lean 4 مساعد براهين: برنامج حاسوبي يتحقق من كل خطوة في كل برهان، فإما أن يصمد البرهان وإما أن يفشل البناء. وكل شيء موجود في <a href=\"{lean}\">مجلد lean/</a> في مستودع هذا الموقع. وله جزءان: براهين حول إجراء الترتيب، ونموذج منطقي صغير لـ{n} من حِكم التعامل بين الناس. لا توجد خطوات غير مُثبتة ولا مسلّمات مضافة. نصوص المبرهنات أدناه بالإنجليزية كما كُتبت في مصادر Lean، والقائمة الكاملة متاحة أيضًا بوصفها بيانات: <a href=\"{json}\">theorems.json</a>.</p>"
   },
   "formal.h.ranking": {
    "en": "Part A: the ranking procedure",
    "es": "Parte A: el procedimiento de clasificación",
    "fr": "Partie A : la procédure de classement",
-   "zh": "A 部分：排名程序"
+   "de": "Teil A: das Ranglistenverfahren",
+   "pt": "Parte A: o procedimento de classificação",
+   "ru": "Часть A: процедура ранжирования",
+   "zh": "A 部分：排名程序",
+   "ja": "第1部：順位づけの手順",
+   "hi": "भाग A: रैंकिंग प्रक्रिया",
+   "ar": "الجزء أ: إجراء الترتيب"
   },
   "formal.p.ranking": {
    "en": "The evidence score, Moral Rank, the sort order and the choice of The 42 are written in Lean exactly as the Method page and the site’s code describe them, and these properties are proved for every possible input. An automatic test checks that the Lean code gives the same scores, order and 42 as the site’s Python code.",
    "es": "La puntuación de evidencia, el Rango moral, el orden y la selección de Las 42 están escritos en Lean tal como los describen la página de Método y el código del sitio, y estas propiedades están demostradas para cualquier entrada posible. Una prueba automática comprueba que el código Lean da las mismas puntuaciones, el mismo orden y las mismas 42 que el código Python del sitio.",
    "fr": "L’indice de preuve, le Rang moral, l’ordre de tri et le choix des 42 sont écrits en Lean exactement comme les décrivent la page Méthode et le code du site, et ces propriétés sont démontrées pour toute entrée possible. Un test automatique vérifie que le code Lean donne les mêmes scores, le même ordre et les mêmes 42 que le code Python du site.",
-   "zh": "证据分、道德排名、排序以及 42 条准则的选取，都按照“方法”页面和本站代码的描述原样写进 Lean，并对所有可能的输入证明了这些性质。一项自动测试检查 Lean 代码给出的分数、顺序和 42 条准则与本站的 Python 代码完全一致。"
+   "de": "Die Evidenzwertung, der Moralische Rang, die Sortierung und die Auswahl der 42 sind in Lean genau so formuliert, wie die Methodenseite und der Code der Website sie beschreiben, und diese Eigenschaften sind für jede mögliche Eingabe bewiesen. Ein automatischer Test prüft, dass der Lean-Code dieselben Wertungen, dieselbe Reihenfolge und dieselben 42 liefert wie der Python-Code der Website.",
+   "pt": "A pontuação de evidência, o Ranking moral, a ordem e a escolha de As 42 estão escritos em Lean exatamente como a página Método e o código do site os descrevem, e estas propriedades são provadas para qualquer entrada possível. Um teste automático confere se o código Lean dá as mesmas pontuações, a mesma ordem e as mesmas 42 que o código Python do site.",
+   "ru": "Оценка доказательности, Моральный ранг, порядок сортировки и отбор Списка 42 записаны на Lean в точности так, как их описывают страница «Метод» и код сайта, и эти свойства доказаны для любых возможных входных данных. Автоматический тест проверяет, что код на Lean даёт те же оценки, тот же порядок и тот же Список 42, что и код сайта на Python.",
+   "zh": "证据分、道德排名、排序以及 42 条准则的选取，都按照“方法”页面和本站代码的描述原样写进 Lean，并对所有可能的输入证明了这些性质。一项自动测试检查 Lean 代码给出的分数、顺序和 42 条准则与本站的 Python 代码完全一致。",
+   "ja": "エビデンススコア、モラルランク、並び順、そして42選の選定は、評価方法のページとサイトのコードの記述どおりにLeanで書かれており、これらの性質はあらゆる入力について証明されています。Leanのコードがサイトのコードと同じスコア、順序、42選を出すことは、自動テストで確認しています。",
+   "hi": "साक्ष्य स्कोर, नैतिक रैंक, क्रम और शीर्ष 42 का चयन Lean में ठीक वैसे ही लिखे गए हैं जैसे पद्धति पृष्ठ और साइट का कोड उनका वर्णन करते हैं, और ये गुण हर संभव इनपुट के लिए सिद्ध किए गए हैं। एक स्वचालित परीक्षण जाँचता है कि Lean कोड वही स्कोर, वही क्रम और वही 42 देता है जो साइट का Python कोड देता है।",
+   "ar": "درجة الأدلة والمرتبة الأخلاقية وترتيب الفرز واختيار قائمة الـ42 مكتوبة في Lean تمامًا كما تصفها صفحة المنهج وشيفرة الموقع، وهذه الخصائص مُثبتة لكل مدخل ممكن. ويتحقق اختبار آلي من أن شيفرة Lean تعطي الدرجات والترتيب وقائمة الـ42 نفسها التي تعطيها شيفرة Python في الموقع."
   },
   "formal.h.deontic": {
    "en": "Part B: what follows from what",
    "es": "Parte B: qué se sigue de qué",
    "fr": "Partie B : ce qui découle de quoi",
-   "zh": "B 部分：什么推出什么"
+   "de": "Teil B: was woraus folgt",
+   "pt": "Parte B: o que decorre do quê",
+   "ru": "Часть B: что из чего следует",
+   "zh": "B 部分：什么推出什么",
+   "ja": "第2部：何から何が導かれるか",
+   "hi": "भाग B: किससे क्या निकलता है",
+   "ar": "الجزء ب: ما الذي يلزم عن ماذا"
   },
   "formal.p.deontic": {
    "en": "<p>A few maxims about how we treat each other are written as precise rules in a small model of people, acts and duties. Three kinds of result come out of it:</p><ul><li><strong>Conditional derivations.</strong> The golden rule leads to honesty, kindness in speech and doing no harm only together with an extra assumption about what people want. The golden rule alone does not prove them, and that is proved too.</li><li><strong>Conflicts.</strong> Read without conditions, some maxims contradict each other: always answering truthfully against always speaking kindly, or forgiving against doing what is just. Lean proves that no choice can satisfy them all.</li><li><strong>Consistency.</strong> With the boundary made explicit, by the site’s own wording or by a stated priority, the same maxims can all be met. Lean shows this by building a concrete example.</li></ul><p>The readings and priorities are our modelling choices: they make the structure visible, they do not settle what is right.</p>",
    "es": "<p>Unas pocas máximas sobre cómo nos tratamos se escriben como reglas precisas en un pequeño modelo de personas, actos y deberes. De ahí salen tres tipos de resultado:</p><ul><li><strong>Derivaciones condicionales.</strong> La regla de oro lleva a la honestidad, a la amabilidad al hablar y a no hacer daño solo junto con un supuesto adicional sobre lo que la gente quiere. La regla de oro por sí sola no los demuestra, y eso también está demostrado.</li><li><strong>Conflictos.</strong> Leídas sin condiciones, algunas máximas se contradicen: responder siempre con la verdad frente a hablar siempre con amabilidad, o perdonar frente a hacer lo que es justo. Lean demuestra que ninguna elección puede cumplirlas todas.</li><li><strong>Coherencia.</strong> Si el límite se hace explícito, con la propia redacción del sitio o con una prioridad declarada, esas mismas máximas pueden cumplirse a la vez. Lean lo muestra construyendo un ejemplo concreto.</li></ul><p>Las lecturas y prioridades son decisiones de modelado nuestras: hacen visible la estructura, no zanjan qué es lo correcto.</p>",
    "fr": "<p>Quelques maximes sur la façon de nous traiter les uns les autres sont écrites comme des règles précises dans un petit modèle de personnes, d’actes et de devoirs. Il en ressort trois sortes de résultats :</p><ul><li><strong>Dérivations conditionnelles.</strong> La règle d’or mène à l’honnêteté, à la bienveillance en paroles et à ne pas nuire seulement si l’on ajoute une hypothèse sur ce que veulent les gens. La règle d’or seule ne les démontre pas, et cela aussi est démontré.</li><li><strong>Conflits.</strong> Lues sans conditions, certaines maximes se contredisent : toujours répondre avec vérité contre toujours parler avec bienveillance, ou pardonner contre faire ce qui est juste. Lean démontre qu’aucun choix ne peut toutes les satisfaire.</li><li><strong>Cohérence.</strong> Quand la limite est rendue explicite, par la formulation même du site ou par une priorité déclarée, ces mêmes maximes peuvent toutes être respectées. Lean le montre en construisant un exemple concret.</li></ul><p>Les lectures et les priorités sont nos choix de modélisation : elles rendent la structure visible, elles ne tranchent pas ce qui est juste.</p>",
-   "zh": "<p>几条关于如何待人的准则，在一个由人、行为和义务构成的小型模型中被写成精确规则。由此得出三类结果：</p><ul><li><strong>有条件的推导。</strong>只有加上一条关于人们意愿的额外假设，黄金法则才能推出诚实、言语友善和不伤害。单凭黄金法则推不出这些，这一点也已证明。</li><li><strong>冲突。</strong>如果不加条件地理解，有些准则会互相矛盾：总是如实回答与总是说话友善，或宽恕与行公义。Lean 证明没有任何选择能同时满足它们。</li><li><strong>一致性。</strong>一旦把界限说清楚，无论是依照本站自己的措辞还是一个明确的优先次序，这些准则就能同时得到满足。Lean 通过构造一个具体例子来说明这一点。</li></ul><p>这些解读和优先次序是我们的建模选择：它们让结构清晰可见，却不裁定何为正确。</p>"
+   "de": "<p>Einige Maximen darüber, wie wir miteinander umgehen, sind als präzise Regeln in einem kleinen Modell aus Personen, Handlungen und Pflichten formuliert. Daraus ergeben sich drei Arten von Ergebnissen:</p><ul><li><strong>Bedingte Ableitungen.</strong> Die Goldene Regel führt zu Ehrlichkeit, freundlicher Rede und dem Verzicht auf Schaden nur zusammen mit einer zusätzlichen Annahme darüber, was Menschen wollen. Die Goldene Regel allein beweist sie nicht, und auch das ist bewiesen.</li><li><strong>Konflikte.</strong> Ohne Bedingungen gelesen, widersprechen sich manche Maximen: immer wahrheitsgemäß antworten gegenüber immer freundlich sprechen, oder vergeben gegenüber tun, was gerecht ist. Lean beweist, dass keine Wahl sie alle erfüllen kann.</li><li><strong>Widerspruchsfreiheit.</strong> Wird die Grenze ausdrücklich gemacht, durch den Wortlaut der Website selbst oder durch eine festgelegte Priorität, lassen sich dieselben Maximen alle zugleich erfüllen. Lean zeigt das, indem es ein konkretes Beispiel konstruiert.</li></ul><p>Die Lesarten und Prioritäten sind unsere Modellierungsentscheidungen: Sie machen die Struktur sichtbar, sie entscheiden nicht, was richtig ist.</p>",
+   "pt": "<p>Algumas máximas sobre como tratamos uns aos outros são escritas como regras precisas num pequeno modelo de pessoas, atos e deveres. Dele saem três tipos de resultado:</p><ul><li><strong>Derivações condicionais.</strong> A regra de ouro leva à honestidade, à gentileza no falar e a não causar dano somente junto com um pressuposto adicional sobre o que as pessoas querem. A regra de ouro sozinha não os prova, e isso também está provado.</li><li><strong>Conflitos.</strong> Lidas sem condições, algumas máximas se contradizem: responder sempre com a verdade contra falar sempre com gentileza, ou perdoar contra fazer o que é justo. O Lean prova que nenhuma escolha pode satisfazer todas elas.</li><li><strong>Coerência.</strong> Com o limite explicitado, pela própria redação do site ou por uma prioridade declarada, essas mesmas máximas podem ser todas cumpridas. O Lean mostra isso construindo um exemplo concreto.</li></ul><p>As leituras e prioridades são escolhas nossas de modelagem: tornam a estrutura visível, não decidem o que é certo.</p>",
+   "ru": "<p>Несколько максим о том, как мы обращаемся друг с другом, записаны в виде точных правил в небольшой модели людей, поступков и обязанностей. Из неё получаются результаты трёх видов:</p><ul><li><strong>Условные выводы.</strong> Золотое правило ведёт к честности, доброжелательной речи и непричинению вреда только вместе с дополнительным допущением о том, чего хотят люди. Одно золотое правило их не доказывает, и это тоже доказано.</li><li><strong>Конфликты.</strong> Если читать без оговорок, некоторые максимы противоречат друг другу: всегда отвечать правдиво и всегда говорить доброжелательно, прощать и поступать справедливо. Lean доказывает, что никакой выбор не может удовлетворить их все.</li><li><strong>Совместность.</strong> Если границу сделать явной — собственной формулировкой сайта или заявленным приоритетом, — те же максимы можно выполнить одновременно. Lean показывает это, строя конкретный пример.</li></ul><p>Прочтения и приоритеты — это наши решения при моделировании: они делают структуру видимой, но не решают, что правильно.</p>",
+   "zh": "<p>几条关于如何待人的准则，在一个由人、行为和义务构成的小型模型中被写成精确规则。由此得出三类结果：</p><ul><li><strong>有条件的推导。</strong>只有加上一条关于人们意愿的额外假设，黄金法则才能推出诚实、言语友善和不伤害。单凭黄金法则推不出这些，这一点也已证明。</li><li><strong>冲突。</strong>如果不加条件地理解，有些准则会互相矛盾：总是如实回答与总是说话友善，或宽恕与行公义。Lean 证明没有任何选择能同时满足它们。</li><li><strong>一致性。</strong>一旦把界限说清楚，无论是依照本站自己的措辞还是一个明确的优先次序，这些准则就能同时得到满足。Lean 通过构造一个具体例子来说明这一点。</li></ul><p>这些解读和优先次序是我们的建模选择：它们让结构清晰可见，却不裁定何为正确。</p>",
+   "ja": "<p>人と人との接し方に関するいくつかの格言を、人・行為・義務からなる小さなモデルの中で、厳密な規則として記述しています。そこから3種類の結果が得られます。</p><ul><li><strong>条件付きの導出。</strong> 黄金律から誠実さ、言葉の優しさ、害をなさないことが導かれるのは、人々が何を望むかについての追加の仮定がある場合に限られます。黄金律だけではそれらを証明できないことも、あわせて証明されています。</li><li><strong>矛盾。</strong> 条件をつけずに読むと、いくつかの格言は互いに矛盾します。常に正直に答えることと常に優しく話すこと、あるいは赦すことと正しいことを行うことです。どのような選択をしてもそれらすべてを満たすことはできないと、Leanは証明します。</li><li><strong>無矛盾性。</strong> サイト自身の表現や明示した優先順位によって境界をはっきりさせれば、同じ格言をすべて同時に満たすことができます。Leanは具体例を構成することでこれを示します。</li></ul><p>どう読むか、どう優先するかは、私たちのモデル化上の選択です。それらは構造を見えるようにするものであって、何が正しいかを決めるものではありません。</p>",
+   "hi": "<p>हम एक-दूसरे से कैसा व्यवहार करें, इस बारे में कुछ सूक्तियों को लोगों, कार्यों और कर्तव्यों के एक छोटे मॉडल में सटीक नियमों के रूप में लिखा गया है। इससे तीन तरह के परिणाम निकलते हैं:</p><ul><li><strong>सशर्त व्युत्पत्तियाँ।</strong> स्वर्णिम नियम ईमानदारी, वाणी में दयालुता और किसी को हानि न पहुँचाने तक केवल तभी ले जाता है जब उसके साथ यह अतिरिक्त धारणा भी हो कि लोग क्या चाहते हैं। अकेला स्वर्णिम नियम इन्हें सिद्ध नहीं करता, और यह भी सिद्ध किया गया है।</li><li><strong>टकराव।</strong> बिना शर्तों के पढ़ने पर कुछ सूक्तियाँ एक-दूसरे का खंडन करती हैं: हमेशा सच-सच उत्तर देना बनाम हमेशा दयालुता से बोलना, या क्षमा करना बनाम न्यायसंगत कार्य करना। Lean सिद्ध करता है कि कोई भी चुनाव इन सबको एक साथ पूरा नहीं कर सकता।</li><li><strong>संगति।</strong> जब सीमा स्पष्ट कर दी जाती है, साइट के अपने शब्दों से या किसी घोषित प्राथमिकता से, तो वही सूक्तियाँ एक साथ पूरी हो सकती हैं। Lean यह एक ठोस उदाहरण बनाकर दिखाता है।</li></ul><p>ये व्याख्याएँ और प्राथमिकताएँ मॉडल बनाने के हमारे अपने निर्णय हैं: ये संरचना को दृश्य बनाती हैं, यह तय नहीं करतीं कि सही क्या है।</p>",
+   "ar": "<p>تُكتب بضع حِكم عن كيفية تعامل بعضنا مع بعض في صورة قواعد دقيقة ضمن نموذج صغير من الأشخاص والأفعال والواجبات. وتنتج عنه ثلاثة أنواع من النتائج:</p><ul><li><strong>اشتقاقات مشروطة.</strong> القاعدة الذهبية تؤدي إلى الصدق ولطف الكلام وعدم الإيذاء، لكن فقط مع افتراض إضافي حول ما يريده الناس. والقاعدة الذهبية وحدها لا تُثبتها، وهذا مُثبت أيضًا.</li><li><strong>تعارضات.</strong> إذا قُرئت بعض الحِكم بلا شروط تناقض بعضها: الإجابة الصادقة دائمًا في مقابل الكلام اللطيف دائمًا، أو العفو في مقابل فعل ما هو عادل. ويُثبت Lean أنه لا يوجد خيار يحققها جميعًا.</li><li><strong>اتساق.</strong> إذا جُعل الحدّ صريحًا، بصياغة الموقع نفسها أو بأولوية معلنة، أمكن تحقيق هذه الحِكم نفسها معًا. ويبيّن Lean ذلك ببناء مثال ملموس.</li></ul><p>القراءات والأولويات اختيارات منا في النمذجة: تجعل البنية مرئية، ولا تحسم ما هو الصواب.</p>"
   },
   "formal.h.assump": {
    "en": "Bridging assumptions",
    "es": "Supuestos de enlace",
    "fr": "Hypothèses de liaison",
-   "zh": "衔接假设"
+   "de": "Brückenannahmen",
+   "pt": "Pressupostos de ligação",
+   "ru": "Связующие допущения",
+   "zh": "衔接假设",
+   "ja": "橋渡しの仮定",
+   "hi": "जोड़ने वाली धारणाएँ",
+   "ar": "افتراضات الربط"
   },
   "formal.h.maxims": {
    "en": "The maxims in the model",
    "es": "Las máximas del modelo",
    "fr": "Les maximes du modèle",
-   "zh": "模型中的准则"
+   "de": "Die Maximen im Modell",
+   "pt": "As máximas do modelo",
+   "ru": "Максимы в модели",
+   "zh": "模型中的准则",
+   "ja": "モデルに含まれる格言",
+   "hi": "मॉडल में शामिल सूक्तियाँ",
+   "ar": "الحِكم في النموذج"
   },
   "formal.h.not": {
    "en": "What is not claimed",
    "es": "Lo que no se afirma",
    "fr": "Ce qui n’est pas affirmé",
-   "zh": "我们没有主张什么"
+   "de": "Was nicht behauptet wird",
+   "pt": "O que não se afirma",
+   "ru": "Чего мы не утверждаем",
+   "zh": "我们没有主张什么",
+   "ja": "主張していないこと",
+   "hi": "क्या दावा नहीं किया जाता",
+   "ar": "ما لا ندّعيه"
   },
   "formal.not": {
    "en": "<ul><li>That any maxim is true, or that one tradition’s version is better than another’s.</li><li>That a high Moral Rank means a maxim is right: the proofs are about how the score is computed.</li><li>That the golden rule alone implies honesty or kindness: it does only with the assumptions listed.</li><li>That the priorities used to resolve conflicts are the correct ones: they are one consistent choice, shown to be possible.</li></ul>",
    "es": "<ul><li>Que alguna máxima sea verdadera, o que la versión de una tradición sea mejor que la de otra.</li><li>Que un Rango moral alto signifique que una máxima es correcta: las demostraciones tratan de cómo se calcula la puntuación.</li><li>Que la regla de oro por sí sola implique honestidad o amabilidad: solo lo hace con los supuestos indicados.</li><li>Que las prioridades usadas para resolver conflictos sean las correctas: son una elección coherente, cuya posibilidad se demuestra.</li></ul>",
    "fr": "<ul><li>Qu’une maxime soit vraie, ou que la version d’une tradition vaille mieux que celle d’une autre.</li><li>Qu’un Rang moral élevé signifie qu’une maxime est juste : les preuves portent sur la façon dont le score est calculé.</li><li>Que la règle d’or seule implique l’honnêteté ou la bienveillance : elle ne le fait qu’avec les hypothèses indiquées.</li><li>Que les priorités utilisées pour résoudre les conflits soient les bonnes : ce sont un choix cohérent, dont on montre qu’il est possible.</li></ul>",
-   "zh": "<ul><li>任何准则是真的，或某个传统的说法优于另一个传统。</li><li>道德排名高就意味着准则正确：这些证明只关乎分数如何计算。</li><li>单凭黄金法则就能推出诚实或友善：只有加上所列假设才行。</li><li>用来化解冲突的优先次序就是正确的：它们只是一种被证明可行的一致选择。</li></ul>"
+   "de": "<ul><li>Dass irgendeine Maxime wahr ist oder dass die Fassung einer Tradition besser ist als die einer anderen.</li><li>Dass ein hoher Moralischer Rang bedeutet, dass eine Maxime richtig ist: Die Beweise betreffen die Berechnung der Wertung.</li><li>Dass die Goldene Regel allein Ehrlichkeit oder Freundlichkeit impliziert: Das tut sie nur mit den aufgeführten Annahmen.</li><li>Dass die zur Auflösung von Konflikten verwendeten Prioritäten die richtigen sind: Sie sind eine widerspruchsfreie Wahl, deren Möglichkeit gezeigt wird.</li></ul>",
+   "pt": "<ul><li>Que alguma máxima seja verdadeira, ou que a versão de uma tradição seja melhor que a de outra.</li><li>Que um Ranking moral alto signifique que uma máxima está certa: as provas tratam de como a pontuação é calculada.</li><li>Que a regra de ouro sozinha implique honestidade ou gentileza: só implica com os pressupostos listados.</li><li>Que as prioridades usadas para resolver conflitos sejam as corretas: são uma escolha coerente, cuja possibilidade é demonstrada.</li></ul>",
+   "ru": "<ul><li>Что какая-либо максима истинна или что версия одной традиции лучше версии другой.</li><li>Что высокий Моральный ранг означает правильность максимы: доказательства касаются того, как вычисляется оценка.</li><li>Что одно золотое правило влечёт честность или доброжелательность: это так только при перечисленных допущениях.</li><li>Что приоритеты, используемые для разрешения конфликтов, верны: это один из непротиворечивых вариантов, и доказано лишь, что он возможен.</li></ul>",
+   "zh": "<ul><li>任何准则是真的，或某个传统的说法优于另一个传统。</li><li>道德排名高就意味着准则正确：这些证明只关乎分数如何计算。</li><li>单凭黄金法则就能推出诚实或友善：只有加上所列假设才行。</li><li>用来化解冲突的优先次序就是正确的：它们只是一种被证明可行的一致选择。</li></ul>",
+   "ja": "<ul><li>いずれかの格言が真であること、またはある伝統の表現が別の伝統の表現より優れていること。</li><li>モラルランクが高いことが、その格言が正しいことを意味すること。証明が扱うのは、スコアがどう計算されるかです。</li><li>黄金律だけで誠実さや優しさが導かれること。導かれるのは、列挙した仮定がある場合に限られます。</li><li>矛盾の解消に用いた優先順位が正しいものであること。それは無矛盾な選択肢の一つであり、そうした選択が可能であることを示したにすぎません。</li></ul>",
+   "hi": "<ul><li>यह कि कोई सूक्ति सत्य है, या किसी एक परंपरा का रूप दूसरी के रूप से बेहतर है।</li><li>यह कि ऊँची नैतिक रैंक का अर्थ है कि सूक्ति सही है: प्रमाण इस बारे में हैं कि स्कोर की गणना कैसे होती है।</li><li>यह कि अकेला स्वर्णिम नियम ईमानदारी या दयालुता को निष्पन्न करता है: वह ऐसा केवल सूचीबद्ध धारणाओं के साथ करता है।</li><li>यह कि टकराव सुलझाने के लिए प्रयुक्त प्राथमिकताएँ ही सही हैं: वे एक संगत विकल्प हैं, जिसका संभव होना दिखाया गया है।</li></ul>",
+   "ar": "<ul><li>أن أي حكمة صحيحة، أو أن صيغة تقليد ما أفضل من صيغة تقليد آخر.</li><li>أن ارتفاع المرتبة الأخلاقية يعني أن الحكمة صائبة: فالبراهين تتعلق بطريقة حساب الدرجة.</li><li>أن القاعدة الذهبية وحدها تستلزم الصدق أو اللطف: فهي لا تستلزمهما إلا مع الافتراضات المذكورة.</li><li>أن الأولويات المستخدمة لحل التعارضات هي الصحيحة: فهي اختيار متسق واحد، ثبت أنه ممكن.</li></ul>"
   },
   "formal.h.check": {
    "en": "Check it yourself",
    "es": "Compruébalo tú mismo",
    "fr": "Vérifiez par vous-même",
-   "zh": "亲自检验"
+   "de": "Prüf es selbst",
+   "pt": "Confira você mesmo",
+   "ru": "Проверьте сами",
+   "zh": "亲自检验",
+   "ja": "ご自身で確かめる",
+   "hi": "स्वयं जाँचें",
+   "ar": "تحقّق بنفسك"
   },
   "fk.property": {
    "en": "Proved",
    "es": "Demostrado",
    "fr": "Démontré",
-   "zh": "已证明"
+   "de": "Bewiesen",
+   "pt": "Provado",
+   "ru": "Доказано",
+   "zh": "已证明",
+   "ja": "証明済み",
+   "hi": "सिद्ध",
+   "ar": "مُثبت"
   },
   "fk.counterexample": {
    "en": "Counterexample",
    "es": "Contraejemplo",
    "fr": "Contre-exemple",
-   "zh": "反例"
+   "de": "Gegenbeispiel",
+   "pt": "Contraexemplo",
+   "ru": "Контрпример",
+   "zh": "反例",
+   "ja": "反例",
+   "hi": "प्रति-उदाहरण",
+   "ar": "مثال مضاد"
   },
   "fk.derivation": {
    "en": "Conditional derivation",
    "es": "Derivación condicional",
    "fr": "Dérivation conditionnelle",
-   "zh": "有条件的推导"
+   "de": "Bedingte Ableitung",
+   "pt": "Derivação condicional",
+   "ru": "Условный вывод",
+   "zh": "有条件的推导",
+   "ja": "条件付きの導出",
+   "hi": "सशर्त व्युत्पत्ति",
+   "ar": "اشتقاق مشروط"
   },
   "fk.limit": {
    "en": "Does not follow",
    "es": "No se sigue",
    "fr": "Ne découle pas",
-   "zh": "推不出"
+   "de": "Folgt nicht",
+   "pt": "Não decorre",
+   "ru": "Не следует",
+   "zh": "推不出",
+   "ja": "導かれない",
+   "hi": "निष्पन्न नहीं होता",
+   "ar": "لا يلزم"
   },
   "fk.conflict": {
    "en": "Conflict (proves False)",
    "es": "Conflicto (demuestra False)",
    "fr": "Conflit (démontre False)",
-   "zh": "冲突（可证 False）"
+   "de": "Konflikt (beweist False)",
+   "pt": "Conflito (prova False)",
+   "ru": "Конфликт (доказывает False)",
+   "zh": "冲突（可证 False）",
+   "ja": "矛盾（Falseを証明）",
+   "hi": "टकराव (False सिद्ध करता है)",
+   "ar": "تعارض (يُثبت False)"
   },
   "fk.consistency": {
    "en": "Consistent (explicit model)",
    "es": "Coherente (modelo explícito)",
    "fr": "Cohérent (modèle explicite)",
-   "zh": "一致（给出具体模型）"
+   "de": "Widerspruchsfrei (explizites Modell)",
+   "pt": "Coerente (modelo explícito)",
+   "ru": "Совместно (явная модель)",
+   "zh": "一致（给出具体模型）",
+   "ja": "無矛盾（具体的なモデル）",
+   "hi": "संगत (स्पष्ट मॉडल)",
+   "ar": "متسق (نموذج صريح)"
   },
   "fk.assumes": {
    "en": "Assumes: {a}",
    "es": "Supone: {a}",
    "fr": "Suppose : {a}",
-   "zh": "假设：{a}"
+   "de": "Setzt voraus: {a}",
+   "pt": "Pressupõe: {a}",
+   "ru": "Допущения: {a}",
+   "zh": "假设：{a}",
+   "ja": "仮定：{a}",
+   "hi": "धारणा: {a}",
+   "ar": "يفترض: {a}"
   },
   "anywhere.title": {
    "en": "Use 42 Maxims anywhere — 42 Maxims",
    "es": "Usa 42 Maxims en cualquier sitio — 42 Maxims",
    "fr": "Utiliser 42 Maxims ailleurs — 42 Maxims",
-   "zh": "在任何地方使用 42 Maxims — 42 Maxims"
+   "de": "42 Maxims überall nutzen — 42 Maxims",
+   "pt": "Use o 42 Maxims em qualquer lugar — 42 Maxims",
+   "ru": "42 Maxims где угодно — 42 Maxims",
+   "zh": "在任何地方使用 42 Maxims — 42 Maxims",
+   "ja": "42 Maximsをどこでも — 42 Maxims",
+   "hi": "42 Maxims को कहीं भी उपयोग करें — 42 Maxims",
+   "ar": "استخدم 42 Maxims في أي مكان — 42 Maxims"
   },
   "anywhere.desc": {
    "en": "Put the 42 Maxims maxim of the day on your site with a widget or iframe, or follow it by RSS or JSON feed.",
    "es": "Pon la máxima del día de 42 Maxims en tu sitio con un widget o un iframe, o síguela por RSS o JSON.",
    "fr": "Affichez la maxime du jour de 42 Maxims sur votre site avec un widget ou une iframe, ou suivez-la par flux RSS ou JSON.",
-   "zh": "用小组件或 iframe 把 42 Maxims 的每日准则放到你的网站上，或通过 RSS、JSON 订阅。"
+   "de": "Bring die Maxime des Tages von 42 Maxims per Widget oder iframe auf deine Website, oder folge ihr per RSS- oder JSON-Feed.",
+   "pt": "Coloque a máxima do dia do 42 Maxims no seu site com um widget ou iframe, ou acompanhe-a por feed RSS ou JSON.",
+   "ru": "Разместите максиму дня 42 Maxims на своём сайте с помощью виджета или iframe либо следите за ней через RSS или JSON-ленту.",
+   "zh": "用小组件或 iframe 把 42 Maxims 的每日准则放到你的网站上，或通过 RSS、JSON 订阅。",
+   "ja": "42 Maximsの今日の格言を、ウィジェットやiframeでご自分のサイトに表示したり、RSSやJSONフィードで購読したりできます。",
+   "hi": "42 Maxims की आज की सूक्ति को विजेट या iframe के ज़रिए अपनी साइट पर लगाएँ, या RSS या JSON फ़ीड से उसका अनुसरण करें।",
+   "ar": "اعرض حكمة اليوم من 42 Maxims على موقعك عبر أداة مصغّرة أو iframe، أو تابعها عبر خلاصة RSS أو JSON."
   },
   "anywhere.body": {
    "en": "<h1>Use 42 Maxims anywhere</h1><p class=\"lede\">Show the <a href=\"{motd}\">maxim of the day</a> on your own site, blog or feed reader. It is the same maxim for everyone and changes at midnight UTC.</p><p class=\"note\">{en_note}</p><h2>Widget (one script tag)</h2><p>Paste this where the maxim should appear:</p><pre><code>{snip_js}</code></pre><p>To choose the spot yourself, give an element an id and point the script at it with <code>data-target</code>. Add <code>data-theme=\"light\"</code> or <code>data-theme=\"dark\"</code> to fix the colours.</p><pre><code>{snip_js2}</code></pre><h2>Embed (iframe)</h2><p>If your site builder allows iframes but not scripts:</p><pre><code>{snip_if}</code></pre><p>Add <code>?theme=light</code> or <code>?theme=dark</code> to the iframe address to fix the colours.</p><h2>Feeds</h2><ul><li><a href=\"{rss}\">feed.xml</a>: RSS 2.0 feed of the daily maxims for the past year, newest first.</li><li><a href=\"{json}\">daily.json</a>: today’s maxim and a schedule of dates to maxims, for apps and scripts.</li></ul><p class=\"note\">The widget and embed load only <code>daily.json</code> from this site. They set no cookies, use no tracking and load nothing from third parties. Our own writing is licensed <a href=\"{license}\">CC BY-SA 4.0</a>; please keep the link back to the maxim page. <a href=\"{en}\">Full details in English</a>.</p>",
    "es": "<h1>Usa 42 Maxims en cualquier sitio</h1><p class=\"lede\">Muestra la <a href=\"{motd}\">máxima del día</a> en tu propio sitio, blog o lector de feeds. Es la misma para todos y cambia a medianoche UTC.</p><p class=\"note\">{en_note}</p><h2>Widget (una etiqueta script)</h2><p>Pega esto donde quieras que aparezca la máxima:</p><pre><code>{snip_js}</code></pre><p>Para elegir tú el lugar, da un id a un elemento y apunta el script hacia él con <code>data-target</code>. Añade <code>data-theme=\"light\"</code> o <code>data-theme=\"dark\"</code> para fijar los colores.</p><pre><code>{snip_js2}</code></pre><h2>Insertar (iframe)</h2><p>Si tu creador de sitios admite iframes pero no scripts:</p><pre><code>{snip_if}</code></pre><p>Añade <code>?theme=light</code> o <code>?theme=dark</code> a la dirección del iframe para fijar los colores.</p><h2>Feeds</h2><ul><li><a href=\"{rss}\">feed.xml</a>: feed RSS 2.0 con las máximas diarias del último año, de la más reciente a la más antigua.</li><li><a href=\"{json}\">daily.json</a>: la máxima de hoy y un calendario de fechas y máximas, para aplicaciones y scripts.</li></ul><p class=\"note\">El widget y el iframe solo cargan <code>daily.json</code> de este sitio. No usan cookies ni seguimiento, y no cargan nada de terceros. Nuestros textos propios tienen licencia <a href=\"{license}\">CC BY-SA 4.0</a>; mantén el enlace a la página de la máxima. <a href=\"{en}\">Todos los detalles, en inglés</a>.</p>",
    "fr": "<h1>Utiliser 42 Maxims ailleurs</h1><p class=\"lede\">Affichez la <a href=\"{motd}\">maxime du jour</a> sur votre site, votre blog ou votre lecteur de flux. C’est la même pour tous, et elle change à minuit UTC.</p><p class=\"note\">{en_note}</p><h2>Widget (une balise script)</h2><p>Collez ceci là où la maxime doit apparaître :</p><pre><code>{snip_js}</code></pre><p>Pour choisir l’emplacement vous-même, donnez un id à un élément et désignez-le au script avec <code>data-target</code>. Ajoutez <code>data-theme=\"light\"</code> ou <code>data-theme=\"dark\"</code> pour fixer les couleurs.</p><pre><code>{snip_js2}</code></pre><h2>Intégration (iframe)</h2><p>Si votre outil de création de site accepte les iframes mais pas les scripts :</p><pre><code>{snip_if}</code></pre><p>Ajoutez <code>?theme=light</code> ou <code>?theme=dark</code> à l’adresse de l’iframe pour fixer les couleurs.</p><h2>Flux</h2><ul><li><a href=\"{rss}\">feed.xml</a> : flux RSS 2.0 des maximes du jour de l’année écoulée, des plus récentes aux plus anciennes.</li><li><a href=\"{json}\">daily.json</a> : la maxime du jour et un calendrier des dates et des maximes, pour les applications et les scripts.</li></ul><p class=\"note\">Le widget et l’iframe ne chargent que <code>daily.json</code> depuis ce site. Ils ne déposent aucun cookie, ne pistent rien et ne chargent rien de tiers. Nos propres textes sont sous licence <a href=\"{license}\">CC BY-SA 4.0</a> ; merci de garder le lien vers la page de la maxime. <a href=\"{en}\">Tous les détails, en anglais</a>.</p>",
-   "zh": "<h1>在任何地方使用 42 Maxims</h1><p class=\"lede\">把<a href=\"{motd}\">每日准则</a>放到你自己的网站、博客或订阅阅读器中。每天的准则人人相同，在 UTC 零点更换。</p><p class=\"note\">{en_note}</p><h2>小组件（一个 script 标签）</h2><p>把下面这行贴到你希望准则出现的位置：</p><pre><code>{snip_js}</code></pre><p>如果想自己指定位置，可以给某个元素设置 id，并用 <code>data-target</code> 让脚本指向它。加上 <code>data-theme=\"light\"</code> 或 <code>data-theme=\"dark\"</code> 可以固定配色。</p><pre><code>{snip_js2}</code></pre><h2>嵌入（iframe）</h2><p>如果你的建站工具允许 iframe 而不允许脚本：</p><pre><code>{snip_if}</code></pre><p>在 iframe 地址后加上 <code>?theme=light</code> 或 <code>?theme=dark</code> 可以固定配色。</p><h2>订阅源</h2><ul><li><a href=\"{rss}\">feed.xml</a>：过去一年每日准则的 RSS 2.0 订阅源，最新的在前。</li><li><a href=\"{json}\">daily.json</a>：今天的准则以及日期与准则的对照表，供应用和脚本使用。</li></ul><p class=\"note\">小组件和 iframe 只从本站加载 <code>daily.json</code>，不设置 cookie，不做任何跟踪，也不加载任何第三方内容。本站原创文字采用 <a href=\"{license}\">CC BY-SA 4.0</a> 许可；请保留指向准则页面的链接。<a href=\"{en}\">完整说明（英文）</a>。</p>"
+   "de": "<h1>42 Maxims überall nutzen</h1><p class=\"lede\">Zeig die <a href=\"{motd}\">Maxime des Tages</a> auf deiner eigenen Website, in deinem Blog oder Feedreader. Sie ist für alle dieselbe und wechselt um Mitternacht UTC.</p><p class=\"note\">{en_note}</p><h2>Widget (ein script-Tag)</h2><p>Füge dies dort ein, wo die Maxime erscheinen soll:</p><pre><code>{snip_js}</code></pre><p>Wenn du die Stelle selbst bestimmen willst, gib einem Element eine id und verweise das Script mit <code>data-target</code> darauf. Füge <code>data-theme=\"light\"</code> oder <code>data-theme=\"dark\"</code> hinzu, um die Farben festzulegen.</p><pre><code>{snip_js2}</code></pre><h2>Einbetten (iframe)</h2><p>Wenn dein Website-Baukasten iframes erlaubt, aber keine Scripts:</p><pre><code>{snip_if}</code></pre><p>Hänge <code>?theme=light</code> oder <code>?theme=dark</code> an die iframe-Adresse an, um die Farben festzulegen.</p><h2>Feeds</h2><ul><li><a href=\"{rss}\">feed.xml</a>: RSS-2.0-Feed der täglichen Maximen des vergangenen Jahres, die neuesten zuerst.</li><li><a href=\"{json}\">daily.json</a>: die heutige Maxime und ein Plan, welche Maxime an welchem Datum erscheint, für Apps und Scripts.</li></ul><p class=\"note\">Widget und Einbettung laden nur <code>daily.json</code> von dieser Website. Sie setzen keine Cookies, verwenden kein Tracking und laden nichts von Dritten. Unsere eigenen Texte stehen unter der Lizenz <a href=\"{license}\">CC BY-SA 4.0</a>; bitte behalte den Link zurück zur Seite der Maxime bei. <a href=\"{en}\">Alle Einzelheiten auf Englisch</a>.</p>",
+   "pt": "<h1>Use o 42 Maxims em qualquer lugar</h1><p class=\"lede\">Mostre a <a href=\"{motd}\">máxima do dia</a> no seu site, blog ou leitor de feeds. É a mesma máxima para todos e muda à meia-noite UTC.</p><p class=\"note\">{en_note}</p><h2>Widget (uma tag script)</h2><p>Cole isto onde a máxima deve aparecer:</p><pre><code>{snip_js}</code></pre><p>Para escolher você mesmo o lugar, dê um id a um elemento e aponte o script para ele com <code>data-target</code>. Adicione <code>data-theme=\"light\"</code> ou <code>data-theme=\"dark\"</code> para fixar as cores.</p><pre><code>{snip_js2}</code></pre><h2>Incorporar (iframe)</h2><p>Se o seu criador de sites aceita iframes, mas não scripts:</p><pre><code>{snip_if}</code></pre><p>Adicione <code>?theme=light</code> ou <code>?theme=dark</code> ao endereço do iframe para fixar as cores.</p><h2>Feeds</h2><ul><li><a href=\"{rss}\">feed.xml</a>: feed RSS 2.0 com as máximas diárias do último ano, das mais recentes para as mais antigas.</li><li><a href=\"{json}\">daily.json</a>: a máxima de hoje e um calendário que associa datas a máximas, para aplicativos e scripts.</li></ul><p class=\"note\">O widget e o iframe carregam apenas o <code>daily.json</code> deste site. Não usam cookies nem rastreamento e não carregam nada de terceiros. Nossos próprios textos estão sob a licença <a href=\"{license}\">CC BY-SA 4.0</a>; por favor, mantenha o link para a página da máxima. <a href=\"{en}\">Todos os detalhes, em inglês</a>.</p>",
+   "ru": "<h1>42 Maxims где угодно</h1><p class=\"lede\">Показывайте <a href=\"{motd}\">максиму дня</a> на своём сайте, в блоге или в программе для чтения лент. Она общая для всех и меняется в полночь по UTC.</p><p class=\"note\">{en_note}</p><h2>Виджет (один тег script)</h2><p>Вставьте это туда, где должна появиться максима:</p><pre><code>{snip_js}</code></pre><p>Чтобы самому выбрать место, задайте элементу id и укажите его скрипту через <code>data-target</code>. Добавьте <code>data-theme=\"light\"</code> или <code>data-theme=\"dark\"</code>, чтобы зафиксировать цвета.</p><pre><code>{snip_js2}</code></pre><h2>Встраивание (iframe)</h2><p>Если конструктор вашего сайта разрешает iframe, но не скрипты:</p><pre><code>{snip_if}</code></pre><p>Добавьте <code>?theme=light</code> или <code>?theme=dark</code> к адресу iframe, чтобы зафиксировать цвета.</p><h2>Ленты</h2><ul><li><a href=\"{rss}\">feed.xml</a>: лента RSS 2.0 с максимами дня за последний год, сначала новые.</li><li><a href=\"{json}\">daily.json</a>: сегодняшняя максима и расписание максим по датам — для приложений и скриптов.</li></ul><p class=\"note\">Виджет и iframe загружают с этого сайта только <code>daily.json</code>. Они не ставят cookie, не отслеживают посетителей и ничего не загружают со сторонних ресурсов. Наши собственные тексты распространяются по лицензии <a href=\"{license}\">CC BY-SA 4.0</a>; пожалуйста, сохраняйте ссылку на страницу максимы. <a href=\"{en}\">Подробности на английском</a>.</p>",
+   "zh": "<h1>在任何地方使用 42 Maxims</h1><p class=\"lede\">把<a href=\"{motd}\">每日准则</a>放到你自己的网站、博客或订阅阅读器中。每天的准则人人相同，在 UTC 零点更换。</p><p class=\"note\">{en_note}</p><h2>小组件（一个 script 标签）</h2><p>把下面这行贴到你希望准则出现的位置：</p><pre><code>{snip_js}</code></pre><p>如果想自己指定位置，可以给某个元素设置 id，并用 <code>data-target</code> 让脚本指向它。加上 <code>data-theme=\"light\"</code> 或 <code>data-theme=\"dark\"</code> 可以固定配色。</p><pre><code>{snip_js2}</code></pre><h2>嵌入（iframe）</h2><p>如果你的建站工具允许 iframe 而不允许脚本：</p><pre><code>{snip_if}</code></pre><p>在 iframe 地址后加上 <code>?theme=light</code> 或 <code>?theme=dark</code> 可以固定配色。</p><h2>订阅源</h2><ul><li><a href=\"{rss}\">feed.xml</a>：过去一年每日准则的 RSS 2.0 订阅源，最新的在前。</li><li><a href=\"{json}\">daily.json</a>：今天的准则以及日期与准则的对照表，供应用和脚本使用。</li></ul><p class=\"note\">小组件和 iframe 只从本站加载 <code>daily.json</code>，不设置 cookie，不做任何跟踪，也不加载任何第三方内容。本站原创文字采用 <a href=\"{license}\">CC BY-SA 4.0</a> 许可；请保留指向准则页面的链接。<a href=\"{en}\">完整说明（英文）</a>。</p>",
+   "ja": "<h1>42 Maximsをどこでも</h1><p class=\"lede\"><a href=\"{motd}\">今日の格言</a>を、ご自分のサイトやブログ、フィードリーダーに表示できます。格言は誰にとっても同じで、UTCの午前0時に切り替わります。</p><p class=\"note\">{en_note}</p><h2>ウィジェット（scriptタグ1つ）</h2><p>格言を表示したい場所に、次のコードを貼り付けてください。</p><pre><code>{snip_js}</code></pre><p>表示する場所をご自分で指定するには、要素にidを付け、<code>data-target</code>でscriptにその要素を指定してください。配色を固定するには、<code>data-theme=\"light\"</code>または<code>data-theme=\"dark\"</code>を追加します。</p><pre><code>{snip_js2}</code></pre><h2>埋め込み（iframe）</h2><p>お使いのサイト作成ツールがiframeには対応していても、scriptには対応していない場合：</p><pre><code>{snip_if}</code></pre><p>配色を固定するには、iframeのアドレスに<code>?theme=light</code>または<code>?theme=dark</code>を追加します。</p><h2>フィード</h2><ul><li><a href=\"{rss}\">feed.xml</a>：過去1年分の今日の格言を新しい順に配信するRSS 2.0フィードです。</li><li><a href=\"{json}\">daily.json</a>：今日の格言と、日付ごとの格言の予定表です。アプリやスクリプト向けです。</li></ul><p class=\"note\">ウィジェットと埋め込みがこのサイトから読み込むのは<code>daily.json</code>だけです。Cookieは使わず、トラッキングも行わず、第三者からは何も読み込みません。私たち自身の文章は<a href=\"{license}\">CC BY-SA 4.0</a>でライセンスしています。格言のページへのリンクは残してください。<a href=\"{en}\">詳細（英語）</a>。</p>",
+   "hi": "<h1>42 Maxims को कहीं भी उपयोग करें</h1><p class=\"lede\"><a href=\"{motd}\">आज की सूक्ति</a> को अपनी साइट, ब्लॉग या फ़ीड रीडर पर दिखाएँ। यह सबके लिए एक ही सूक्ति है और UTC आधी रात को बदलती है।</p><p class=\"note\">{en_note}</p><h2>विजेट (एक script टैग)</h2><p>जहाँ सूक्ति दिखानी हो, वहाँ इसे चिपकाएँ:</p><pre><code>{snip_js}</code></pre><p>जगह स्वयं चुनने के लिए किसी एलिमेंट को एक id दें और <code>data-target</code> से script को उसकी ओर इंगित करें। रंग तय करने के लिए <code>data-theme=\"light\"</code> या <code>data-theme=\"dark\"</code> जोड़ें।</p><pre><code>{snip_js2}</code></pre><h2>एम्बेड (iframe)</h2><p>यदि आपका साइट बिल्डर iframe की अनुमति देता है पर script की नहीं:</p><pre><code>{snip_if}</code></pre><p>रंग तय करने के लिए iframe के पते में <code>?theme=light</code> या <code>?theme=dark</code> जोड़ें।</p><h2>फ़ीड</h2><ul><li><a href=\"{rss}\">feed.xml</a>: पिछले एक वर्ष की दैनिक सूक्तियों का RSS 2.0 फ़ीड, सबसे नई पहले।</li><li><a href=\"{json}\">daily.json</a>: आज की सूक्ति और तारीख़ों से सूक्तियों की एक समय-सारणी, ऐप्स और स्क्रिप्ट्स के लिए।</li></ul><p class=\"note\">विजेट और एम्बेड इस साइट से केवल <code>daily.json</code> लोड करते हैं। वे न कोई कुकी सेट करते हैं, न कोई ट्रैकिंग करते हैं, और न किसी तीसरे पक्ष से कुछ लोड करते हैं। हमारा अपना लेखन <a href=\"{license}\">CC BY-SA 4.0</a> लाइसेंस के अंतर्गत है; कृपया सूक्ति के पृष्ठ का लिंक बनाए रखें। <a href=\"{en}\">पूरा विवरण अंग्रेज़ी में</a>।</p>",
+   "ar": "<h1>استخدم 42 Maxims في أي مكان</h1><p class=\"lede\">اعرض <a href=\"{motd}\">حكمة اليوم</a> على موقعك أو مدوّنتك أو قارئ الخلاصات لديك. إنها الحكمة نفسها للجميع، وتتغير عند منتصف الليل بتوقيت UTC.</p><p class=\"note\">{en_note}</p><h2>أداة مصغّرة (وسم script واحد)</h2><p>الصق هذا حيث تريد أن تظهر الحكمة:</p><pre><code>{snip_js}</code></pre><p>لتختار الموضع بنفسك، أعطِ عنصرًا ما معرّفًا (id) ووجّه السكربت إليه باستخدام <code>data-target</code>. وأضف <code>data-theme=\"light\"</code> أو <code>data-theme=\"dark\"</code> لتثبيت الألوان.</p><pre><code>{snip_js2}</code></pre><h2>تضمين (iframe)</h2><p>إذا كانت أداة بناء موقعك تسمح بإطارات iframe دون السكربتات:</p><pre><code>{snip_if}</code></pre><p>أضف <code>?theme=light</code> أو <code>?theme=dark</code> إلى عنوان iframe لتثبيت الألوان.</p><h2>الخلاصات</h2><ul><li><a href=\"{rss}\">feed.xml</a>: خلاصة RSS 2.0 للحِكم اليومية خلال العام الماضي، الأحدث أولًا.</li><li><a href=\"{json}\">daily.json</a>: حكمة اليوم وجدول يربط التواريخ بالحِكم، للتطبيقات والسكربتات.</li></ul><p class=\"note\">لا تحمّل الأداة المصغّرة والتضمين من هذا الموقع إلا <code>daily.json</code>. ولا تضعان ملفات تعريف ارتباط، ولا تتتبعان أحدًا، ولا تحمّلان شيئًا من أطراف ثالثة. كتاباتنا الخاصة مرخّصة بموجب <a href=\"{license}\">CC BY-SA 4.0</a>؛ يُرجى الإبقاء على الرابط إلى صفحة الحكمة. <a href=\"{en}\">التفاصيل كاملة بالإنجليزية</a>.</p>"
   },
   "anywhere.en": {
    "en": "The widget, embed and feeds are in English for now.",
    "es": "Por ahora, el widget, el iframe y los feeds están en inglés.",
    "fr": "Pour l’instant, le widget, l’iframe et les flux sont en anglais.",
-   "zh": "目前，小组件、嵌入和订阅源只有英文版。"
+   "de": "Widget, Einbettung und Feeds gibt es vorerst nur auf Englisch.",
+   "pt": "Por enquanto, o widget, o iframe e os feeds estão em inglês.",
+   "ru": "Виджет, iframe и ленты пока доступны только на английском.",
+   "zh": "目前，小组件、嵌入和订阅源只有英文版。",
+   "ja": "ウィジェット、埋め込み、フィードは、現在のところ英語のみです。",
+   "hi": "विजेट, एम्बेड और फ़ीड फ़िलहाल अंग्रेज़ी में हैं।",
+   "ar": "الأداة المصغّرة والتضمين والخلاصات بالإنجليزية في الوقت الحالي."
   }
  }
 }

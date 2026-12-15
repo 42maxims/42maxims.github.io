@@ -99,3 +99,26 @@ header nav.langs{display:block;overflow:visible;margin:0;font-size:.85rem;-webki
 html:lang(zh-Hans) .share,html:lang(zh-Hans) .story-more summary,html:lang(zh-Hans) .pill,html:lang(zh-Hans) .langs,html:lang(zh-Hans) .tr-note,html:lang(zh-Hans) .qlang,html:lang(zh-Hans) .fold summary{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",sans-serif}
 html:lang(zh-Hans) .label,html:lang(zh-Hans) th{font-variant:normal;letter-spacing:.02em}
 html:lang(zh-Hans) em,html:lang(zh-Hans) .echoes{font-style:normal}html:lang(zh-Hans) .story p,html:lang(zh-Hans) .summary{line-height:1.85}
+.langs ul{max-height:min(28rem,calc(100vh - 4rem));overflow-y:auto;overscroll-behavior:contain}
+html:lang(ja) body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"42M Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif CJK JP","Noto Serif JP",serif}
+html:lang(ja) .share,html:lang(ja) .story-more summary,html:lang(ja) .pill,html:lang(ja) .langs,html:lang(ja) .tr-note,html:lang(ja) .qlang,html:lang(ja) .fold summary{font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",YuGothic,Meiryo,"Noto Sans JP","Noto Sans CJK JP",sans-serif}
+html:lang(ja) .label,html:lang(ja) th{font-variant:normal;letter-spacing:.02em}
+html:lang(ja) em,html:lang(ja) .echoes{font-style:normal}html:lang(ja) .story p,html:lang(ja) .summary{line-height:1.85}
+html:lang(hi) body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"42M Noto Serif Devanagari","Tiro Devanagari Hindi","Kohinoor Devanagari","Noto Serif Devanagari",Mangal,"Nirmala UI",serif;line-height:1.8}
+html:lang(hi) .label,html:lang(hi) th{font-variant:normal}html:lang(hi) .story p,html:lang(hi) .summary{line-height:1.9}html:lang(hi) .maxim{line-height:1.45}
+html:lang(ar){font-size:19px}html:lang(ar) body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"42M Noto Naskh Arabic",Amiri,"Geeza Pro","Traditional Arabic",Tahoma,serif;line-height:1.8}
+html:lang(ar) *{letter-spacing:normal}html:lang(ar) .label,html:lang(ar) th{font-variant:normal}html:lang(ar) em,html:lang(ar) .echoes{font-style:normal}
+html:lang(ar) .maxim{line-height:1.5}html:lang(ar) .story p,html:lang(ar) .summary{line-height:1.9}
+[dir=rtl] [lang=en]{unicode-bidi:isolate}[dir=rtl] .formula{direction:ltr;text-align:left}[dir=rtl] .brand a{direction:ltr;unicode-bidi:isolate}[dir=rtl] td.s,[dir=rtl] td.n{unicode-bidi:isolate}
+[dir=rtl] .brand{padding-right:0;padding-left:7rem}[dir=rtl] .langs{right:auto;left:0}[dir=rtl] .langs ul{right:auto;left:0}
+[dir=rtl] th{text-align:right}[dir=rtl] th.s,[dir=rtl] td.s{text-align:left}
+[dir=rtl] .seed,[dir=rtl] .profile{border-left:0;border-right:4px solid var(--accent-soft)}
+[dir=rtl] .story{padding:0 1.25rem 0 0;border-left:0;border-right:4px solid var(--accent-soft)}
+[dir=rtl] .terms,[dir=rtl] .profile ul{padding-left:0;padding-right:1.2rem}
+@media (max-width:37.5em){[dir=rtl] header nav:not(.langs){margin-right:0;margin-left:-1.25rem;-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 2.5rem),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 2.5rem),transparent)}
+[dir=rtl] header nav:not(.langs) a:first-child{padding-left:.6rem;padding-right:0}[dir=rtl] header nav:not(.langs) a:last-child{padding-right:.6rem;padding-left:2.5rem}}
+@media (max-width:30rem){html:lang(ar){font-size:18px}[dir=rtl] header nav:not(.langs){margin-left:-1rem}
+[dir=rtl] td.n{left:auto;right:0}[dir=rtl] td.m{padding-left:0;padding-right:2rem}[dir=rtl] td.s{text-align:right;padding-left:0;padding-right:2rem}}
+@font-face{font-family:"42M Noto Serif JP";src:url("fonts/noto-serif-jp.woff2?v=55c9330b15") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"42M Noto Serif Devanagari";src:url("fonts/noto-serif-devanagari.woff2?v=0655c58c8a") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"42M Noto Naskh Arabic";src:url("fonts/noto-naskh-arabic.woff2?v=65137eddd2") format("woff2");font-weight:400;font-style:normal;font-display:swap}

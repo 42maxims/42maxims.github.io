@@ -1,8 +1,10 @@
 """On-page SEO: titles, descriptions, canonicals, social tags, headings, JSON-LD, sitemap, robots. Run after python3 build.py."""
-import glob, json, os, re, unittest
+import glob, json, os, re, sys, unittest
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from i18n import LANGS, HREFLANG  # noqa: E402
 SITE = "https://42maxims.com"
 
 
@@ -44,6 +46,10 @@ PAGES = {k: parse(v) for k, v in pages().items()}
 INDEXABLE = {k: p for k, p in PAGES.items() if k != "404.html" and "noindex" not in (p.meta.get("robots") or "")}
 
 
+def lang_of(rel):
+    return rel.split("/")[0] if rel.split("/")[0] in LANGS else "en"
+
+
 def url_of(rel):
     return SITE + "/" + ("" if rel == "index.html" else rel[:-len("index.html")])
 
@@ -53,9 +59,9 @@ class Seo(unittest.TestCase):
         titles = {}
         for k, p in PAGES.items():
             with self.subTest(page=k):
-                self.assertEqual(p.lang, {"es": "es", "fr": "fr", "zh": "zh-Hans"}.get(k.split("/")[0], "en"))  # translated mirrors: tests/test_i18n.py
+                self.assertEqual(p.lang, HREFLANG[lang_of(k)])  # translated mirrors: tests/test_i18n.py
                 self.assertTrue(p.title.strip())
-                titles.setdefault(p.title, []).append(k)
+                titles.setdefault((lang_of(k), p.title), []).append(k)  # unique within a language (alternates share hreflang)
         for t, ks in titles.items():
             self.assertEqual(len(ks), 1, f"duplicate title {t!r}: {ks}")
 
@@ -65,7 +71,7 @@ class Seo(unittest.TestCase):
             d = p.meta.get("description") or ""
             with self.subTest(page=k):
                 self.assertTrue(30 <= len(d) <= 160, f"{len(d)} chars")
-            descs.setdefault(d, []).append(k)
+            descs.setdefault((lang_of(k), d), []).append(k)
         # profile pages share no boilerplate; only allow duplicates among none
         dup = {d: ks for d, ks in descs.items() if len(ks) > 1}
         self.assertEqual(dup, {})
