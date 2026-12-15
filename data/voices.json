@@ -1285,5 +1285,31 @@
     "refs": [
       "https://en.wikipedia.org/wiki/Leo_Tolstoy"
     ]
+  },
+  "theodore-roosevelt": {
+    "name": "Theodore Roosevelt",
+    "kind": "person",
+    "dates": "1858–1919",
+    "tradition": "american-statecraft",
+    "period": "modern",
+    "summary": "Theodore Roosevelt was the 26th President of the United States, in office from 1901 to 1909. A prolific speaker and writer, he often spoke about duty, hard work and fair dealing between citizens.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Theodore_Roosevelt",
+      "https://www.theodorerooseveltcenter.org/"
+    ]
+  },
+  "shimon-ben-gamliel": {
+    "name": "Shimon ben Gamliel the Elder",
+    "kind": "person",
+    "dates": "c. 10 BCE – c. 70 CE (traditional dates)",
+    "tradition": "judaism",
+    "period": "classical",
+    "summary": "Shimon ben Gamliel, great-grandson of Hillel, was a sage and leader of the Jewish people shortly before the destruction of the Second Temple. Pirkei Avot records one saying of 'Shimon, his son', conventionally identified with him, which prizes action over study and over many words.",
+    "confidence": "thin",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Shimon_ben_Gamliel",
+      "https://www.sefaria.org/Pirkei_Avot.1.17"
+    ]
   }
 }

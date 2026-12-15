@@ -149,6 +149,9 @@
     },
     "mesopotamia": {
       "name": "Ancient Mesopotamia (Babylonian law)"
+    },
+    "american-statecraft": {
+      "name": "American statecraft"
     }
   },
   "concepts": [
@@ -1570,6 +1573,18 @@
       "slug": "cheerfulness",
       "maxim": "Keep a cheerful heart.",
       "summary": "A merry heart is its own medicine: it lightens the load, steadies us in hard times and warms the people around us. Cheerfulness is not pretending that nothing hurts, but meeting the day, and whoever is in it, with good humour and hope.",
+      "links": []
+    },
+    {
+      "slug": "avoid-debt",
+      "maxim": "Don't live in debt.",
+      "summary": "The one who owes answers to the one who is owed, so every loan quietly trades some of tomorrow's freedom for today's comfort. Writers from Proverbs to Plutarch to Poor Richard urge us to live within our means, so that our time and our choices stay our own.",
+      "links": []
+    },
+    {
+      "slug": "mind-your-own-business",
+      "maxim": "Mind your own business.",
+      "summary": "Much of our restlessness comes from running other people's lives in our heads, and much of their resentment from advice they never asked for. Proverbs, Paul, Confucius, Marcus Aurelius and the hadith all counsel keeping to our own work and letting go of what does not concern us.",
       "links": []
     }
   ],
@@ -8230,6 +8245,206 @@
       "source_id": "tirukkural",
       "source": "https://en.wikisource.org/wiki/Page:The_Kural_or_The_Maxims_Of_Tiruvalluvar.pdf/190",
       "translation": "public-domain translation (V. V. S. Aiyar, 1916)"
+    },
+    {
+      "concept": "avoid-debt",
+      "rel": "similar",
+      "conf": 0.85,
+      "ver": "verified",
+      "text": "The rich ruleth over the poor, and the borrower is servant to the lender.",
+      "thinker": "Book of Proverbs",
+      "voice": "hebrew-wisdom-writers",
+      "tradition": "judaism",
+      "era": "axial",
+      "work": "Proverbs 22:7 (KJV)",
+      "source_id": "proverbs",
+      "translation": "King James Version (public domain)",
+      "source": "https://www.biblegateway.com/passage/?search=Proverbs+22%3A7&version=KJV",
+      "clips": [
+        {
+          "id": "9XRPbFIN4lk",
+          "label": "Adam Baker: Sell your crap. Pay your debt.",
+          "title": "TEDxAsheville - Adam Baker - Sell your crap. Pay your debt. Do what you love.",
+          "channel": "TEDx Talks",
+          "kind": "discussed",
+          "note": "Adam Baker talks about paying off debt"
+        }
+      ]
+    },
+    {
+      "concept": "avoid-debt",
+      "rel": "similar",
+      "conf": 0.75,
+      "ver": "verified",
+      "text": "Owe no man any thing, but to love one another: for he that loveth another hath fulfilled the law.",
+      "thinker": "Paul the Apostle",
+      "voice": "paul-the-apostle",
+      "tradition": "christianity",
+      "era": "classical",
+      "work": "Romans 13:8 (KJV)",
+      "source_id": "romans",
+      "translation": "King James Version (public domain)",
+      "source": "https://www.biblegateway.com/passage/?search=Romans+13%3A8&version=KJV"
+    },
+    {
+      "concept": "avoid-debt",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "Neither a borrower nor a lender be: For loan oft loses both itself and friend; And borrowing dulls the edge of husbandry.",
+      "thinker": "William Shakespeare (spoken by Polonius)",
+      "voice": "william-shakespeare",
+      "tradition": "english-poetry",
+      "era": "early-modern",
+      "work": "Hamlet, Act 1, Scene 3 (Polonius's advice to Laertes); line breaks removed",
+      "source_id": "hamlet",
+      "translation": "public domain",
+      "source": "https://www.gutenberg.org/ebooks/1524"
+    },
+    {
+      "concept": "avoid-debt",
+      "rel": "similar",
+      "conf": 0.75,
+      "ver": "verified",
+      "text": "Rather go to bed supperless than rise in debt.",
+      "thinker": "Benjamin Franklin (as Poor Richard)",
+      "voice": "benjamin-franklin",
+      "tradition": "enlightenment",
+      "era": "early-modern",
+      "work": "The Way to Wealth (1758), Father Abraham's speech; a saying gathered under Poor Richard's name, not necessarily Franklin's own coinage; read in Memoirs of Benjamin Franklin, vol. 2",
+      "source_id": "way-to-wealth",
+      "translation": "public domain",
+      "source": "https://www.gutenberg.org/ebooks/40236"
+    },
+    {
+      "concept": "avoid-debt",
+      "rel": "similar",
+      "conf": 0.7,
+      "ver": "verified",
+      "text": "But we, ashamed to be independent, enslave ourselves by mortgages and notes, when we ought to limit and restrict ourselves to actual necessities…",
+      "thinker": "Plutarch",
+      "voice": "plutarch",
+      "tradition": "greek-philosophy",
+      "era": "classical",
+      "work": "That We Ought Not to Borrow (De vitando aere alieno) ch. 3, tr. H. N. Fowler; first part of a sentence",
+      "source_id": "that-we-ought-not-to-borrow",
+      "translation": "public-domain translation (H. N. Fowler, Loeb 1936; LacusCurtius states the text is in the public domain)",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_vitando_aere_alieno*.html"
+    },
+    {
+      "concept": "mind-your-own-business",
+      "rel": "similar",
+      "conf": 0.75,
+      "ver": "verified",
+      "text": "He that passeth by, and meddleth with strife belonging not to him, is like one that taketh a dog by the ears.",
+      "thinker": "Book of Proverbs",
+      "voice": "hebrew-wisdom-writers",
+      "tradition": "judaism",
+      "era": "axial",
+      "work": "Proverbs 26:17 (KJV)",
+      "source_id": "proverbs",
+      "translation": "King James Version (public domain)",
+      "source": "https://www.biblegateway.com/passage/?search=Proverbs+26%3A17&version=KJV",
+      "clips": [
+        {
+          "id": "gJnGy00OPKI",
+          "label": "Byron Katie: Whose Business Are You In?",
+          "title": "Byron Katie: Whose Business Are You In?",
+          "channel": "Omega Institute for Holistic Studies",
+          "kind": "discussed",
+          "note": "Byron Katie on what it means to \"mind your own business\""
+        }
+      ]
+    },
+    {
+      "concept": "mind-your-own-business",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "And that ye study to be quiet, and to do your own business, and to work with your own hands, as we commanded you",
+      "thinker": "Paul the Apostle",
+      "voice": "paul-the-apostle",
+      "tradition": "christianity",
+      "era": "classical",
+      "work": "1 Thessalonians 4:11 (KJV)",
+      "source_id": "1-thessalonians",
+      "translation": "King James Version (public domain)",
+      "source": "https://www.biblegateway.com/passage/?search=1+Thessalonians+4%3A11&version=KJV"
+    },
+    {
+      "concept": "mind-your-own-business",
+      "rel": "partial",
+      "conf": 0.7,
+      "ver": "verified",
+      "text": "He who is not in any particular office, has nothing to do with plans for the administration of its duties.",
+      "thinker": "Confucius",
+      "voice": "confucius",
+      "tradition": "confucianism",
+      "era": "axial",
+      "work": "Analects 8.14 (Tai Bo), tr. James Legge; about staying out of the plans of an office one does not hold",
+      "source_id": "analects",
+      "translation": "public-domain translation (Legge)",
+      "source": "https://www.gutenberg.org/cache/epub/4094/pg4094.txt"
+    },
+    {
+      "concept": "mind-your-own-business",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself, that it may be just and pure",
+      "thinker": "Marcus Aurelius",
+      "voice": "marcus-aurelius",
+      "tradition": "stoicism",
+      "era": "classical",
+      "work": "Meditations IV.18, tr. George Long; first clause of the sentence",
+      "source_id": "meditations",
+      "translation": "public-domain translation (George Long)",
+      "source": "https://www.gutenberg.org/ebooks/15877"
+    },
+    {
+      "concept": "mind-your-own-business",
+      "rel": "similar",
+      "conf": 0.6,
+      "ver": "verified",
+      "text": "Indeed among the excellence of a person's Islam is that he leaves what does not concern him.",
+      "thinker": "The Prophet Muhammad (narrated by Abu Hurairah)",
+      "voice": "muhammad",
+      "tradition": "islam",
+      "era": "medieval",
+      "work": "Jami` at-Tirmidhi 2317 (graded da'if by Darussalam on sunnah.com; al-Nawawi's Forty Hadith no. 12 gives it as hasan)",
+      "source_id": "jami-at-tirmidhi",
+      "translation": "English translation as given on sunnah.com",
+      "source": "https://sunnah.com/tirmidhi:2317"
+    },
+    {
+      "concept": "mastery",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "Far and away the best prize that life offers is the chance to work hard at work worth doing",
+      "thinker": "Theodore Roosevelt",
+      "voice": "theodore-roosevelt",
+      "tradition": "american-statecraft",
+      "era": "modern",
+      "work": "The Square Deal (Labor Day address, Syracuse, 7 September 1903); first clause of the sentence",
+      "source_id": "the-square-deal",
+      "translation": "public domain",
+      "source": "https://en.wikisource.org/wiki/The_Square_Deal"
+    },
+    {
+      "concept": "actions-over-words",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "Study is not the most important thing, but actions; whoever indulges in too many words brings about sin.",
+      "thinker": "Shimon ben Gamliel",
+      "voice": "shimon-ben-gamliel",
+      "tradition": "judaism",
+      "era": "classical",
+      "work": "Mishnah, Pirkei Avot 1:17, tr. Joshua Kulp (Mishnah Yomit)",
+      "source_id": "pirkei-avot",
+      "translation": "Sefaria / Mishnah Yomit by Dr. Joshua Kulp (CC BY)",
+      "source": "https://www.sefaria.org/Pirkei_Avot.1.17"
     }
   ]
 }

@@ -293,7 +293,7 @@ Go deeper (further reading, not evidence):
 
 ## Let your actions match your words.
 
-https://42maxims.com/maxims/actions-over-words/ · Moral Rank 74.2 · 6 traditions · The 42
+https://42maxims.com/maxims/actions-over-words/ · Moral Rank 76.1 · 7 traditions · The 42
 
 Fine words cost little; what we do shows what we really believe. Living out what we say, quietly and first, is how trust is built, in others and in ourselves.
 
@@ -304,6 +304,7 @@ Fine words cost little; what we do shows what we really believe. Living out what
 - "Wherefore by their fruits ye shall know them." — Jesus, Matthew 7:20 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.gutenberg.org/ebooks/10
 - "A learned man without works is a bee without honey" — Saadi, Gulistan, ch. VIII, maxim LXXXVI, tr. James Ross (1823), in Persian Literature, vol. 2 (Colonial Press, 1900). Persian poetry & literature; Medieval (600 – 1500); relation: similar; verified. Translation: public-domain translation (James Ross). Read it at: https://www.gutenberg.org/ebooks/13060
 - "I shall show you how men can prove their words to be their own: it is by doing what they have been talking about." — Seneca, Moral Letters to Lucilius, Letter 108 "On the Approaches to Philosophy", §38, tr. Richard M. Gummere (Loeb, 1917). Stoicism; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: public-domain translation (Richard M. Gummere). Read it at: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_108
+- "Study is not the most important thing, but actions; whoever indulges in too many words brings about sin." — Shimon ben Gamliel, Mishnah, Pirkei Avot 1:17, tr. Joshua Kulp (Mishnah Yomit). Judaism; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: Sefaria / Mishnah Yomit by Dr. Joshua Kulp (CC BY). Read it at: https://www.sefaria.org/Pirkei_Avot.1.17
 
 Go deeper (further reading, not evidence):
 - Epistle of James, James; Chapters 1–2; King James Version (public domain). Be doers of the word, not hearers only; faith without works is dead. https://www.biblegateway.com/passage/?search=James+1-2&version=KJV
@@ -473,6 +474,25 @@ The people who raised us gave us our first world, however imperfectly. Many trad
 
 Go deeper (further reading, not evidence):
 - Exodus, Authors of the Torah; Chapter 20; King James Version (public domain). The Ten Commandments, where honouring father and mother is the first command about other people. https://www.biblegateway.com/passage/?search=Exodus+20&version=KJV
+
+## Do your work wholeheartedly and with skill.
+
+https://42maxims.com/maxims/mastery/ · Moral Rank 66.4 · 6 traditions · The 42
+
+Whatever is in front of you, give it your full strength. Skill grows quietly out of repeated, careful effort, and in time it opens doors.
+
+- "Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest." — Qoheleth (the Preacher), Ecclesiastes 9:10 (KJV). Judaism; Ancient (before 200 BCE); relation: expresses; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=Ecclesiastes+9%3A10&version=KJV
+- "Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean men." — Book of Proverbs, Proverbs 22:29 (KJV). Judaism; Ancient (before 200 BCE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=Proverbs+22%3A29&version=KJV
+- "We are what we repeatedly do. Excellence, then, is not an act, but a habit." — Will Durant (often misattributed to Aristotle), The Story of Philosophy (1926), summarising Aristotle; listed as misattributed on Wikiquote. Popular philosophy; Modern (1800 – 1950); relation: similar; misattributed. Read it at: https://en.wikiquote.org/wiki/Aristotle
+- "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;" — Paul the Apostle, Colossians 3:23 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.gutenberg.org/ebooks/10
+- "Let right deeds be Thy motive, not the fruit which comes from them. And live in action! Labour!" — Krishna (Bhagavad Gita), Bhagavad Gita, ch. 2 (The Song Celestial), tr. Edwin Arnold. Hinduism; Ancient (before 200 BCE); relation: similar; verified. Translation: public-domain translation (Edwin Arnold). Read it at: https://www.gutenberg.org/ebooks/2388
+- "But all things excellent are as difficult as they are rare." — Baruch Spinoza, Ethics (1677), Part V, Prop. XLII, Note (the closing words of the book), tr. R. H. M. Elwes. Rationalism; Early modern (1500 – 1800); relation: partial; verified. Translation: public-domain translation (R. H. M. Elwes). Read it at: https://www.gutenberg.org/ebooks/3800
+- "Every action you take is a vote for the type of person you wish to become." — James Clear, Atomic Habits (2018); checked on the author's site (Atomic Habits summary). Modern psychology & self-help; Contemporary (1950 – today); relation: similar; verified. Read it at: https://jamesclear.com/atomic-habits-summary
+- "Far and away the best prize that life offers is the chance to work hard at work worth doing" — Theodore Roosevelt, The Square Deal (Labor Day address, Syracuse, 7 September 1903); first clause of the sentence. American statecraft; Modern (1800 – 1950); relation: similar; verified. Translation: public domain. Read it at: https://en.wikisource.org/wiki/The_Square_Deal
+
+Go deeper (further reading, not evidence):
+- Atomic Habits (2018), James Clear. How small, repeated improvements in daily habits add up to real skill over time. https://openlibrary.org/works/OL17930368W
+- The Art of Learning (2007), Josh Waitzkin. A chess and martial-arts champion on how deep skill is learned, practised and kept under pressure. https://openlibrary.org/works/OL16028366W
 
 ## When you fall, get back up.
 
@@ -744,23 +764,17 @@ Go deeper (further reading, not evidence):
 - Gorgias, Plato; 469c; public-domain translation (Benjamin Jowett). Socrates argues that doing injustice is worse than suffering it. https://www.gutenberg.org/ebooks/1672
 - Micah, Micah; Chapter 6; King James Version (public domain). The prophet's summary of what is asked of us: to do justly, love mercy and walk humbly. https://www.biblegateway.com/passage/?search=Micah+6&version=KJV
 
-## Do your work wholeheartedly and with skill.
+## Don't live in debt.
 
-https://42maxims.com/maxims/mastery/ · Moral Rank 53.9 · 5 traditions · The 42
+https://42maxims.com/maxims/avoid-debt/ · Moral Rank 53.4 · 5 traditions · Emerging
 
-Whatever is in front of you, give it your full strength. Skill grows quietly out of repeated, careful effort, and in time it opens doors.
+The one who owes answers to the one who is owed, so every loan quietly trades some of tomorrow's freedom for today's comfort. Writers from Proverbs to Plutarch to Poor Richard urge us to live within our means, so that our time and our choices stay our own.
 
-- "Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest." — Qoheleth (the Preacher), Ecclesiastes 9:10 (KJV). Judaism; Ancient (before 200 BCE); relation: expresses; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=Ecclesiastes+9%3A10&version=KJV
-- "Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean men." — Book of Proverbs, Proverbs 22:29 (KJV). Judaism; Ancient (before 200 BCE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=Proverbs+22%3A29&version=KJV
-- "We are what we repeatedly do. Excellence, then, is not an act, but a habit." — Will Durant (often misattributed to Aristotle), The Story of Philosophy (1926), summarising Aristotle; listed as misattributed on Wikiquote. Popular philosophy; Modern (1800 – 1950); relation: similar; misattributed. Read it at: https://en.wikiquote.org/wiki/Aristotle
-- "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;" — Paul the Apostle, Colossians 3:23 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.gutenberg.org/ebooks/10
-- "Let right deeds be Thy motive, not the fruit which comes from them. And live in action! Labour!" — Krishna (Bhagavad Gita), Bhagavad Gita, ch. 2 (The Song Celestial), tr. Edwin Arnold. Hinduism; Ancient (before 200 BCE); relation: similar; verified. Translation: public-domain translation (Edwin Arnold). Read it at: https://www.gutenberg.org/ebooks/2388
-- "But all things excellent are as difficult as they are rare." — Baruch Spinoza, Ethics (1677), Part V, Prop. XLII, Note (the closing words of the book), tr. R. H. M. Elwes. Rationalism; Early modern (1500 – 1800); relation: partial; verified. Translation: public-domain translation (R. H. M. Elwes). Read it at: https://www.gutenberg.org/ebooks/3800
-- "Every action you take is a vote for the type of person you wish to become." — James Clear, Atomic Habits (2018); checked on the author's site (Atomic Habits summary). Modern psychology & self-help; Contemporary (1950 – today); relation: similar; verified. Read it at: https://jamesclear.com/atomic-habits-summary
-
-Go deeper (further reading, not evidence):
-- Atomic Habits (2018), James Clear. How small, repeated improvements in daily habits add up to real skill over time. https://openlibrary.org/works/OL17930368W
-- The Art of Learning (2007), Josh Waitzkin. A chess and martial-arts champion on how deep skill is learned, practised and kept under pressure. https://openlibrary.org/works/OL16028366W
+- "The rich ruleth over the poor, and the borrower is servant to the lender." — Book of Proverbs, Proverbs 22:7 (KJV). Judaism; Ancient (before 200 BCE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=Proverbs+22%3A7&version=KJV
+- "Owe no man any thing, but to love one another: for he that loveth another hath fulfilled the law." — Paul the Apostle, Romans 13:8 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=Romans+13%3A8&version=KJV
+- "Neither a borrower nor a lender be: For loan oft loses both itself and friend; And borrowing dulls the edge of husbandry." — William Shakespeare (spoken by Polonius), Hamlet, Act 1, Scene 3 (Polonius's advice to Laertes); line breaks removed. English poetry & literature; Early modern (1500 – 1800); relation: similar; verified. Translation: public domain. Read it at: https://www.gutenberg.org/ebooks/1524
+- "Rather go to bed supperless than rise in debt." — Benjamin Franklin (as Poor Richard), The Way to Wealth (1758), Father Abraham's speech; a saying gathered under Poor Richard's name, not necessarily Franklin's own coinage; read in Memoirs of Benjamin Franklin, vol. 2. Enlightenment thought; Early modern (1500 – 1800); relation: similar; verified. Translation: public domain. Read it at: https://www.gutenberg.org/ebooks/40236
+- "But we, ashamed to be independent, enslave ourselves by mortgages and notes, when we ought to limit and restrict ourselves to actual necessities…" — Plutarch, That We Ought Not to Borrow (De vitando aere alieno) ch. 3, tr. H. N. Fowler; first part of a sentence. Greek philosophy; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: public-domain translation (H. N. Fowler, Loeb 1936; LacusCurtius states the text is in the public domain). Read it at: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_vitando_aere_alieno*.html
 
 ## There is a time for everything; give your days a rhythm.
 
@@ -838,6 +852,18 @@ Understanding the world begins close to home. To look honestly at our own motive
 
 Go deeper (further reading, not evidence):
 - Apology, Plato; 38a; public-domain translation (Benjamin Jowett). Socrates' defence at his trial, where he says the unexamined life is not worth living. https://www.gutenberg.org/ebooks/1656
+
+## Mind your own business.
+
+https://42maxims.com/maxims/mind-your-own-business/ · Moral Rank 46.4 · 5 traditions · Emerging
+
+Much of our restlessness comes from running other people's lives in our heads, and much of their resentment from advice they never asked for. Proverbs, Paul, Confucius, Marcus Aurelius and the hadith all counsel keeping to our own work and letting go of what does not concern us.
+
+- "He that passeth by, and meddleth with strife belonging not to him, is like one that taketh a dog by the ears." — Book of Proverbs, Proverbs 26:17 (KJV). Judaism; Ancient (before 200 BCE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=Proverbs+26%3A17&version=KJV
+- "And that ye study to be quiet, and to do your own business, and to work with your own hands, as we commanded you" — Paul the Apostle, 1 Thessalonians 4:11 (KJV). Christianity; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: King James Version (public domain). Read it at: https://www.biblegateway.com/passage/?search=1+Thessalonians+4%3A11&version=KJV
+- "He who is not in any particular office, has nothing to do with plans for the administration of its duties." — Confucius, Analects 8.14 (Tai Bo), tr. James Legge; about staying out of the plans of an office one does not hold. Confucianism; Ancient (before 200 BCE); relation: partial; verified. Translation: public-domain translation (Legge). Read it at: https://www.gutenberg.org/cache/epub/4094/pg4094.txt
+- "How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself, that it may be just and pure" — Marcus Aurelius, Meditations IV.18, tr. George Long; first clause of the sentence. Stoicism; Classical (200 BCE – 600 CE); relation: similar; verified. Translation: public-domain translation (George Long). Read it at: https://www.gutenberg.org/ebooks/15877
+- "Indeed among the excellence of a person's Islam is that he leaves what does not concern him." — The Prophet Muhammad (narrated by Abu Hurairah), Jami` at-Tirmidhi 2317 (graded da'if by Darussalam on sunnah.com; al-Nawawi's Forty Hadith no. 12 gives it as hasan). Islam; Medieval (600 – 1500); relation: similar; verified. Translation: English translation as given on sunnah.com. Read it at: https://sunnah.com/tirmidhi:2317
 
 ## Rise to your work.
 
