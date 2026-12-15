@@ -11,6 +11,7 @@ def build(token):
     for f in ("build.py", "scoring.py"):
         shutil.copy(os.path.join(ROOT, f), tmp)
     shutil.copytree(os.path.join(ROOT, "data"), os.path.join(tmp, "data"))
+    shutil.copytree(os.path.join(ROOT, "lean"), os.path.join(tmp, "lean"), ignore=shutil.ignore_patterns(".lake"))  # /formal/ reads lean/
     p = os.path.join(tmp, "build.py")
     src = open(p).read()
     src = re.sub(r'^CF_BEACON_TOKEN = "[^"]*"', lambda m: f'CF_BEACON_TOKEN = "{token}"', src, count=1, flags=re.M)

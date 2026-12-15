@@ -1,0 +1,21 @@
+name = "maxims"
+version = "0.1.0"
+defaultTargets = ["Maxims", "scores"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Maxims"
+# A `sorry` or any other warning fails the build.
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_exe]]
+name = "scores"
+root = "Main"

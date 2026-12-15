@@ -14,12 +14,13 @@ _Owner: the maintainers (from 14 Oct 2026). Update after every PR._
 
 - **Maxim stories (15 Dec 2026):** optional 300–500 word "story" on each maxim page, validated against the maxim's own quotes. The first five (the top five by Moral Rank) await owner approval.
 
+- **Formal Lean 4 proofs (15 Dec 2026):** `/formal/` and `lean/`. The ranking procedure (#21) is formalized, with a differential test against `scoring.py`; a deontic prototype models ten person-to-person maxims (derivations from the golden rule with explicit assumptions, conflicts and consistency).
+
 ## Next (GitHub issues)
 - [#1](https://github.com/42maxims/42maxims.github.io/issues/1) YouTube clip embeds (start/end, no timeline)
 - [#2](https://github.com/42maxims/42maxims.github.io/issues/2) Sort options for The 42 and Emerging
 - [#3](https://github.com/42maxims/42maxims.github.io/issues/3) Closer second-tradition source for 80/20 (vital few)
 - [#4](https://github.com/42maxims/42maxims.github.io/issues/4) Firm up probable and unverified quotes
-- [#21](https://github.com/42maxims/42maxims.github.io/issues/21) Formal Lean 4 proof of the ranking
 
 ## Later
 - [#5](https://github.com/42maxims/42maxims.github.io/issues/5) Domain 42maxims.com (live 2026-10-16)

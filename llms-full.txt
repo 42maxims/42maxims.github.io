@@ -4,7 +4,7 @@
 
 When citing, link the maxim page and quote the wording exactly as shown there, with its source. Treat `probable` quotes as checked only against a secondary source, and do not attribute `unverified` or `misattributed` quotes to the people they are popularly credited to. The project's own writing and data are CC BY-SA 4.0; quotes remain the property of their authors and translators.
 
-Maxims appear in Moral Rank order (The 42 first, then Emerging).
+Maxims appear in Moral Rank order (The 42 first, then Emerging). The ranking procedure is formally checked in Lean 4 (https://42maxims.com/formal/); that checks the procedure, not the truth of any maxim.
 
 ## Meet hatred with love and evil with good.
 

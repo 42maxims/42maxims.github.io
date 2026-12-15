@@ -132,7 +132,7 @@ class Pages(unittest.TestCase):
 
     def test_nothing_from_youtube_loads_on_page_load(self):
         for root, _, files in os.walk(ROOT):
-            if ".git" in root or "tests" in root:
+            if ".git" in root or ".lake" in root or "tests" in root:  # .lake: Lean build cache (lean/), not site output
                 continue
             for f in files:
                 if f.endswith(".html"):
