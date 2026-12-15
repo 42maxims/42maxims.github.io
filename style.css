@@ -119,6 +119,6 @@ html:lang(ar) .maxim{line-height:1.5}html:lang(ar) .story p,html:lang(ar) .summa
 [dir=rtl] header nav:not(.langs) a:first-child{padding-left:.6rem;padding-right:0}[dir=rtl] header nav:not(.langs) a:last-child{padding-right:.6rem;padding-left:2.5rem}}
 @media (max-width:30rem){html:lang(ar){font-size:18px}[dir=rtl] header nav:not(.langs){margin-left:-1rem}
 [dir=rtl] td.n{left:auto;right:0}[dir=rtl] td.m{padding-left:0;padding-right:2rem}[dir=rtl] td.s{text-align:right;padding-left:0;padding-right:2rem}}
-@font-face{font-family:"42M Noto Serif JP";src:url("fonts/noto-serif-jp.woff2?v=bacbd5e42d") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"42M Noto Serif Devanagari";src:url("fonts/noto-serif-devanagari.woff2?v=42f2894c06") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"42M Noto Naskh Arabic";src:url("fonts/noto-naskh-arabic.woff2?v=c38a582fc9") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"42M Noto Serif JP";src:url("fonts/noto-serif-jp.woff2?v=25d41565ea") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"42M Noto Serif Devanagari";src:url("fonts/noto-serif-devanagari.woff2?v=d07f7a4fb7") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"42M Noto Naskh Arabic";src:url("fonts/noto-naskh-arabic.woff2?v=841b5edfb7") format("woff2");font-weight:400;font-style:normal;font-display:swap}
