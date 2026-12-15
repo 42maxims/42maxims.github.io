@@ -463,9 +463,10 @@ def row(c, i, why=False):
             f'<td class="s">{MR[c["slug"]]:.1f}</td></tr>')
 
 
-def table(cs, why=False):
+def table(cs, why=False, start=1):
+    """start: number of the first row, so Emerging continues the overall rank after The 42."""
     return ('<table><tr><th>#</th><th>Maxim</th><th class="s">Moral Rank</th></tr>'
-            + "".join(row(c, i + 1, why) for i, c in enumerate(cs)) + "</table>")
+            + "".join(row(c, start + i, why) for i, c in enumerate(cs)) + "</table>")
 
 
 qualifying = [c for c in order if BD[c["slug"]]["traditions"] >= 2 and not c.get("hold")]
@@ -479,7 +480,7 @@ body = ('<p class="lede">Some ideas keep turning up, in different centuries and 
         "The ranking will evolve as new sources are added.</p>"
         + table(main) +
         "<h2 class=\"big\">Emerging</h2><p>Maxims just outside The 42. Some rank just below the top; others are waiting for stronger backing from a second tradition. Each is marked with its reason, and any of them can join as new sources are found.</p>"
-        + table(emerging, True))
+        + table(emerging, True, len(main) + 1))
 write("index.html", page("42 Maxims — rules for life, with sources", body, 0, "",
                          "Some ideas keep turning up in different centuries and languages. 42 Maxims ranks them by how widely and independently humanity arrived at them, with sources.",
                          jsonld=[{"@context": "https://schema.org", "@type": "WebSite", "@id": WEBSITE_ID, "name": SITE_NAME, "url": SITE_URL + "/",
