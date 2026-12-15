@@ -88,6 +88,12 @@ The long-term feel is a mix of Wikipedia (sourced, neutral, readable), Obsidian 
 - No cookies, tracking or third-party requests in the widget or embed. No scheduled rebuild: the schedule covers three years ahead, and every content change rebuilds it.
 - Checks: `scripts/validate.py` checks the generated daily files when present; `tests/test_daily_feeds.py`.
 
+### 3.4 Data for AI builders [Built]
+- **Separate repo:** [42maxims/maxims-for-ai](https://github.com/42maxims/maxims-for-ai), "an open, evidence-based moral knowledge base and benchmark for AI builders". It has three layers: evidence (maxims, quotes, traditions, provenance), formalisation (the ranking method and `lean/theorems.json`, pointing back to this repo's `lean/`) and application (an AI behaviour spec per maxim and an evaluation benchmark). The site stays people-focused: it links to the repo only from the footer ("For AI builders"), a short section on `/method/` and one line in `llms.txt`.
+- **Single source of truth:** this repo. `scripts/export_ai.py --out <maxims-for-ai checkout>` writes `data/maxims.json`, `data/maxims.csv`, `data/quotes.csv`, `data/maxims/<slug>.md`, `data/export.json` and a byte copy of `lean/theorems.json`. It uses `scoring.py` and the same ordering and The 42 rule as `build.py`, adds stable quote IDs (hash of maxim, voice and text) and a licence class derived from each quote's `translation` note, and records the site commit. Output is deterministic; the other repo's CI re-runs the export at the recorded commit and fails on any difference. Hand-written specs and evals live only in the other repo.
+- **Sync:** manual, with no tokens: after content changes, run the export into a checkout of maxims-for-ai, then its `scripts/render.py` and `scripts/check.py`, and open a PR there. A weekly read-only workflow in that repo fails when its data falls behind this repo's master.
+- Checks: `tests/test_export_ai.py` (counts, scores, The 42, licences, determinism, and the footer, Method and `llms.txt` links).
+
 ### 3.2 Planned
 - Per-quote pages (`/quotes/<slug>/`) with original text, translation, explanation (80–250 words), siblings.
 - Richer tradition pages: a short factual summary per tradition and influence links drawn as a graph.

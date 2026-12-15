@@ -349,7 +349,7 @@ def page(title, body, depth, path=None, desc=None, kind="website", noindex=False
 <main>{body}</main>
 <footer>Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Quotes remain the property of their authors and translators.
 Found an error? <a href="https://github.com/42maxims/42maxims.github.io">Open an issue or pull request</a>.
-<a href="{up}anywhere/">Use 42 Maxims anywhere</a> · <a href="{up}feed.xml">RSS</a>.</footer>{analytics_snippet()}</body></html>"""
+<a href="{up}anywhere/">Use 42 Maxims anywhere</a> · <a href="{up}feed.xml">RSS</a> · <a href="https://github.com/42maxims/maxims-for-ai">For AI builders</a>.</footer>{analytics_snippet()}</body></html>"""
 
 
 def write(rel, txt):
@@ -1060,6 +1060,7 @@ write("method/index.html", page("Method — 42 Maxims", f"""<h1>How Moral Rank w
 <p>The score measures <em>convergence</em>, not truth or moral worth. We never rank traditions or thinkers, only ideas.
 Full details are in <a href="https://github.com/42maxims/42maxims.github.io/blob/master/SPEC.md">the spec</a>.</p>
 <h2>Formally checked</h2><p>The scoring and ranking procedure is also written in the proof language Lean 4, and its key properties are machine-checked: every Moral Rank lies between 0 and 100, the order is total and deterministic, The 42 is exactly the top qualifying maxims, and adding a quote cannot lower a score except through the shared-ancestry discount (which can, and that is proved too). A test checks that the Lean model gives the same scores and order as this site's code. <a href="../formal/">See the proofs</a>. This checks the procedure, not the wisdom of any maxim.</p>
+<h2>For AI builders</h2><p>The same maxims, quotes, scores and Lean theorems are also published as open, machine-readable data, with behaviour specs and evaluation scenarios for AI systems, in a separate repository: <a href="https://github.com/42maxims/maxims-for-ai">maxims-for-ai</a>. It is generated from this site's data and, like this page, measures convergence, not moral truth.</p>
 <h2>Time periods</h2><p>Each quote is placed in one period by when it was written or first recorded:</p><ul>{PERIODS}</ul>
 <h2>Verification labels</h2><dl class="legend">{legend}</dl>
 <p>Translations of non-English texts are public-domain or credited translations. Where we make our own, they are AI-assisted and labelled as such.</p>""", 1,
@@ -1393,6 +1394,7 @@ llms = (f"# {SITE_NAME}\n\n> {ABOUT_MD}\n\n{CITE_MD}\n\n## Data\n\n"
         + f"- [llms-full.txt]({SITE_URL}/llms-full.txt): every maxim with all its quotes and citations as plain text\n\n## Key pages\n\n"
         f"- [The 42]({SITE_URL}/): the 42 highest-ranked maxims, then Emerging\n- [Method]({SITE_URL}/method/): how Moral Rank and verification labels work\n"
         f"- [Formal proofs]({SITE_URL}/formal/): Lean 4 proofs about the ranking procedure, and a small logical model of {len(FORMAL_MAXIMS)} person-to-person maxims (logical structure, not moral truth; theorem list: {SITE_URL}/lean/theorems.json)\n"
+        f"- [For AI builders](https://github.com/42maxims/maxims-for-ai): the same data as JSON, CSV and Markdown with stable IDs, plus AI behaviour specs and evaluation scenarios for every maxim (generated from this site; convergence, not moral truth)\n"
         f"- [Themes]({SITE_URL}/themes/): maxims grouped by topic\n- [Traditions]({SITE_URL}/traditions/): the maxims each tradition supports\n"
         f"- [Voices]({SITE_URL}/voices/) and [Sources]({SITE_URL}/sources/): who said it and which work it is from\n\n## The 42\n\n"
         + "\n".join(md_line(c) for c in main) + "\n\n## Themes\n\n"

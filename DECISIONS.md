@@ -378,3 +378,13 @@
 - **Modelling choices in the conflict files:** a lie and a hurtful truth both count as harm; the priority "never lie, then warn when needed, then speak kindly or keep silent"; forgiveness read as a personal stance (no revenge, no grudge) that leaves redress to justice. These are shown to be consistent, not claimed to be the right ones.
 - **Site:** a new `/formal/` page, "Formalized in Lean" links on the ten modelled maxim pages, a Method section, and short lines in `llms.txt` and `llms-full.txt`. No JSON-LD change, to keep structured data free of claims. The page and tests treat the wording as checking logical structure, not moral truth.
 - `scoring.py`, the constants, `data/` and all scores are unchanged.
+
+## 2026-12-15: Data and specs for AI builders (branch `ai-export`)
+
+- **Requested by the owner** ("AI repo first, then Spanish, French and Chinese") after reviewing a proposal; built and merged overnight on that instruction, with the choices below made by the maintainers.
+- **Separate repo, small site footprint:** the AI-facing material lives in a new public repo, [42maxims/maxims-for-ai](https://github.com/42maxims/maxims-for-ai). The site keeps its people focus and only gains a "For AI builders" footer link, a short Method section and one `llms.txt` line. We do not call it an "AI Constitution"; it is described as an open, evidence-based moral knowledge base and benchmark, and it says that convergence is evidence worth attention, not proof.
+- **Single source of truth:** `scripts/export_ai.py` in this repo generates the other repo's data, stdlib only, deterministic, recording the site commit. It does not import `build.py` (which writes files on import); it repeats the three-line ordering and The 42 rule, and `tests/test_export_ai.py` checks the result against `llms.txt` and `data/generated/scores.json`, so any drift fails CI. `scoring.py`, its constants and all scores are unchanged.
+- **Proofs are not duplicated:** the other repo copies only `lean/theorems.json` (written by the export) and points here for the Lean sources.
+- **Sync without tokens:** pushing from this repo to the other, or a bot opening PRs there, would need a token or secret, so neither is set up. The regen command is documented (SPEC §3.4, both READMEs), and a weekly read-only workflow in the other repo fails when its data is stale.
+- **Quote licences:** the export keeps the free-text `translation` note and adds a `licence` class. Notes that state no licence (original-language text, "as given on sunnah.com") are classed `unstated`, not guessed. Two quotes use CC BY-NC translations via Sefaria, quoted as short extracts; that class is surfaced so reusers can see it.
+- **Licence of the new repo:** CC BY-SA 4.0, matching this repo's single LICENSE.
