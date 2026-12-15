@@ -353,3 +353,7 @@
 ## 2026-12-15: Stories, batch 3: maxims ranked 16–26 (branch `feat/maxim-stories-3`)
 
 - **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `actions-over-words`, `gratitude`, `everything-passes`, `be-present`, `be-still`, `own-your-mistakes`, `pursue-meaning`, `dont-backbite`, `defend-the-vulnerable`, `honour-your-parents`, `mastery`. Same rules and validation as batch 1: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
+
+## 2026-12-15: Stories, batch 4: maxims ranked 27–37 (branch `feat/maxim-stories-4`)
+
+- **Approved for merge without per-batch review** (owner, 15 Dec 2026, "Continue through the stories"). New stories for `get-back-up`, `thoughts-shape-life`, `patience`, `humility`, `leave-it-better`, `you-reap-what-you-sow`, `do-no-harm`, `desire-is-the-root-of-suffering`, `be-a-peacemaker`, `keep-your-word`, `moderation`. Same rules and validation as before: 300–500 words, every quotation word for word from the maxim's own verified or probable quotes with the speaker or work named in the paragraph, no invented anecdotes or dates, KJV for the Bible, no personal names. No quotes, scores or `scoring.py` changed.
