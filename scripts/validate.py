@@ -368,7 +368,145 @@ def validate(root=ROOT):
             for m in ms:
                 if m not in slugs:
                     err(f"{where}: unknown maxim slug '{m}'; use a slug from data/maxims.json concepts")
+    check_i18n(root, D, err, warnings.append)
     return errors, warnings
+
+
+# ---- Translations (data/i18n/, SPEC §3.5): our own writing in es, fr and zh. Quotes are never translated by us, so any
+# quotation inside translated text must be the verified English wording of one of that maxim's quotes, or the published
+# public-domain Bible translation of one of its KJV quotes (data/i18n/bible.json, fetched by scripts/fetch_bible_pd.py).
+I18N_LANGS = ("es", "fr", "zh")
+I18N_SPAN = re.compile("\u201c([^\u201d]*)\u201d|\u00ab([^\u00bb]*)\u00bb|\u300c([^\u300d]*)\u300d|\u300e([^\u300f]*)\u300f")
+I18N_PAIRS = (("\u201c", "\u201d"), ("\u00ab", "\u00bb"), ("\u300c", "\u300d"), ("\u300e", "\u300f"))
+I18N_TAG = re.compile(r"</?([a-z0-9]+)")
+I18N_PH = re.compile(r"\{([a-z_]+)\}")
+BIBLE_REF = re.compile(r"^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\d+):(\d+)(?:[-–](\d+))?\b")
+
+
+def bible_key(q):
+    if not re.search(r"KJV|King James", q.get("work", "") + q.get("translation", "")):
+        return None
+    m = BIBLE_REF.match(q.get("work", ""))
+    if not m:
+        return None
+    book = {"Psalm": "Psalms"}.get(m.group(1), m.group(1))
+    return f"{book} {m.group(2)}:{m.group(3)}" + (f"-{m.group(4)}" if m.group(4) and m.group(4) != m.group(3) else "")
+
+
+def squash(text):
+    """Comparable form for Chinese: every non-word character removed (no spaces between words)."""
+    return re.sub(r"[\W_]+", "", text.lower())
+
+
+def span_ok(span, lang, english, pd):
+    """True when a quoted span is word for word (… for gaps) in a verified English quote or a public-domain verse."""
+    raw = [f for f in re.split(r"…|\.\.\.", span) if norm(f)]
+    if not raw:
+        return False
+    frags = [norm(f) for f in raw]
+    if any(all(f" {f} " in f" {norm(t)} " for f in frags) for t in english):
+        return True
+    if lang == "zh":
+        return any(all(squash(f) in squash(t) for f in raw) for t in pd)
+    return any(all(f" {f} " in f" {norm(t)} " for f in frags) for t in pd)
+
+
+def check_i18n_text(where, text, lang, english, pd, err):
+    if not isinstance(text, str) or not text.strip():
+        err(f"{where}: must be a non-empty string")
+        return
+    if text != text.strip():
+        err(f"{where}: has leading or trailing whitespace")
+    if re.search(r"[<>\"‘„‹›]", text):
+        err(f"{where}: plain text only: no HTML, no straight double quotes and no ‘ „ ‹ › (quote only with “ ”, « », 「 」)")
+    for a, b in I18N_PAIRS:
+        if text.count(a) != text.count(b):
+            err(f"{where}: unbalanced {a} {b} quotation marks")
+    for m in I18N_SPAN.finditer(text):
+        span = next(g for g in m.groups() if g is not None)
+        if not span_ok(span, lang, english, pd):
+            err(f"{where}: quotes “{short(span, 60)}”, which is neither the verified English text of one of this maxim's "
+                "quotes nor the public-domain Bible translation of one (data/i18n/bible.json). Never put our own translation "
+                "inside quotation marks: paraphrase without them, or quote the English word for word")
+
+
+def check_i18n(root, D, err, warn):
+    base = os.path.join(root, "data", "i18n")
+    if not os.path.isdir(base):
+        return
+    def load(name):
+        try:
+            with open(os.path.join(base, name), encoding="utf-8") as f:
+                return json.load(f)
+        except FileNotFoundError:
+            err(f"data/i18n/{name}: file not found"); return None
+        except json.JSONDecodeError as e:
+            err(f"data/i18n/{name}: invalid JSON at line {e.lineno}, column {e.colno}: {e.msg}"); return None
+    ui, bible = load("ui.json"), load("bible.json")
+    if ui is not None:
+        for k, v in ui.get("strings", {}).items():
+            for lang in ("en",) + I18N_LANGS:
+                if not isinstance(v.get(lang), str) or not v[lang].strip():
+                    err(f"data/i18n/ui.json['{k}']: missing '{lang}' text")
+            if all(isinstance(v.get(l), str) for l in ("en",) + I18N_LANGS):
+                for lang in I18N_LANGS:
+                    if set(I18N_PH.findall(v[lang])) != set(I18N_PH.findall(v["en"])):
+                        err(f"data/i18n/ui.json['{k}']['{lang}']: placeholders {sorted(set(I18N_PH.findall(v[lang])))} differ from en {sorted(set(I18N_PH.findall(v['en'])))}")
+                    if sorted(I18N_TAG.findall(v[lang])) != sorted(I18N_TAG.findall(v["en"])):
+                        err(f"data/i18n/ui.json['{k}']['{lang}']: HTML tags differ from the en column")
+                    if v[lang].count("|") != v["en"].count("|"):
+                        err(f"data/i18n/ui.json['{k}']['{lang}']: plural forms (one|other) differ from en")
+    verses = (bible or {}).get("verses", {})
+    for key, e in verses.items():
+        for lang, x in e.items():
+            if lang not in I18N_LANGS or not all(isinstance(x.get(f), str) and x[f] for f in ("text", "ref", "version", "url")):
+                err(f"data/i18n/bible.json['{key}']['{lang}']: needs text, ref, version and url")
+            elif not x["url"].startswith("https://www.biblegateway.com/"):
+                err(f"data/i18n/bible.json['{key}']['{lang}']: url must be the Bible Gateway page the text was fetched from")
+    concepts = {c["slug"]: c for c in D.get("concepts", []) if isinstance(c, dict) and "slug" in c}
+    themes_path = os.path.join(root, "data", "themes.json")
+    themes = json.load(open(themes_path, encoding="utf-8")) if os.path.exists(themes_path) else {}
+    for lang in I18N_LANGS:
+        T = load(f"{lang}.json")
+        if T is None:
+            continue
+        f = f"data/i18n/{lang}.json"
+        M = T.get("maxims", {})
+        for s in sorted(set(M) - set(concepts)):
+            err(f"{f} maxims['{s}']: no concept with that slug in data/maxims.json")
+        for s, c in concepts.items():
+            e = M.get(s)
+            if not isinstance(e, dict):
+                err(f"{f}: maxim '{s}' is not translated (needs maxim and summary)")
+                continue
+            qs = [q for q in D["quotes"] if q.get("concept") == s]
+            english = [q["text"] for q in qs if q.get("ver") in STORY_VERS]
+            pd = [verses[k][lang]["text"] for k in {bible_key(q) for q in qs if q.get("ver") in STORY_VERS} if k and lang in verses.get(k, {})]
+            for field in ("maxim", "summary"):
+                check_i18n_text(f"{f} maxims['{s}'].{field}", e.get(field), lang, english, pd, err)
+            if "story" in e:
+                check_i18n_text(f"{f} maxims['{s}'].story", e["story"], lang, english, pd, err)
+                if not c.get("story"):
+                    err(f"{f} maxims['{s}'].story: the English concept has no story to translate")
+                elif isinstance(e["story"], str):
+                    n_en = len([p for p in re.split(r"\n\s*\n", c["story"]) if p.strip()])
+                    n_tr = len([p for p in re.split(r"\n\s*\n", e["story"]) if p.strip()])
+                    if n_en != n_tr:
+                        warn(f"{f} maxims['{s}'].story: {n_tr} paragraphs, English has {n_en}")
+            unknown = set(e) - {"maxim", "summary", "story"}
+            if unknown:
+                err(f"{f} maxims['{s}']: unknown field(s) {', '.join(sorted(unknown))}")
+        for k in themes:
+            e = T.get("themes", {}).get(k)
+            if not isinstance(e, dict):
+                err(f"{f}: theme '{k}' is not translated (needs title and intro)")
+                continue
+            for field in ("title", "intro"):
+                check_i18n_text(f"{f} themes['{k}'].{field}", e.get(field), lang, [], [], err)
+        for k in D.get("traditions", {}):
+            v = T.get("traditions", {}).get(k)
+            if not isinstance(v, str) or not v.strip():
+                err(f"{f}: tradition '{k}' has no translated name")
 
 
 def check_daily(root):

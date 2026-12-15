@@ -1,0 +1,491 @@
+"""Translated mirrors of the main pages: /es/, /fr/ and /zh/ (SPEC §3.5). Stdlib only; called from build.py.
+
+English stays canonical at the site root. Translations of our own writing live in data/i18n/: ui.json (interface strings),
+<lang>.json (maxim lines, summaries, stories, theme titles and intros, tradition names) and bible.json (public-domain Bible
+translations shown beside the verified KJV text). Quotes are never machine-translated: every quote is shown in its verified
+English wording, labelled as such, and scripts/validate.py checks that translated stories only quote that wording or the
+published public-domain verse text."""
+import json, os, re
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+LANGS = ["es", "fr", "zh"]                       # URL prefixes /es/, /fr/, /zh/
+HREFLANG = {"en": "en", "es": "es", "fr": "fr", "zh": "zh-Hans"}  # <html lang>, hreflang and inLanguage
+OG_LOCALE = {"en": "en_IE", "es": "es_ES", "fr": "fr_FR", "zh": "zh_CN"}
+ENDONYM = {"en": "English", "es": "Español", "fr": "Français", "zh": "中文"}
+
+
+def _load(name):
+    with open(os.path.join(ROOT, "data", "i18n", name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+UI = _load("ui.json")["strings"]
+TEXT = {l: _load(f"{l}.json") for l in LANGS}
+BIBLE = _load("bible.json")["verses"]
+BIBLE_REF = re.compile(r"^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\d+):(\d+)(?:[-–](\d+))?\b")
+BIBLE_VERSION = {"es": "Reina-Valera 1909", "fr": "Louis Segond 1910", "zh": "和合本 1919（简体）"}
+# Pages that exist in every language (base paths, without the language prefix). Everything else is English only.
+STATIC_PAGES = ["", "themes/", "traditions/", "method/", "about/", "formal/", "anywhere/", "maxim-of-the-day/"]
+NAV_TRANSLATED = {"", "themes/", "traditions/", "maxim-of-the-day/", "method/", "about/"}
+
+
+def covered(D, THEMES):
+    """Every base path that has /es/, /fr/ and /zh/ versions."""
+    trads = {q["tradition"] for q in D["quotes"]}
+    return set(STATIC_PAGES) | {f"maxims/{c['slug']}/" for c in D["concepts"]} | {f"themes/{k}/" for k in THEMES} \
+        | {f"traditions/{t}/" for t in D["traditions"] if t in trads}
+
+
+def split_lang(path):
+    """('es', 'maxims/x/') for 'es/maxims/x/'; ('en', path) for an English path."""
+    if path is None:
+        return "en", None
+    head = path.split("/", 1)
+    if head[0] in LANGS and len(head) == 2:
+        return head[0], head[1]
+    return "en", path
+
+
+def prefixed(lang, base):
+    return base if lang == "en" else f"{lang}/{base}"
+
+
+def fr_typo(s):
+    """French spacing: a no-break space before : ; ! ? and inside « », never inside tags or URLs."""
+    parts = re.split(r"(<[^>]+>)", s)
+    for i in range(0, len(parts), 2):
+        p = parts[i]
+        p = re.sub(r" ([:;!?»])", "\u00a0\\1", p)
+        p = re.sub(r"« ", "«\u00a0", p)
+        parts[i] = p
+    return "".join(parts)
+
+
+def t(lang, key, **kw):
+    """UI string for a language, with {placeholders} filled in."""
+    s = UI[key]["en" if lang == "en" else lang]
+    for k, v in kw.items():
+        s = s.replace("{" + k + "}", str(v))
+    return fr_typo(s) if lang == "fr" else s
+
+
+def n_(lang, key, n):
+    one, other = t(lang, key).split("|")
+    return (one if n == 1 else other).replace("{n}", str(n))
+
+
+def and_list(lang, xs):
+    if not xs:
+        return ""
+    if lang == "zh":
+        return xs[0] if len(xs) == 1 else "、".join(xs[:-1]) + "和" + xs[-1]
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + f" {t(lang, 'and')} " + xs[-1]
+
+
+def tx(lang, kind, key, field=None):
+    """Translated content (maxims, themes, traditions) or None when missing."""
+    e = TEXT[lang].get(kind, {}).get(key)
+    if field is None or e is None:
+        return e
+    v = e.get(field)
+    return (fr_typo(v) if lang == "fr" else v) if v else None
+
+
+def bible_ref_key(q):
+    """KJV reference at the start of a quote's work, the key into data/i18n/bible.json; None for other quotes."""
+    if not re.search(r"KJV|King James", q.get("work", "") + q.get("translation", "")):
+        return None
+    m = BIBLE_REF.match(q["work"])
+    if not m:
+        return None
+    book = {"Psalm": "Psalms"}.get(m.group(1), m.group(1))
+    return f"{book} {m.group(2)}:{m.group(3)}" + (f"-{m.group(4)}" if m.group(4) and m.group(4) != m.group(3) else "")
+
+
+def bible_pd(q, lang):
+    k = bible_ref_key(q)
+    return BIBLE.get(k, {}).get(lang) if k else None
+
+
+# ---------------------------------------------------------------- shared chrome (used by build.page for every language)
+
+def alternates(SITE_URL, base):
+    out = "".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE_URL}/{prefixed(l, base)}">' for l in ["en"] + LANGS)
+    return out + f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{base}">'
+
+
+def switcher(lang, base, COVERED):
+    """Language links: the same page in each language when it exists, else that language's home page. Root-relative URLs."""
+    links = []
+    for l in ["en"] + LANGS:
+        target = base if base is not None and base in COVERED else ""
+        cur = ' aria-current="page"' if l == lang else ""
+        links.append(f'<a href="/{prefixed(l, target)}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}"{cur}>{ENDONYM[l]}</a>')
+    return f'<nav class="langs" aria-label="{t(lang, "langs.aria")}">{"".join(links)}</nav>'
+
+
+def nav(lang, up, base, cur, NAV):
+    """Main nav for a translated page: translated sections stay in the language, the rest link to the English page."""
+    keys = {"": "nav.home", "voices/": "nav.voices", "sources/": "nav.sources", "themes/": "nav.themes", "traditions/": "nav.traditions",
+            "maxim-of-the-day/": "nav.daily", "method/": "nav.method", "about/": "nav.about"}
+    here = ' aria-current="page"' if base == cur else ' aria-current="true"'
+    out = ""
+    for h, _label, _extra in NAV:
+        label = t(lang, keys[h])
+        extra = ""
+        if h == "":
+            extra = f' aria-label="{label}"'
+        elif h == "maxim-of-the-day/":
+            a = t(lang, "nav.daily.aria"); extra = f' aria-label="{a}" title="{a}"'
+        if h in NAV_TRANSLATED:
+            href = f"{up}{lang}/{h}"
+        else:
+            href = f"{up}{h}"; extra += ' hreflang="en"'
+        out += f'<a href="{href}"{here if h == cur else ""}{extra}>{label}</a>'
+    return f'<nav aria-label="{t(lang, "nav.aria")}">{out}</nav>'
+
+
+def footer(lang, up, SITE_URL):
+    return t(lang, "footer", license="https://creativecommons.org/licenses/by-sa/4.0/", repo="https://github.com/42maxims/42maxims.github.io",
+             anywhere=f"{up}{lang}/anywhere/", rss=f"{up}feed.xml")
+
+
+def translated_note(lang, base, SITE_URL):
+    return (f'<p class="tr-note">{t(lang, "tr.note")} <a href="/{base}" hreflang="en" lang="en">{t(lang, "tr.link")}</a></p>')
+
+
+# ---------------------------------------------------------------- the translated pages
+
+def build(B):
+    """Writes /<lang>/... for every language. B: build.py's globals (a SimpleNamespace)."""
+    for lang in LANGS:
+        Pages(B, lang).write_all()
+
+
+class Pages:
+    def __init__(self, B, lang):
+        self.B, self.L = B, lang
+
+    # ---- small helpers
+    def s(self, key, **kw):
+        return t(self.L, key, **kw)
+
+    def n(self, key, n):
+        return n_(self.L, key, n)
+
+    def maxim(self, slug):
+        return tx(self.L, "maxims", slug, "maxim")
+
+    def trad(self, key):
+        return tx(self.L, "traditions", key) or self.B.TR[key]["name"]
+
+    def page(self, title, body, depth, base, desc, **kw):
+        return self.B.page(title, body, depth + 1, f"{self.L}/{base}", desc, lang=self.L, **kw)
+
+    def pill(self, ver):
+        esc = self.B.esc
+        return f'<span class="pill v-{ver}" title="{esc(self.s("vert." + ver))}">{esc(self.s("ver." + ver))}</span>'
+
+    def era(self, e):
+        return self.s("era." + e)
+
+    def tlink(self, tkey, up):
+        return f'<a href="{up}{self.L}/traditions/{tkey}/">{self.B.esc(self.trad(tkey))}</a>'
+
+    def src(self, q):
+        return f'<a href="{self.B.esc(q["source"])}">{self.s("src.link")}</a>' if q["source"] else self.s("src.none")
+
+    def who(self, q, up):
+        esc = self.B.esc
+        return (f'— <a href="{up}voices/{q["voice"]}/" hreflang="en">{esc(q["thinker"])}</a>, '
+                f'<a href="{up}sources/{q["source_id"]}/" hreflang="en"><em lang="en">{esc(q["work"])}</em></a>')
+
+    def quote_text(self, q, cls=""):
+        """The verified English text, marked lang=en, then any public-domain Bible translation with its source."""
+        esc = self.B.esc
+        out = f'<blockquote lang="en"{cls}>“{esc(q["text"])}”</blockquote><p class="qlang">{self.s("q.english")}</p>'
+        pd = bible_pd(q, self.L)
+        if pd:
+            out += (f'<p class="pd" lang="{HREFLANG[self.L]}">“{esc(pd["text"])}”<span class="pd-src"> — {esc(pd["ref"])}, '
+                    f'<a href="{esc(pd["url"])}">{esc(pd["version"])}</a> ({self.s("pd.whole")})</span></p>')
+        return out
+
+    def related(self, q, up):
+        esc = self.B.esc
+        parts = [self.tlink(q["tradition"], up), self.era(q["era"]), self.s("rel." + q["rel"]), self.pill(q["ver"]), self.src(q)]
+        if q.get("translation"):
+            parts.append(self.s("src.translation", t=f'<span lang="en">{esc(q["translation"])}</span>'))
+        ech = q.get("echoes", "").strip()
+        ech = f'<div class="echoes">{self.s("echoes", e=chr(0) )}</div>'.replace(chr(0), f'<span lang="en">{esc(ech)}</span>') if ech else ""
+        return (f'<li>{self.quote_text(q)}<div class="cite">{self.who(q, up)}</div>{ech}'
+                f'<div class="meta">{"".join(f"<span>{p}</span>" for p in parts)}</div></li>')
+
+    def table(self, cs, up, why=False):
+        B, esc = self.B, self.B.esc
+        rows = ""
+        for i, c in enumerate(cs):
+            b = B.BD[c["slug"]]; qs = B.quotes_by.get(c["slug"], [])
+            chips = [self.n("n.quote", len(qs)), self.n("n.voice", len({q["thinker"] for q in qs})),
+                     self.n("n.tradition", b["traditions"]), self.n("n.period", b["R"])]
+            if why:
+                chips.append(None)
+            ch = "".join(f'<span class="chip">{x}</span>' for x in chips if x)
+            if why:
+                ch += f'<span class="chip why">{self.reason(c)}</span>'
+            rows += (f'<tr><td class="n">{i + 1}</td><td class="m"><a href="{up}{self.L}/maxims/{c["slug"]}/">{esc(self.maxim(c["slug"]))}</a>'
+                     f'<div class="chips">{ch}</div></td><td class="s">{B.MR[c["slug"]]:.1f}</td></tr>')
+        return (f'<table><tr><th>{self.s("th.n")}</th><th>{self.s("th.maxim")}</th><th class="s">{self.s("mr")}</th></tr>{rows}</table>')
+
+    def reason(self, c):
+        if c.get("hold"):
+            return self.s("reason.hold")
+        if self.B.BD[c["slug"]]["traditions"] < 2:
+            return self.s("reason.second")
+        return self.s("reason.below", n=self.B.TOP_N)
+
+    def ldp(self, typ, base, name, desc, **extra):
+        B = self.B
+        o = B.ld_page(typ, f"{self.L}/{base}", name, desc, inLanguage=HREFLANG[self.L], **extra)
+        return o
+
+    def crumbs(self, *items):
+        return [(name, f"{self.L}/{p}") for name, p in items]
+
+    # ---- pages
+    def write_all(self):
+        self.home(); self.maxims(); self.themes(); self.traditions(); self.method(); self.about(); self.formal()
+        self.anywhere(); self.motd()
+
+    def home(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        up = "../"
+        body = (f'<p class="lede">{self.s("home.lede")}</p><h1>{self.s("home.h1")}</h1><p class="sub">{self.s("home.sub")}</p>'
+                f'<p class="note">{self.s("home.note", q=len(B.qualifying), m=len(B.main), r=len(B.qualifying) - len(B.main))}</p>'
+                + self.table(B.main, up) + f'<h2 class="big">{self.s("emerging.h")}</h2><p>{self.s("emerging.p")}</p>'
+                + self.table(B.emerging, up, True))
+        lst = B.item_list(self.s("home.h1"), [(self.maxim(c["slug"]), f"{L}/maxims/{c['slug']}/") for c in B.main])
+        ldh = self.ldp("CollectionPage", "", self.s("home.title"), self.s("home.desc"), mainEntity=lst)
+        B.write(f"{L}/index.html", self.page(self.s("home.title"), body, 0, "", self.s("home.desc"), jsonld=[ldh]))
+
+    def maxims(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        up = "../../../"
+        for c in B.D["concepts"]:
+            slug = c["slug"]; b = B.BD[slug]; qs = B.quotes_by.get(slug, [])
+            m, summ = self.maxim(slug), tx(L, "maxims", slug, "summary")
+            body = f'<p class="label">{self.s("label.maxim")}</p><h1 class="maxim">{esc(m)}</h1>'
+            si = None
+            if qs:
+                si = B.seed_index(c, qs); sq = qs[si]
+                trn = f'<span lang="en">{esc(sq.get("translation", ""))}</span>'
+                tr = f'<br>{self.s("src.translation", t=trn)}' if sq.get("translation") else ""
+                body += (f'<figure class="seed">{self.quote_text(sq)}'
+                         f'<figcaption class="cite">{self.who(sq, up)} · {self.src(sq)} {self.pill(sq["ver"])}<br>'
+                         f'{self.tlink(sq["tradition"], up)} · {self.era(sq["era"])}{tr}</figcaption></figure>')
+            body += f'<p class="summary">{esc(summ)}</p>'
+            if B.THEMES_OF.get(slug):
+                body += (f'<p class="note">{self.s("label.themes")} '
+                         + ", ".join(f'<a href="{up}{L}/themes/{k}/">{esc(tx(L, "themes", k, "title"))}</a>' for k in B.THEMES_OF[slug]) + "</p>")
+            body += self.share(m, f"{L}/maxims/{slug}/")
+            if c.get("hold"):
+                body += f'<p class="note"><strong>{self.s("hold")}</strong> <span lang="en">{esc(c["hold"])}</span></p>'
+            story = tx(L, "maxims", slug, "story")
+            if story:
+                paras = [f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", story) if p.strip()]
+                more = (f'<details class="story-more"><summary>{self.s("story.more")}</summary>{"".join(paras[1:])}</details>' if len(paras) > 1 else "")
+                body += f'<section class="story" aria-labelledby="story-h"><h2 id="story-h">{self.s("story.h")}</h2>{paras[0]}{more}</section>'
+            elif c.get("story"):
+                body += f'<p class="note">{self.s("story.en", url=f"/maxims/{slug}/")}</p>'
+            rest, items = [], ""
+            for tk, vis, fold in B.tradition_folds(qs, si):
+                if vis:
+                    rest.append(vis); items += self.related(vis, up)
+                if fold:
+                    rest += fold
+                    items += (f'<li class="fold"><details><summary>{self.s("fold", t=esc(self.trad(tk)), n=len(fold))}</summary>'
+                              f'<ul class="quotes">{"".join(self.related(q, up) for q in fold)}</ul></details></li>')
+            if qs:
+                pd_note = (" " + self.s("q.note.bible", version=BIBLE_VERSION[L])) if any(bible_pd(q, L) for q in qs) else ""
+                body += f'<p class="note qnote">{self.s("q.note")}{pd_note}</p>' if not rest else ""
+            if rest:
+                pd_note = (" " + self.s("q.note.bible", version=BIBLE_VERSION[L])) if any(bible_pd(q, L) for q in qs) else ""
+                body += f'<h2>{self.s("related.h")}</h2><p class="note qnote">{self.s("q.note")}{pd_note}</p><ul class="quotes">{items}</ul>'
+            body += (f'<h2>{self.s("score.h")}</h2><p>{self.s("score.line", mr=f"{B.MR[slug]:.1f}", e=format(b["E"], ".2f"))}</p>'
+                     f'<p class="formula"><code>E = ln(1+{b["Q"]:.2f}) + √{b["K"]:.2f} + 3·{b["T"]:.2f} + 1.5·{b["R"]} = {b["E"]:.2f}</code></p>'
+                     f'<p class="howto"><small><a href="{up}{L}/method/">{self.s("howto")}</a>'
+                     + (f' · <a class="formal-link" href="{up}{L}/formal/#{slug}">{self.s("formal.link")}</a>' if slug in B.FORMAL_MAXIMS else "")
+                     + "</small></p>")
+            if c.get("books") or c.get("links"):
+                body += f'<p class="note">{self.s("deeper.en", url=f"/maxims/{slug}/")}</p>'
+            n = b["traditions"]
+            title = B.fit_title(self.s("maxim.title", m=m.rstrip(".。"), n=n) if n >= 2 else self.s("maxim.title1", m=m.rstrip(".。")))
+            shown = ([qs[si]] if qs else []) + rest
+            main_ld = {"@type": "CreativeWork", "@id": f"{B.SITE_URL}/{L}/maxims/{slug}/#maxim", "name": m, "description": summ,
+                       "inLanguage": HREFLANG[L], "translationOfWork": {"@id": f"{B.SITE_URL}/maxims/{slug}/#maxim"},
+                       "hasPart": [B.quotation_ld(q) for q in shown if q["ver"] in B.LD_VER]}
+            ldm = self.ldp("ItemPage", f"maxims/{slug}/", m, summ, mainEntity=main_ld)
+            B.write(f"{L}/maxims/{slug}/index.html", self.page(title, body, 2, f"maxims/{slug}/", f"{m} {summ}", kind="article",
+                                                              jsonld=[ldm], crumbs=self.crumbs(), crumb=m))
+
+    def share(self, text, path):
+        B, esc = self.B, self.B.esc
+        from urllib.parse import quote
+        url = f"{B.SITE_URL}/{path}"
+        u, tq = quote(url, safe=""), quote(text, safe="")
+        rel = 'target="_blank" rel="noopener noreferrer"'
+        js = B.SHARE_JS.replace("'Copied'", json.dumps(self.s("share.copied"), ensure_ascii=False).replace('"', "'"))
+        return (f'<div class="share" role="group" aria-label="{self.s("share.aria")}"><span class="share-label">{self.s("share.label")}</span>'
+                f'<a href="https://twitter.com/intent/tweet?text={tq}&amp;url={u}" {rel} aria-label="{self.s("share.x")}">X</a>'
+                f'<a href="https://www.linkedin.com/sharing/share-offsite/?url={u}" {rel} aria-label="{self.s("share.li")}">LinkedIn</a>'
+                f'<a id="plainlink" href="{url}" aria-label="{self.s("share.link.aria")}">{self.s("share.link")}</a>'
+                f'<button type="button" id="copylink" data-url="{url}" aria-label="{self.s("share.copy.aria")}" hidden>{self.s("share.copy")}</button>'
+                f'<span id="copied" class="copied" role="status" aria-live="polite"></span></div><script>{js}</script>')
+
+    def card(self, slug, q, more, up):
+        B, esc, L = self.B, self.B.esc, self.L
+        b = B.BD[slug]
+        out = f'<h2 class="entry-title"><a href="{up}{L}/maxims/{slug}/">{esc(self.maxim(slug))}</a></h2>'
+        if q:
+            out += (f'<figure class="seed">{self.quote_text(q)}<figcaption class="cite">{self.who(q, up)} · {self.src(q)} {self.pill(q["ver"])}'
+                    f'<br>{self.tlink(q["tradition"], up)} · {self.era(q["era"])}</figcaption></figure>')
+        chips = [self.n("n.quote", len(B.quotes_by.get(slug, []))), self.n("n.tradition", b["traditions"])]
+        return (f'<article class="entry">{out}<div class="entry-foot"><div class="chips">{"".join('<span class="chip">' + x + '</span>' for x in chips)}</div>'
+                f'<a class="more" href="{up}{L}/maxims/{slug}/">{more} →</a></div></article>')
+
+    def themes(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        up = "../../../"
+        for k, th in B.THEMES.items():
+            title, intro = tx(L, "themes", k, "title"), tx(L, "themes", k, "intro")
+            ms = B.by_rank(th["maxims"])
+            trads = {q["tradition"] for m in ms for q in B.quotes_by.get(m, []) if B.weight(q) > 0}
+            others = "".join(f'<li><a href="../{o}/">{esc(tx(L, "themes", o, "title"))}</a></li>' for o in B.THEMES if o != k)
+            body = (f'<p class="label">{self.s("theme.label")}</p><h1>{esc(title)}</h1><p class="lede">{esc(intro)}</p>'
+                    f'<p class="note">{self.s("theme.note", maxims=self.n("n.maxim", len(ms)), trads=self.n("n.tradition", len(trads)))}</p>'
+                    + "".join(self.card(m, B.seed_of(m), self.s("theme.more"), up) for m in ms)
+                    + f'<h2>{self.s("theme.others")}</h2><ul>{others}</ul>')
+            desc = self.s("theme.desc", t=title, rules=self.n("n.rule", len(ms)), n=len(trads))
+            ldt = self.ldp("CollectionPage", f"themes/{k}/", title, intro,
+                           mainEntity=B.item_list(title, [(self.maxim(m), f"{L}/maxims/{m}/") for m in ms]))
+            B.write(f"{L}/themes/{k}/index.html", self.page(B.fit_title(self.s("theme.title", t=title, n=len(trads))), body, 2, f"themes/{k}/", desc,
+                                                            jsonld=[ldt], crumbs=self.crumbs((self.s("nav.themes"), "themes/")), crumb=title))
+        intro = self.s("themes.intro")
+        items = "".join(f'<li><a href="{k}/">{esc(tx(L, "themes", k, "title"))}</a><div class="chips"><span class="chip">{self.n("n.maxim", len(th["maxims"]))}</span></div>'
+                        f'<p class="vmeta">{"; ".join(esc(self.maxim(m)) for m in B.by_rank(th["maxims"]))}</p></li>' for k, th in B.THEMES.items())
+        lst = B.item_list(self.s("nav.themes"), [(tx(L, "themes", k, "title"), f"{L}/themes/{k}/") for k in B.THEMES])
+        B.write(f"{L}/themes/index.html", self.page(self.s("themes.title"), f'<h1>{self.s("nav.themes")}</h1><p>{intro}</p><ul class="index">{items}</ul>', 1,
+                                                    "themes/", intro, jsonld=[self.ldp("CollectionPage", "themes/", self.s("nav.themes"), intro, mainEntity=lst)],
+                                                    crumbs=self.crumbs()))
+
+    def traditions(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        up = "../../../"
+        for tk, tr in B.TR.items():
+            if tk not in B.quotes_by_tradition:
+                continue
+            qs, ms = B.quotes_by_tradition[tk], B.TRAD_MAXIMS[tk]
+            name = self.trad(tk)
+            voices = sorted({q["thinker"] for q in qs}, key=B.sort_key)
+            vs = and_list(L, voices) if len(voices) <= 6 else ("、" if L == "zh" else ", ").join(voices[:6]) + (" " if L != "zh" else "") + self.s("and.others")
+            note = ""
+            if tr.get("derives_from"):
+                ps = tr["derives_from"] if isinstance(tr["derives_from"], list) else [tr["derives_from"]]
+                q1, q2 = ("“", "”") if L == "zh" else ("« ", " »") if L == "fr" else ("«", "»")
+                pn = and_list(L, [q1 + self.trad(p) + q2 for p in ps])
+                note = f'<p class="note">{self.s("trad.derives", name=esc(name), parents=esc(pn), method=f"{up}{L}/method/")}</p>'
+            lede = self.s("trad.lede", name=name, maxims=self.n("n.maxim", len(ms)), quotes=self.n("n.quote", len(qs)), voices=vs)
+            cards = ""
+            for m in ms:
+                k = sum(1 for q in qs if q["concept"] == m)
+                cards += self.card(m, B.tradition_best(tk, m), self.s("trad.more") + (self.s("trad.more.n", quotes=self.n("n.quote", k), name=name) if k > 1 else ""), up)
+            body = (f'<p class="label">{self.s("trad.label")}</p><h1>{esc(name)}</h1><p class="lede">{esc(lede)}</p>{note}'
+                    f'<p class="note">{self.s("trad.note")}</p>' + cards + f'<p><a href="../">{self.s("trad.all")}</a></p>')
+            desc = self.s("trad.desc", name=name, rules=self.n("n.rule", len(ms)), quotes=self.n("n.quote", len(qs)))
+            ldr = self.ldp("CollectionPage", f"traditions/{tk}/", name, lede, about={"@type": "Thing", "name": name},
+                           mainEntity=B.item_list(name, [(self.maxim(m), f"{L}/maxims/{m}/") for m in ms]))
+            B.write(f"{L}/traditions/{tk}/index.html", self.page(B.fit_title(self.s("trad.title", name=name, rules=self.n("n.rule", len(ms)))), body, 2,
+                                                                 f"traditions/{tk}/", desc, noindex=len(ms) < B.TRAD_MIN, jsonld=[ldr],
+                                                                 crumbs=self.crumbs((self.s("nav.traditions"), "traditions/")), crumb=name))
+        intro = self.s("trads.intro")
+        order = sorted(B.TRAD_MAXIMS, key=lambda k: (-len(B.TRAD_MAXIMS[k]), B.sort_key(B.TR[k]["name"])))
+        rows = "".join(f'<li><a href="{k}/">{esc(self.trad(k))}</a><div class="chips"><span class="chip">{self.n("n.maxim", len(B.TRAD_MAXIMS.get(k, [])))}</span>'
+                       f'<span class="chip">{self.n("n.quote", len(B.quotes_by_tradition.get(k, [])))}</span></div></li>' for k in order)
+        lst = B.item_list(self.s("nav.traditions"), [(self.trad(k), f"{L}/traditions/{k}/") for k in B.TR if len(B.TRAD_MAXIMS.get(k, [])) >= B.TRAD_MIN])
+        B.write(f"{L}/traditions/index.html", self.page(self.s("trads.title"), f'<h1>{self.s("nav.traditions")}</h1><p>{intro}</p><ul class="index">{rows}</ul>', 1,
+                                                        "traditions/", intro, jsonld=[self.ldp("CollectionPage", "traditions/", self.s("nav.traditions"), intro, mainEntity=lst)],
+                                                        crumbs=self.crumbs()))
+
+    def lang_note(self):
+        return self.s("about.lang")
+
+    def method(self):
+        B, L = self.B, self.L
+        terms = '<ul class="terms">' + "".join(f"<li>{self.s('terms.' + k, wt=f'{B.W_T:g}', wr=f'{B.W_R:g}')}</li>" for k in ("w", "q", "k", "t", "r", "mr")) + "</ul>"
+        periods = "".join(f"<li>{self.era(e)}</li>" for e in B.ERA_ORDER)
+        legend = "".join(f"<dt>{self.pill(k)}</dt><dd>{self.s('legend.' + k)}</dd>" for k in B.VER_ORDER)
+        body = self.s("method.body", formula=B.FORMULA, terms=terms, periods=periods, legend=legend, formal="../formal/",
+                      spec="https://github.com/42maxims/42maxims.github.io/blob/master/SPEC.md", lang_note=self.lang_note())
+        B.write(f"{L}/method/index.html", self.page(self.s("method.title"), body, 1, "method/", self.s("method.desc"), crumbs=self.crumbs()))
+
+    def about(self):
+        B, L = self.B, self.L
+        body = self.s("about.body", repo="https://github.com/42maxims/42maxims.github.io", lang_note=self.lang_note())
+        B.write(f"{L}/about/index.html", self.page(self.s("about.title"), body, 1, "about/", self.s("about.desc"), crumbs=self.crumbs()))
+
+    def formal(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        F = B.FORMAL
+
+        def item(th):
+            asm = "; ".join(F["assumptions"][a] for a in th["assumptions"])
+            return (f'<li><strong>{self.s("fk." + th["kind"])}:</strong> <span lang="en">{esc(th["statement"])}</span> '
+                    f'<a href="{B.REPO_BLOB}{th["file"]}#L{B.theorem_line(th)}"><code>{esc(th["name"])}</code></a>'
+                    + (f'<br><small>{self.s("fk.assumes", a=esc(asm))}</small>' if asm else "") + "</li>")
+        ranking = [x for x in F["theorems"] if x["group"] == "ranking"]
+        deontic = [x for x in F["theorems"] if x["group"] == "deontic"]
+        used = {a for x in deontic for a in x["assumptions"]}
+        sections = "".join(
+            f'<section id="{c["slug"]}" class="formal-maxim"><h3><a href="../maxims/{c["slug"]}/">{esc(self.maxim(c["slug"]))}</a></h3>'
+            f'<ul>{"".join(item(x) for x in deontic if c["slug"] in x["maxims"])}</ul></section>'
+            for c in B.order if c["slug"] in B.FORMAL_MAXIMS)
+        assumptions = "".join("<li>" + esc(F["assumptions"][a]) + "</li>" for a in F["assumptions"] if a in used)
+        body = (self.s("formal.intro", lean="https://github.com/42maxims/42maxims.github.io/tree/master/lean", json="../../lean/theorems.json", n=len(B.FORMAL_MAXIMS))
+                + f'<h2 id="ranking">{self.s("formal.h.ranking")}</h2><p>{self.s("formal.p.ranking")}</p>'
+                + f'<ul class="formal">{"".join(item(x) for x in ranking)}</ul>'
+                + f'<h2 id="deontic">{self.s("formal.h.deontic")}</h2>{self.s("formal.p.deontic")}'
+                + f'<h3 id="assumptions">{self.s("formal.h.assump")}</h3><ul lang="en">{assumptions}</ul>'
+                + f'<h3>{self.s("formal.h.maxims")}</h3>{sections}'
+                + f'<h2 id="not-claimed">{self.s("formal.h.not")}</h2>{self.s("formal.not")}'
+                + f'<h2 id="check">{self.s("formal.h.check")}</h2><pre><code>cd lean\nlake exe cache get\nlake build\nlake exe scores ../data/maxims.json &gt; /tmp/lean-scores.json\npython3 scripts/check_against_python.py /tmp/lean-scores.json</code></pre>')
+        B.write(f"{L}/formal/index.html", self.page(self.s("formal.title"), body, 1, "formal/", self.s("formal.desc"), crumbs=self.crumbs()))
+
+    def anywhere(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        S = B.SITE_URL
+        snip_js = f'<script src="{S}/widget.js" async></script>'
+        snip_js2 = '<div id="maxim"></div>\n<script src="' + S + '/widget.js" data-target="maxim" data-theme="dark" async></script>'
+        snip_if = (f'<iframe src="{S}/embed/" title="Maxim of the day from {B.SITE_NAME}" width="100%" height="260" '
+                   'style="border:0;max-width:36rem" loading="lazy"></iframe>')
+        body = self.s("anywhere.body", motd="../maxim-of-the-day/", en_note=self.s("anywhere.en"), snip_js=esc(snip_js), snip_js2=esc(snip_js2),
+                      snip_if=esc(snip_if), rss="../../feed.xml", json="../../daily.json", license=B.LICENSE_URL, en="/anywhere/")
+        B.write(f"{L}/anywhere/index.html", self.page(self.s("anywhere.title"), body, 1, "anywhere/", self.s("anywhere.desc"), crumbs=self.crumbs()))
+
+    def motd(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        up = "../../"
+        lst = [dict(e, maxim=self.maxim(e["slug"]), period=self.era(next(k for k, v in B.ERA_LABEL.items() if v == e["period"])),
+                    tradition=self.trad(next(k for k, v in B.TR.items() if v["name"] == e["tradition"]))) for e in B.MOTD]
+        e = lst[0]
+        card = (f'<p class="label">{self.s("nav.daily.aria")}</p><h1 class="maxim"><a id="motd-link" href="{up}{L}/maxims/{e["slug"]}/">{esc(e["maxim"])}</a></h1>'
+                f'<figure class="seed"><blockquote id="motd-text" lang="en">“{esc(e["text"])}”</blockquote><p class="qlang">{self.s("q.english")}</p>'
+                f'<figcaption class="cite" id="motd-cite">— <a href="{up}voices/{e["voice"]}/" hreflang="en">{esc(e["who"])}</a>, '
+                f'<a href="{up}sources/{e["source_id"]}/" hreflang="en"><em lang="en">{esc(e["work"])}</em></a> {self.pill("verified")}'
+                f'<br>{esc(e["tradition"])} · {e["period"]}</figcaption></figure>'
+                f'<p><a id="motd-more" href="{up}{L}/maxims/{e["slug"]}/">{self.s("motd.more")}</a></p>')
+        js = B.motd_js.replace(json.dumps(B.MOTD, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"),
+                               json.dumps(lst, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
+        js = js.replace("var u='../';", f"var u='{up}';").replace("u+'maxims/'", f"u+'{L}/maxims/'")
+        assert js != B.motd_js
+        body = (card + f'<p class="note">{self.s("motd.note", n=len(lst))} <noscript>{self.s("motd.noscript", home="../")}</noscript></p>'
+                f"<script>{js}</script>")
+        B.write(f"{L}/maxim-of-the-day/index.html", self.page(self.s("motd.title"), body, 1, "maxim-of-the-day/", self.s("motd.desc"), crumbs=self.crumbs()))
