@@ -82,6 +82,16 @@ def clean(t, lang):
     return unicodedata.normalize("NFC", t)
 
 
+# Bible Gateway labels CUVS references with traditional-character book names (and 歌林多 for Corinthians); the zh pages use
+# the standard simplified CUV names.
+ZH_BOOKS = {"以弗所書": "以弗所书", "使徒行傳": "使徒行传", "傳道書": "传道书", "出埃及記": "出埃及记", "利未記": "利未记", "創世記": "创世记", "加拉太書": "加拉太书", "希伯來書": "希伯来书", "帖撒羅尼迦前書": "帖撒罗尼迦前书", "彌迦書": "弥迦书", "提摩太前書": "提摩太前书", "提摩太後書": "提摩太后书", "撒迦利亞": "撒迦利亚书", "歌林多前書": "哥林多前书", "歌林多後書": "哥林多后书", "歌羅西書": "歌罗西书", "申命記": "申命记", "約伯記": "约伯记", "約書亞記": "约书亚记", "約翰福音": "约翰福音", "羅馬書": "罗马书", "腓立比書": "腓立比书", "詩篇": "诗篇", "雅各書": "雅各书", "馬太福音": "马太福音"}
+
+
+def zh_book(local):
+    m = re.match(r"^(\D+)(.*)$", local)
+    return ZH_BOOKS.get(m.group(1), m.group(1)) + m.group(2) if m else local
+
+
 def gateway(book, ch, v1, v2, lang, ed):
     ver = ed["gateway"]
     ref = ref_key((book, ch, v1, v2))
@@ -114,6 +124,8 @@ def gateway(book, ch, v1, v2, lang, ed):
     if not loc:
         raise SystemExit(f"{ref} {ver}: no localized reference on the page")
     local = clean(loc.group(1), lang)
+    if lang == "zh":
+        local = zh_book(local)
     if v2 != v1:  # the page links the first verse only; keep its localized book name and add the range
         local = re.sub(r"\s*\d+:\d+.*$", "", local) + ("" if lang in NO_SPACE else " ") + f"{ch}:{v1}-{v2}"
     return text, local, url, own
