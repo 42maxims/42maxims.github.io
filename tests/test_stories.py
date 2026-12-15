@@ -112,6 +112,47 @@ class StoryPage(unittest.TestCase):
             paras = [html.unescape(p) for p in re.findall(r"<p>(.*?)</p>", sec, re.S)]
             self.assertEqual(paras, c["story"].split("\n\n"))
 
+    def test_story_is_a_teaser_with_a_native_disclosure(self):
+        for c in WITH:
+            h = self.page(c["slug"])
+            sec = re.findall(r'<section class="story".*?</section>', h, re.S)[0]
+            paras = c["story"].split("\n\n")
+            # heading, first paragraph, then one closed <details> holding every other paragraph
+            m = re.fullmatch(r'<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>(<p>.*?</p>)'
+                             r'<details class="story-more"><summary>Read the full story</summary>(.*)</details></section>', sec, re.S)
+            self.assertIsNotNone(m, c["slug"])
+            self.assertEqual(html.unescape(m.group(1)), f"<p>{paras[0]}</p>")
+            self.assertEqual([html.unescape(x) for x in re.findall(r"<p>(.*?)</p>", m.group(2), re.S)], paras[1:])
+            self.assertEqual(sec.count("<details"), 1)
+            self.assertNotRegex(sec, r"<details[^>]*\bopen")  # collapsed by default
+            self.assertNotRegex(sec, r"<script|onclick|<button")  # no JavaScript
+
+    def test_full_text_stays_in_the_html_for_crawlers(self):
+        for c in WITH:
+            h = html.unescape(self.page(c["slug"]))
+            for para in c["story"].split("\n\n"):
+                self.assertIn(para, h)
+
+    def test_disclosure_styled_for_light_and_dark(self):
+        css = open(os.path.join(ROOT, "style.css"), encoding="utf-8").read()
+        self.assertIn(".story-more summary{", css)
+        rule = re.search(r"\.story-more summary\{([^}]*)\}", css).group(1)
+        # colours come from the theme variables, which the dark scheme overrides; no hard-coded colours
+        self.assertIn("var(--accent)", rule)
+        self.assertIn("var(--card)", rule)
+        self.assertNotRegex(rule, r"#[0-9a-fA-F]{3,6}\b")
+        self.assertIn("prefers-color-scheme:dark", css)
+
+    def test_one_paragraph_story_has_no_disclosure(self):
+        import importlib.util
+        src = open(os.path.join(ROOT, "build.py"), encoding="utf-8").read()
+        fn = re.search(r"def story_block\(story\):.*?\n\n\n", src, re.S).group(0)
+        ns = {"re": re, "esc": lambda x: html.escape(x, quote=False)}
+        exec(fn, ns)
+        out = ns["story_block"]("Only one paragraph here.")
+        self.assertNotIn("<details", out)
+        self.assertIn("<p>Only one paragraph here.</p>", out)
+
     def test_story_comes_before_related_expressions(self):
         for c in WITH:
             h = self.page(c["slug"])
