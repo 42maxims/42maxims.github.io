@@ -1747,5 +1747,33 @@
       "https://en.wikipedia.org/wiki/Discourses_of_Epictetus",
       "https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments"
     ]
+  },
+  "wisdom-of-life": {
+    "title": "The Wisdom of Life",
+    "voice": "arthur-schopenhauer",
+    "kind": "book",
+    "dates": "1851",
+    "tradition": "german-philosophy",
+    "period": "modern",
+    "summary": "The first part of Schopenhauer's Aphorisms on the Wisdom of Life (Aphorismen zur Lebensweisheit), published in Parerga and Paralipomena in 1851. T. Bailey Saunders translated it into English as The Wisdom of Life; its second chapter weighs what a person is against what they have and how they are seen.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Parerga_and_Paralipomena",
+      "https://www.gutenberg.org/ebooks/10741"
+    ]
+  },
+  "winters-tale": {
+    "title": "The Winter's Tale",
+    "voice": "william-shakespeare",
+    "kind": "book",
+    "dates": "c. 1609–1611",
+    "tradition": "english-poetry",
+    "period": "early-modern",
+    "summary": "A late play by William Shakespeare, first printed in the 1623 First Folio. In the fourth act the pedlar and rogue Autolycus sings a short song on the road about a merry heart and a sad one.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/The_Winter%27s_Tale",
+      "https://www.gutenberg.org/ebooks/1539"
+    ]
   }
 }
