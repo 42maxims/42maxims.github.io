@@ -79,15 +79,15 @@ BIBLE_REF = re.compile(r"^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\d+):(\d
 # the version recorded in its bible.json entries, and a language with no entries shows no verse at all.
 BIBLE_VERSION = {"es": "Reina-Valera 1909", "fr": "Louis Segond 1910", "zh": "和合本 1919（简体）"}
 # Pages that exist in every language (base paths, without the language prefix). Everything else is English only.
-STATIC_PAGES = ["", "themes/", "traditions/", "method/", "about/", "formal/", "anywhere/", "maxim-of-the-day/"]
-NAV_TRANSLATED = {"", "themes/", "traditions/", "maxim-of-the-day/", "method/", "about/"}
+STATIC_PAGES = ["", "voices/", "sources/", "themes/", "traditions/", "method/", "about/", "formal/", "anywhere/", "maxim-of-the-day/"]
+NAV_TRANSLATED = {"", "voices/", "sources/", "themes/", "traditions/", "maxim-of-the-day/", "method/", "about/"}  # every item of the main nav
 
 
-def covered(D, THEMES):
+def covered(D, THEMES, VOICES=(), SOURCES=()):
     """Every base path that has a version in every language."""
     trads = {q["tradition"] for q in D["quotes"]}
     return set(STATIC_PAGES) | {f"maxims/{c['slug']}/" for c in D["concepts"]} | {f"themes/{k}/" for k in THEMES} \
-        | {f"traditions/{t}/" for t in D["traditions"] if t in trads}
+        | {f"traditions/{t}/" for t in D["traditions"] if t in trads} | {f"voices/{k}/" for k in VOICES} | {f"sources/{k}/" for k in SOURCES}
 
 
 def split_lang(path):
@@ -217,7 +217,7 @@ def switcher(lang, base, COVERED):
 
 
 def nav(lang, up, base, cur, NAV):
-    """Main nav for a translated page: translated sections stay in the language, the rest link to the English page."""
+    """Main nav for a translated page: every item links to that language's version of the page."""
     keys = {"": "nav.home", "voices/": "nav.voices", "sources/": "nav.sources", "themes/": "nav.themes", "traditions/": "nav.traditions",
             "maxim-of-the-day/": "nav.daily", "method/": "nav.method", "about/": "nav.about"}
     here = ' aria-current="page"' if base == cur else ' aria-current="true"'
@@ -289,8 +289,8 @@ class Pages:
 
     def who(self, q, up):
         esc = self.B.esc
-        return (f'— <a href="{up}voices/{q["voice"]}/" hreflang="en">{esc(q["thinker"])}</a>, '
-                f'<a href="{up}sources/{q["source_id"]}/" hreflang="en"><em lang="en">{esc(q["work"])}</em></a>')
+        return (f'— <a href="{up}{self.L}/voices/{q["voice"]}/">{esc(q["thinker"])}</a>, '
+                f'<a href="{up}{self.L}/sources/{q["source_id"]}/"><em lang="en">{esc(q["work"])}</em></a>')
 
     def quote_text(self, q, cls=""):
         """The verified English text, marked lang=en, then any public-domain Bible translation with its source."""
@@ -346,7 +346,152 @@ class Pages:
     # ---- pages
     def write_all(self):
         self.home(); self.maxims(); self.themes(); self.traditions(); self.method(); self.about(); self.formal()
-        self.anywhere(); self.motd()
+        self.anywhere(); self.motd(); self.voices_index(); self.voice_pages(); self.sources_index(); self.source_pages()
+
+    # ---- voices and sources (menu pages): the two index pages and one page per voice and per source. Names of people and titles of
+    # works stay as they are (marked lang="en"); summaries, dates and every label are translated (data/i18n/<lang>.json "voices", "sources").
+    def vs(self, kind, slug, field):
+        v = tx(self.L, kind, slug, field)
+        if v is None:
+            raise KeyError(f"data/i18n/{self.L}.json {kind}['{slug}'].{field} is missing")
+        return v
+
+    def kind_label(self, lab):
+        """Translated chip label of a voice (its kind label, or the per-voice label override)."""
+        k = {v: k for k, v in self.B.VOICE_KIND.items()}[lab]
+        return self.s("vk." + k)
+
+    def profile(self, kind, slug, e, heading, extra=()):
+        esc = self.B.esc
+        facts = [esc(self.vs(kind, slug, "dates")), esc(self.trad(e["tradition"])), self.era(e["period"]), *extra]
+        refs = "".join(f'<li><a href="{esc(u)}">{esc(u)}</a></li>' for u in e["refs"])
+        note = f'<p class="note">{self.s("conf." + e["confidence"])}</p>' if e["confidence"] in ("thin", "uncertain") else ""
+        return (f'<section class="profile"><h1><span lang="en">{esc(heading)}</span></h1><div class="meta">{"".join(f"<span>{f}</span>" for f in facts)}</div>'
+                f'<p>{esc(self.vs(kind, slug, "summary"))}</p>{note}' + (f'<p class="label">{self.s("refs.h")}</p><ul>{refs}</ul>' if refs else "") + "</section>")
+
+    def entry(self, q, show_voice, show_work):
+        """One quote on a voice or source page (/<lang>/voices/x/, depth 3): verified English text, who and where, verification, maxim."""
+        B, esc, L = self.B, self.B.esc, self.L
+        up = "../../../"
+        nm = f'<span lang="en">{esc(q["thinker"])}</span>'
+        who = f'<a href="{up}{L}/voices/{q["voice"]}/">{nm}</a>' if show_voice else nm
+        wk = f'<em lang="en">{esc(q["work"])}</em>'
+        where = f'<a href="{up}{L}/sources/{q["source_id"]}/">{wk}</a>' if show_work else wk
+        c = B.CONCEPT[q["concept"]]
+        parts = [self.pill(q["ver"]), self.src(q), self.s("entry.maxim", m=f'<a href="{up}{L}/maxims/{c["slug"]}/">{esc(self.maxim(c["slug"]))}</a>')]
+        if q.get("translation"):
+            parts.append(self.s("src.translation", t=f'<span lang="en">{esc(q["translation"])}</span>'))
+        ech = q.get("echoes", "").strip()
+        ech = f'<div class="echoes">{self.s("echoes", e=chr(0))}</div>'.replace(chr(0), f'<span lang="en">{esc(ech)}</span>') if ech else ""
+        return (f'<li>{self.quote_text(q)}<div class="cite">— {who}, {where}</div>{ech}'
+                f'<div class="meta">{"".join(f"<span>{p}</span>" for p in parts)}</div></li>')
+
+    def voice_pages(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        for slug, v in B.VOICES.items():
+            qs = B.quotes_by_voice.get(slug, [])
+            works = sorted((k for k, s in B.SOURCES.items() if s["voice"] == slug), key=lambda k: B.sort_key(B.SOURCES[k]["title"]))
+            lab = B.voice_label(v)
+            kind = f'<a class="chip-link" href="../#{B.label_slug(lab)}">{self.kind_label(lab)}</a>'
+            body = f'<p class="label">{self.s("voice.label")}</p>' + self.profile("voices", slug, v, v["name"], [kind])
+            if works:
+                body += f'<h2>{self.s("voice.works")}</h2><ul>' + "".join(
+                    f'<li><a href="../../sources/{k}/"><em lang="en">{esc(B.SOURCES[k]["title"])}</em></a></li>' for k in works) + "</ul>"
+            if qs:
+                body += f'<h2>{self.s("voice.quotes", n=len(qs))}</h2><ul class="quotes">{"".join(self.entry(q, False, True) for q in qs)}</ul>'
+            else:
+                body += f'<p class="note">{self.s("voice.noquotes")}</p>'
+            summ = self.vs("voices", slug, "summary")
+            who = B.person_ld(slug)
+            if who:
+                ld = [self.ldp("ProfilePage", f"voices/{slug}/", v["name"], summ, mainEntity=B.with_same_as(dict(who, description=summ), v["name"], v["refs"]))]
+            else:  # collectives and scriptures: a page about a text or group, not a Person
+                ld = [self.ldp("WebPage", f"voices/{slug}/", v["name"], summ, about={"@type": "Thing", "name": v["name"], "description": summ})]
+            B.write(f"{L}/voices/{slug}/index.html", self.page(f"{v['name']} — 42 Maxims", body, 2, f"voices/{slug}/", summ, kind="profile",
+                                                               noindex=not (qs or works), jsonld=ld, crumbs=self.crumbs((self.s("nav.voices"), "voices/"))))
+
+    def source_pages(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        for slug, s in B.SOURCES.items():
+            qs = B.quotes_by_source.get(slug, [])
+            extra = [self.s("sk." + s["kind"])]
+            if s["voice"]:
+                extra.insert(0, f'<a href="../../voices/{s["voice"]}/"><span lang="en">{esc(B.VOICES[s["voice"]]["name"])}</span></a>')
+            body = f'<p class="label">{self.s("source.label")}</p>' + self.profile("sources", slug, s, s["title"], extra)
+            if s.get("verification"):
+                body += f'<p class="note">{self.s("src.verif", v=esc(self.vs("sources", slug, "verification")))}</p>'
+            body += f'<h2>{self.s("voice.quotes", n=len(qs))}</h2><ul class="quotes">{"".join(self.entry(q, True, False) for q in qs)}</ul>'
+            summ = self.vs("sources", slug, "summary")
+            work = B.with_same_as(dict(B.source_ld(slug), description=summ), s["title"], s["refs"], ("book",))
+            B.write(f"{L}/sources/{slug}/index.html", self.page(f"{self.s('src.title', t=s['title'])} — 42 Maxims", body, 2, f"sources/{slug}/", summ,
+                                                                noindex=not qs, jsonld=[self.ldp("WebPage", f"sources/{slug}/", s["title"], summ, mainEntity=work)],
+                                                                crumbs=self.crumbs((self.s("nav.sources"), "sources/"))))
+
+    def voices_index(self):
+        """Voices index: one section per chip label, filter buttons with JS, an anchor row without (as the English page)."""
+        B, esc, L = self.B, self.B.esc, self.L
+        groups = {}
+        for slug, e in sorted(B.VOICES.items(), key=lambda x: B.sort_key(x[1]["name"])):
+            lab = B.voice_label(e); sl = B.label_slug(lab)
+            chips = [f'<a class="chip chip-link" href="#{sl}" data-go="{sl}">{self.kind_label(lab)}</a>'] + [
+                f'<span class="chip">{x}</span>' for x in (self.n("n.quote", len(B.quotes_by_voice.get(slug, []))), esc(self.vs("voices", slug, "dates")))]
+            groups.setdefault(lab, []).append(f'<li><a href="{slug}/"><span lang="en">{esc(e["name"])}</span></a><div class="chips">' + "".join(chips) + "</div></li>")
+        order = [l for l in B.VOICE_KIND.values() if l in groups] + sorted(l for l in groups if l not in B.VOICE_KIND.values())
+        jump = "".join(f'<a href="#{B.label_slug(l)}">{self.kind_label(l)} ({len(groups[l])})</a>' for l in order)
+        btns = f'<button type="button" data-go="all" aria-pressed="true">{self.s("all.n", n=len(B.VOICES))}</button>' + "".join(
+            f'<button type="button" data-go="{B.label_slug(l)}" aria-pressed="false">{self.kind_label(l)} ({len(groups[l])})</button>' for l in order)
+        sections = "".join(f'<section class="type-group" id="{B.label_slug(l)}"><h2>{self.kind_label(l)} ({len(groups[l])})</h2><ul class="index">{"".join(groups[l])}</ul></section>'
+                           for l in order)
+        intro = self.s("voices.intro")
+        body = (f'<h1>{self.s("nav.voices")}</h1><p>{intro}</p><nav id="voice-jump" class="typebar" aria-label="{self.s("voices.jump")}">{jump}</nav>'
+                f'<div id="voice-filter" class="typebar" role="group" aria-label="{self.s("voices.filter")}" hidden>{btns}</div>{sections}<script>{B.VOICES_JS}</script>')
+        B.write(f"{L}/voices/index.html", self.page(self.s("voices.title"), body, 1, "voices/", intro, crumbs=self.crumbs(),
+                                                    jsonld=[self.ldp("CollectionPage", "voices/", self.s("nav.voices"), intro)]))
+
+    def sources_index(self):
+        B, esc, L = self.B, self.B.esc, self.L
+        voice_by_name = {B._norm(v["name"]): k for k, v in B.VOICES.items()}
+        groups = {t: [] for t, *_ in B.TYPE_GROUPS}
+        anchor = {t: a for t, h, lab, a in B.TYPE_GROUPS}
+        for slug, e in B.SOURCES.items():
+            tchip = f'<a class="chip chip-link" href="#{anchor[e["kind"]]}" data-go="{anchor[e["kind"]]}">{self.s("sk." + e["kind"])}</a>'
+            chips = [tchip] + [f'<span class="chip">{x}</span>' for x in (self.n("n.quote", len(B.quotes_by_source.get(slug, []))), esc(self.vs("sources", slug, "dates")))]
+            groups[e["kind"]].append((B.sort_key(e["title"]), f'<li><a href="{slug}/"><em lang="en">{esc(e["title"])}</em></a><div class="chips">' + "".join(chips) + "</div></li>"))
+        seen = set()
+        for i, v in sorted(B.video_rows().items(), key=lambda kv: B.sort_key(kv[1]["cl"]["title"])):
+            cl = v["cl"]
+            href = f"https://www.youtube.com/watch?v={i}" + (f'&amp;t={cl["start"]}' if "start" in cl else "")
+            srcs = ", ".join(f'<a href="{k}/"><em lang="en">{esc(t)}</em></a>' for k, t in sorted(v["src"].items(), key=lambda x: B.sort_key(x[1])))
+            mx = ", ".join(f'<a href="../maxims/{k}/">{esc(self.maxim(k))}</a>' for k in sorted(v["maxims"]))
+            ch = cl["channel"]; cs = B.channel_slug(ch)
+            vs = B.CHANNEL_ALIAS.get(ch) or voice_by_name.get(B._norm(ch))
+            if vs:
+                cchip = f'<a class="chip chip-link" href="../voices/{vs}/"><span lang="en">{esc(ch)}</span></a>'; rid = ""
+            else:
+                rid = "" if cs in seen else f' id="channel-{cs}"'
+                seen.add(cs)
+                cchip = f'<a class="chip chip-link" href="#channel-{cs}" data-chan="{cs}"><span lang="en">{esc(ch)}</span></a>'
+            chips = [f'<a class="chip chip-link" href="#videos" data-go="videos">{self.s("vid.chip")}</a>', cchip] + ([f'<span class="chip">{self.s("vid.timed")}</span>'] if "start" in cl else [])
+            ttl = esc(cl["title"])
+            groups["video"].append((B.sort_key(cl["title"]), f'<li{rid} data-channel="{cs}" data-channel-name="{esc(ch)}"><a href="{href}" target="_blank" rel="noopener noreferrer" lang="en" '
+                                    f'aria-label="{esc(self.s("vid.aria", t=cl["title"]))}">{ttl} ↗</a><div class="chips">'
+                                    + "".join(chips) + f'</div><p class="vmeta">{self.s("vid.meta", s=srcs, m=mx)}</p></li>'))
+        jump = "".join(f'<a href="#{a}">{self.s("tgs." + t)} ({len(groups[t])})</a>' for t, h, lab, a in B.TYPE_GROUPS)
+        btns = f'<button type="button" data-type="all" aria-pressed="true">{self.s("all.n", n=sum(len(g) for g in groups.values()))}</button>' + "".join(
+            f'<button type="button" data-type="{t}" aria-pressed="false">{self.s("tgs." + t)} ({len(groups[t])})</button>' for t, h, lab, a in B.TYPE_GROUPS)
+        sections = "".join(
+            f'<section class="type-group" id="{a}" data-type="{t}"><h2>{self.s("tg." + t)} ({len(groups[t])})</h2><ul class="index">'
+            + "".join(r for _, r in sorted(groups[t])) + "</ul></section>" for t, h, lab, a in B.TYPE_GROUPS)
+        pre, post = self.s("vid.showing", c="\0").split("\0")
+        old = "'Showing videos from '+(name||p.c)+'. '"
+        assert old in B.FILTER_JS
+        js = B.FILTER_JS.replace(old, json.dumps(pre, ensure_ascii=False) + "+(name||p.c)+" + json.dumps(post, ensure_ascii=False))
+        intro = self.s("sources.intro")
+        body = (f'<h1>{self.s("nav.sources")}</h1><p>{intro}</p><nav id="type-jump" class="typebar" aria-label="{self.s("sources.jump")}">{jump}</nav>'
+                f'<div id="type-filter" class="typebar" role="group" aria-label="{self.s("sources.filter")}" hidden>{btns}</div>'
+                f'<p id="chan-status" class="chan-status" role="status" hidden><span></span><a href="#videos" data-go="videos">{self.s("vid.showall")}</a></p>{sections}<script>{js}</script>')
+        B.write(f"{L}/sources/index.html", self.page(self.s("sources.title"), body, 1, "sources/", intro, crumbs=self.crumbs(),
+                                                      jsonld=[self.ldp("CollectionPage", "sources/", self.s("nav.sources"), intro)]))
 
     def home(self):
         B, esc, L = self.B, self.B.esc, self.L
@@ -570,13 +715,13 @@ class Pages:
         e = lst[0]
         card = (f'<p class="label">{self.s("nav.daily.aria")}</p><h1 class="maxim"><a id="motd-link" href="{up}{L}/maxims/{e["slug"]}/">{esc(e["maxim"])}</a></h1>'
                 f'<figure class="seed"><blockquote id="motd-text" lang="en">“{esc(e["text"])}”</blockquote><p class="qlang">{self.s("q.english")}</p>'
-                f'<figcaption class="cite" id="motd-cite">— <a href="{up}voices/{e["voice"]}/" hreflang="en">{esc(e["who"])}</a>, '
-                f'<a href="{up}sources/{e["source_id"]}/" hreflang="en"><em lang="en">{esc(e["work"])}</em></a> {self.pill("verified")}'
+                f'<figcaption class="cite" id="motd-cite">— <a href="{up}{L}/voices/{e["voice"]}/">{esc(e["who"])}</a>, '
+                f'<a href="{up}{L}/sources/{e["source_id"]}/"><em lang="en">{esc(e["work"])}</em></a> {self.pill("verified")}'
                 f'<br>{esc(e["tradition"])} · {e["period"]}</figcaption></figure>'
                 f'<p><a id="motd-more" href="{up}{L}/maxims/{e["slug"]}/">{self.s("motd.more")}</a></p>')
         js = B.motd_js.replace(json.dumps(B.MOTD, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"),
                                json.dumps(lst, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
-        js = js.replace("var u='../';", f"var u='{up}';").replace("u+'maxims/'", f"u+'{L}/maxims/'")
+        js = js.replace("var u='../';", f"var u='{up}';").replace("u+'maxims/'", f"u+'{L}/maxims/'").replace("u+'voices/'", f"u+'{L}/voices/'").replace("u+'sources/'", f"u+'{L}/sources/'")
         assert js != B.motd_js
         body = (card + f'<p class="note">{self.s("motd.note", n=len(lst))} <noscript>{self.s("motd.noscript", home="../")}</noscript></p>'
                 f"<script>{js}</script>")

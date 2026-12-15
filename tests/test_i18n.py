@@ -52,7 +52,7 @@ class Coverage(unittest.TestCase):
 
     def test_main_pages_exist(self):
         for l in LANGS:
-            for p in ["", "themes/", "traditions/", "method/", "about/", "formal/", "anywhere/", "maxim-of-the-day/"]:
+            for p in ["", "voices/", "sources/", "themes/", "traditions/", "method/", "about/", "formal/", "anywhere/", "maxim-of-the-day/"]:
                 self.assertTrue(os.path.exists(os.path.join(ROOT, l, p, "index.html")), (l, p))
             for k in THEMES:
                 self.assertTrue(os.path.exists(os.path.join(ROOT, l, "themes", k, "index.html")))
@@ -82,9 +82,10 @@ class LangAndHreflang(unittest.TestCase):
                 with self.subTest(page=rel):
                     self.assertEqual(dict(ALT.findall(read(rel))), want)
 
-    def test_english_only_pages_have_no_hreflang(self):
-        for rel in ["voices/index.html", "sources/index.html", "voices/confucius/index.html"]:
-            self.assertEqual(ALT.findall(read(rel)), [], rel)
+    def test_voices_and_sources_have_hreflang(self):
+        """The menu pages Voices and Sources (and every voice and source) exist in every language: tests/test_nav_i18n.py."""
+        for rel in ["voices/index.html", "sources/index.html", "voices/confucius/index.html", "sources/analects/index.html"]:
+            self.assertEqual(len(ALT.findall(read(rel))), len(LANGS) + 2, rel)
 
     def test_sitemap_lists_translations(self):
         sm = read("sitemap.xml")
@@ -187,8 +188,10 @@ class Switcher(unittest.TestCase):
         m = self.SW.search(read("fr/maxims/forgiveness/index.html"))
         hrefs = re.findall(r'href="([^"]+)"', m.group(1))
         self.assertEqual(hrefs, ["/maxims/forgiveness/"] + [f"/{l}/maxims/forgiveness/" for l in i18n.LANGS])
-        m = self.SW.search(read("voices/confucius/index.html"))  # English only: other languages go to their home page
-        self.assertEqual(re.findall(r'href="([^"]+)"', m.group(1)), ["/voices/confucius/"] + [f"/{l}/" for l in i18n.LANGS])
+        m = self.SW.search(read("voices/confucius/index.html"))  # menu pages too: the same page in every language
+        self.assertEqual(re.findall(r'href="([^"]+)"', m.group(1)), ["/voices/confucius/"] + [f"/{l}/voices/confucius/" for l in i18n.LANGS])
+        m = self.SW.search(read("ja/sources/index.html"))
+        self.assertEqual(re.findall(r'href="([^"]+)"', m.group(1)), ["/sources/"] + [f"/{l}/sources/" for l in i18n.LANGS])
 
     def test_menu_order_codes_and_attributes(self):
         """Ten entries in the stated order, each with matching hreflang and lang codes; the list scrolls on short screens."""
