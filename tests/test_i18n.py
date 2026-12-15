@@ -162,11 +162,14 @@ class Switcher(unittest.TestCase):
             h = read(rel)
             with self.subTest(page=rel):
                 m = re.search(r'<nav class="langs" aria-label="([^"]+)"><details class="langs-menu"><summary><span class="vh">([^<]+): </span>'
-                              r'<span lang="[^"]+">([^<]+)</span></summary><ul>(<li><a [^>]+>[^<]+</a></li>){4}</ul></details></nav></header>', h)
+                              r'<span lang="[^"]+">([^<]+)</span></summary><ul>(<li><a [^>]+>[^<]+</a></li>){4}</ul></details><script>([^<]+)</script></nav></header>', h)
                 self.assertTrue(m)
                 self.assertEqual(m.group(1), m.group(2))
                 self.assertEqual(m.group(3), cur)
                 self.assertNotRegex(m.group(0), r"\bon[a-z]+=")
+                js = m.group(5)  # closes the menu on choosing any option (the current one only closes), outside click, Escape, bfcache
+                for needle in ("removeAttribute('open')", "pageshow", "Escape", "aria-current"):
+                    self.assertIn(needle, js)
         css = read("style.css")
         self.assertIn(".langs{position:absolute;top:0;right:0", css)
         self.assertIn(".langs summary:focus-visible", css)
@@ -176,7 +179,7 @@ class Switcher(unittest.TestCase):
         hrefs = re.findall(r'href="([^"]+)"', m.group(1))
         self.assertEqual(hrefs, ["/maxims/forgiveness/", "/es/maxims/forgiveness/", "/fr/maxims/forgiveness/", "/zh/maxims/forgiveness/"])
         m = self.SW.search(read("voices/confucius/index.html"))  # English only: other languages go to their home page
-        self.assertEqual(re.findall(r'href="([^"]+)"', m.group(1)), ["/", "/es/", "/fr/", "/zh/"])
+        self.assertEqual(re.findall(r'href="([^"]+)"', m.group(1)), ["/voices/confucius/", "/es/", "/fr/", "/zh/"])
 
 
 if __name__ == "__main__":
