@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><meta name="robots" content="noindex,follow">
+<title>Maxim of the Day — 42 Maxims</title><link rel="canonical" href="https://42maxims.com/maxim-of-the-day/">
+<style>html,body{margin:0;padding:0;background:transparent}#m42{padding:2px}</style></head><body>
+<div id="m42"><p style="font:16px Georgia,serif;padding:1rem"><a href="https://42maxims.com/maxim-of-the-day/" target="_blank" rel="noopener">Maxim of the day — 42 Maxims</a></p></div>
+<script>(function(){
+function utcToday(){return new Date().toISOString().slice(0,10)}
+function pick(d,day){var s=d.schedule&&d.schedule.days,i=s&&Object.prototype.hasOwnProperty.call(s,day)?s[day]:null;
+if(i===null||i===undefined){var n=d.maxims.length,t=Math.floor(Date.parse(day+"T00:00:00Z")/86400000);i=((t%n)+n)%n}
+return d.maxims[i]}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function link(href,text){var a=el("a",null,text);a.href=href;a.target="_blank";a.rel="noopener";return a}
+function render(root,d,e,day,site){var c=el("div","m42");c.setAttribute("data-date",day);
+c.appendChild(el("p","lbl","Maxim of the day \u00b7 "+day));
+var h=el("p","mx");h.appendChild(link(e.url,e.maxim));c.appendChild(h);
+var q=el("blockquote");q.appendChild(el("span",null,"\u201c"+e.quote.text+"\u201d"));c.appendChild(q);
+c.appendChild(el("p","cite","\u2014 "+e.quote.thinker+", "+e.quote.work));
+var f=el("p","ft");f.appendChild(link(e.url,"Read the sources \u2192"));f.appendChild(document.createTextNode(" \u00b7 "));
+f.appendChild(link(site,"42 Maxims"));c.appendChild(f);root.appendChild(c)}
+window.Maxims42Daily={utcToday:utcToday,pick:pick,render:render};})();</script>
+<script>(function(){var t=new URLSearchParams(location.search).get("theme");
+fetch("/daily.json").then(function(r){return r.json()}).then(function(d){var root=document.getElementById("m42"),day=Maxims42Daily.utcToday();
+root.textContent="";var st=document.createElement("style");st.textContent="\n.m42{--bg:#fffdf8;--fg:#2e2a25;--muted:#6f655a;--accent:#8a5a2b;--line:#e7ddcc;box-sizing:border-box;max-width:36rem;\nbackground:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:.5rem;padding:1rem 1.15rem;\nfont:16px/1.55 \"Iowan Old Style\",\"Palatino Linotype\",Palatino,Charter,Georgia,serif;text-align:left}\n.m42 *{box-sizing:border-box}\n@media (prefers-color-scheme:dark){.m42{--bg:#29221c;--fg:#ece3d6;--muted:#b3a693;--accent:#e0b07a;--line:#3d332a}\n.m42.light{--bg:#fffdf8;--fg:#2e2a25;--muted:#6f655a;--accent:#8a5a2b;--line:#e7ddcc}}\n.m42.dark{--bg:#29221c;--fg:#ece3d6;--muted:#b3a693;--accent:#e0b07a;--line:#3d332a}\n.m42 p{margin:0 0 .5rem}.m42 .lbl{font:small-caps .8rem/1.4 system-ui,-apple-system,\"Segoe UI\",sans-serif;letter-spacing:.06em;color:var(--muted)}\n.m42 .mx{font-size:1.2rem;margin:.1rem 0 .6rem}.m42 .mx a{color:var(--fg);text-decoration:none}.m42 .mx a:hover{color:var(--accent)}\n.m42 blockquote{margin:.4rem 0 .2rem;padding-left:.8rem;border-left:3px solid var(--line)}\n.m42 .cite{color:var(--muted);font-size:.9rem;margin-left:.95rem}\n.m42 .ft{font:.8rem/1.4 system-ui,-apple-system,\"Segoe UI\",sans-serif;margin:.8rem 0 0;color:var(--muted)}\n.m42 a{color:var(--accent)}.m42 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}";root.appendChild(st);
+Maxims42Daily.render(root,d,Maxims42Daily.pick(d,day),day,"https://42maxims.com/");var c=root.querySelector(".m42");
+if(c&&(t==="light"||t==="dark"))c.classList.add(t);c&&(c.style.maxWidth="none");}).catch(function(){});})();</script>
+</body></html>

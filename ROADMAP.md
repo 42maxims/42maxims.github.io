@@ -9,6 +9,7 @@ _Owner: the maintainers (from 14 Oct 2026). Update after every PR._
 - **M0.4 Content:** 48 maxims, 215 quotes (203 verified, 7 probable, 3 unverified, 2 misattributed), 29 traditions, 72 voices, 92 sources. Modern self-help/podcast voices attached as "echoes" of older maxims; Solzhenitsyn and major philosophers; Joseph Campbell / hero's journey under Courage.
 - **Anonymity:** repo docs anonymised; history rewritten to remove the owner's name (14 Oct 2026).
 - **Agent-friendly repo (22 Oct 2026):** AGENTS.md as the single agent guide (CLAUDE.md, Cursor and Copilot point to it), CONTRIBUTING.md, `scripts/validate.py`, PR and issue templates, CI validate step, new-maxim proposals via issues (docs/proposals.md).
+- **Daily maxim outside the site (15 Dec 2026):** `/daily.json` with a dated schedule, RSS `/feed.xml` with autodiscovery, embeddable `/widget.js` and `/embed/`, and the `/anywhere/` page linked from the footer (SPEC §3.3).
 - **SEO and AI search (22 Oct 2026, branch `seo-geo`):** intent-based titles and descriptions from data, schema.org JSON-LD on every page (WebSite, Dataset, ItemPage with Quotations, ProfilePage/Person, CollectionPage), theme pages (`/themes/`, data in `data/themes.json`), tradition pages (`/traditions/`), `llms.txt` and `llms-full.txt`, AI crawlers named in `robots.txt`.
 
 - **Maxim stories (15 Dec 2026):** optional 300–500 word "story" on each maxim page, validated against the maxim's own quotes. The first five (the top five by Moral Rank) await owner approval.
