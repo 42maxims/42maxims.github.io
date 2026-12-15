@@ -1,5 +1,5 @@
 """Builds the static site from data/maxims.json. Run: python3 build.py (no dependencies)."""
-import json, os, html, math, re, datetime, unicodedata
+import json, os, html, math, re, datetime, unicodedata, email.utils
 from urllib.parse import quote, unquote
 from scoring import evidence, moral_rank, ancestors, VER, REL, W_Q, W_K, W_T, W_R
 
@@ -129,6 +129,8 @@ OG_IMAGE = "og.png"  # 1200x630 social preview at site root; regenerate with too
 OG_ALT = "42 Maxims: a sourced, ranked collection of rules for life"
 DEFAULT_DESC = "42 Maxims: the rules for life humanity keeps rediscovering, with sources."
 INDEXNOW_KEY = "ce7f27596a055176ddce9e6bfd652aca"  # public IndexNow key (indexnow.org); build writes /<key>.txt, scripts/indexnow.py submits URLs
+FEED_LINK = (f'<link rel="alternate" type="application/rss+xml" title="{SITE_NAME}: Maxim of the Day" '
+             f'href="{SITE_URL}/feed.xml">')
 SITEMAP = []  # canonical paths of indexable pages, collected as pages are written
 CF_BEACON_TOKEN = "651193c60bbd4449afee65f5a13cf014"  # Cloudflare Web Analytics JS beacon token; empty = no script
 BEACON_TOKEN = re.compile(r"^[0-9a-f]{32}$")
@@ -336,11 +338,13 @@ def page(title, body, depth, path=None, desc=None, kind="website", noindex=False
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 {head}
+{FEED_LINK}
 <link rel="stylesheet" href="{up}style.css"></head><body>
 <header><p class="brand"><a href="{up}">42 Maxims</a></p>{nav_html(up, path)}</header>
 <main>{body}</main>
 <footer>Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Quotes remain the property of their authors and translators.
-Found an error? <a href="https://github.com/42maxims/42maxims.github.io">Open an issue or pull request</a>.</footer>{analytics_snippet()}</body></html>"""
+Found an error? <a href="https://github.com/42maxims/42maxims.github.io">Open an issue or pull request</a>.
+<a href="{up}anywhere/">Use 42 Maxims anywhere</a> · <a href="{up}feed.xml">RSS</a>.</footer>{analytics_snippet()}</body></html>"""
 
 
 def write(rel, txt):
@@ -1107,6 +1111,173 @@ body = (motd_card(MOTD[0]) +
         f"<script>{motd_js}</script>")
 write("maxim-of-the-day/index.html", page("Maxim of the Day — 42 Maxims", body, 1, "maxim-of-the-day/",
       "One maxim a day, the same for everyone, each with a verified quote and its sources. It changes at midnight UTC.", crumbs=[]))
+# ---- Daily maxim outside the site: /daily.json, /feed.xml (RSS), /widget.js, /embed/ and /anywhere/ ----
+# Same rotation as /maxim-of-the-day/ (motd_index over MOTD). Everything here is a pure function of the data: no build
+# date is written anywhere, so the committed output stays identical however long after the build CI reruns it.
+DAILY_PAST_DAYS = 366      # days before DAILY_FROM in daily.json and in feed.xml
+DAILY_FUTURE_DAYS = 1096   # days from DAILY_FROM on in daily.json (about 3 years of schedule ahead)
+DAILY_FROM = datetime.date(2026, 12, 15)  # fixed anchor for the schedule window; bump it (and rebuild) before it is ~3 years old
+DAY = datetime.timedelta(days=1)
+FEED_LINK = (f'<link rel="alternate" type="application/rss+xml" title="{SITE_NAME}: Maxim of the Day" '
+             f'href="{SITE_URL}/feed.xml">')
+
+
+def daily_entry(day):
+    """The MOTD entry for a UTC date, by the same rule as /maxim-of-the-day/."""
+    return MOTD[motd_index(day, len(MOTD))]
+
+
+def daily_maxim(e):
+    return {"slug": e["slug"], "maxim": e["maxim"], "url": f'{SITE_URL}/maxims/{e["slug"]}/',
+            "quote": {"text": e["text"], "thinker": e["who"], "work": e["work"], "tradition": e["tradition"],
+                      "period": e["period"]}}
+
+
+def rfc822(day):
+    return email.utils.format_datetime(datetime.datetime(day.year, day.month, day.day, tzinfo=datetime.timezone.utc))
+
+
+def write_daily():
+    start, end = DAILY_FROM - DAILY_PAST_DAYS * DAY, DAILY_FROM + DAILY_FUTURE_DAYS * DAY
+    days = [start + i * DAY for i in range((end - start).days + 1)]
+    doc = {
+        "name": f"{SITE_NAME}: maxim of the day",
+        "site": SITE_URL + "/",
+        "page": SITE_URL + "/maxim-of-the-day/",
+        "license": LICENSE_URL,
+        "day_boundary": "00:00 UTC",
+        "rotation": {
+            "rule": "index = (whole days from 1970-01-01 to the UTC date) mod count; the maxim is maxims[index]",
+            "epoch": "1970-01-01",
+            "count": len(MOTD),
+            "list": "maxims not on hold that have at least one verified quote, sorted by slug",
+            "same_as": "The rotation of " + SITE_URL + "/maxim-of-the-day/",
+        },
+        "maxims": [dict(daily_maxim(e), index=i) for i, e in enumerate(MOTD)],
+        "schedule": {"from": start.isoformat(), "through": end.isoformat(),
+                     "note": "date -> index into maxims, as computed at the last build. Prefer it over the rule: the list "
+                             "changes when maxims are added, which shifts the rule's result for every date.",
+                     "days": {d.isoformat(): motd_index(d, len(MOTD)) for d in days}},
+        "feeds": {"rss": SITE_URL + "/feed.xml", "widget": SITE_URL + "/widget.js", "embed": SITE_URL + "/embed/",
+                  "how_to_use": SITE_URL + "/anywhere/"},
+    }
+    write("daily.json", json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
+
+    fstart, fend = DAILY_FROM - DAILY_PAST_DAYS * DAY, DAILY_FROM  # no future-dated items in RSS
+    items = []
+    d = fend
+    while d >= fstart:  # newest first
+        e = daily_entry(d)
+        url = f'{SITE_URL}/maxims/{e["slug"]}/'
+        desc = (f'<p><strong>{esc(e["maxim"])}</strong></p><blockquote><p>“{esc(e["text"])}”</p></blockquote>'
+                f'<p>— {esc(e["who"])}, <em>{esc(e["work"])}</em></p><p><a href="{url}">Read the maxim, with every source</a></p>')
+        items.append(f'<item><title>{esc(d.isoformat() + ": " + e["maxim"])}</title><link>{url}</link>'
+                     f'<guid isPermaLink="false">{SITE_URL}/maxim-of-the-day/#{d.isoformat()}</guid>'
+                     f'<pubDate>{rfc822(d)}</pubDate><description>{esc(desc)}</description></item>')
+        d -= DAY
+    write("feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
+          f'<title>{SITE_NAME}: Maxim of the Day</title>\n<link>{SITE_URL}/maxim-of-the-day/</link>\n'
+          '<description>One maxim a day, the same for everyone, changing at midnight UTC, each with a verified quote and its source. '
+          'Items dated after today are the scheduled maxims for the coming days.</description>\n'
+          '<language>en</language>\n'
+          f'<atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+          + "\n".join(items) + "\n</channel>\n</rss>\n")
+
+
+DAILY_CSS = """:host{all:initial;display:block}
+.m42{--bg:#fffdf8;--fg:#2e2a25;--muted:#6f655a;--accent:#8a5a2b;--line:#e7ddcc;box-sizing:border-box;max-width:36rem;
+background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:.5rem;padding:1rem 1.15rem;
+font:16px/1.55 "Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,serif;text-align:left}
+.m42 *{box-sizing:border-box}
+@media (prefers-color-scheme:dark){.m42{--bg:#29221c;--fg:#ece3d6;--muted:#b3a693;--accent:#e0b07a;--line:#3d332a}
+.m42.light{--bg:#fffdf8;--fg:#2e2a25;--muted:#6f655a;--accent:#8a5a2b;--line:#e7ddcc}}
+.m42.dark{--bg:#29221c;--fg:#ece3d6;--muted:#b3a693;--accent:#e0b07a;--line:#3d332a}
+.m42 p{margin:0 0 .5rem}.m42 .lbl{font:small-caps .8rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em;color:var(--muted)}
+.m42 .mx{font-size:1.2rem;margin:.1rem 0 .6rem}.m42 .mx a{color:var(--fg);text-decoration:none}.m42 .mx a:hover{color:var(--accent)}
+.m42 blockquote{margin:.4rem 0 .2rem;padding-left:.8rem;border-left:3px solid var(--line)}
+.m42 .cite{color:var(--muted);font-size:.9rem;margin-left:.95rem}
+.m42 .ft{font:.8rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;margin:.8rem 0 0;color:var(--muted)}
+.m42 a{color:var(--accent)}.m42 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}"""
+
+# Shared renderer for widget.js and /embed/: picks the UTC day from daily.json's schedule (falls back to the rotation rule).
+DAILY_JS = r"""(function(){
+function utcToday(){return new Date().toISOString().slice(0,10)}
+function pick(d,day){var s=d.schedule&&d.schedule.days,i=s&&Object.prototype.hasOwnProperty.call(s,day)?s[day]:null;
+if(i===null||i===undefined){var n=d.maxims.length,t=Math.floor(Date.parse(day+"T00:00:00Z")/86400000);i=((t%n)+n)%n}
+return d.maxims[i]}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function link(href,text){var a=el("a",null,text);a.href=href;a.target="_blank";a.rel="noopener";return a}
+function render(root,d,e,day,site){var c=el("div","m42");c.setAttribute("data-date",day);
+c.appendChild(el("p","lbl","Maxim of the day \u00b7 "+day));
+var h=el("p","mx");h.appendChild(link(e.url,e.maxim));c.appendChild(h);
+var q=el("blockquote");q.appendChild(el("span",null,"\u201c"+e.quote.text+"\u201d"));c.appendChild(q);
+c.appendChild(el("p","cite","\u2014 "+e.quote.thinker+", "+e.quote.work));
+var f=el("p","ft");f.appendChild(link(e.url,"Read the sources \u2192"));f.appendChild(document.createTextNode(" \u00b7 "));
+f.appendChild(link(site,"42 Maxims"));c.appendChild(f);root.appendChild(c)}
+window.Maxims42Daily={utcToday:utcToday,pick:pick,render:render};})();"""
+
+
+def widget_js():
+    return ("/* 42 Maxims daily widget. https://42maxims.com/anywhere/  No cookies, no tracking, no dependencies.\n"
+            "   Usage: <script src=\"https://42maxims.com/widget.js\" async></script>\n"
+            "   Optional on the script tag: data-theme=\"light|dark\", data-target=\"<element id>\". */\n"
+            + DAILY_JS + "\n"
+            + "(function(){var s=document.currentScript;if(!s)return;var site=new URL(s.src).origin;"
+            "var host=s.getAttribute('data-target')&&document.getElementById(s.getAttribute('data-target'));"
+            "if(!host){host=document.createElement('div');s.parentNode.insertBefore(host,s.nextSibling)}"
+            "var root=host.attachShadow?host.attachShadow({mode:'open'}):host;var st=document.createElement('style');"
+            "st.textContent=" + json.dumps(DAILY_CSS) + ";root.appendChild(st);"
+            "var theme=s.getAttribute('data-theme');"
+            "fetch(site+'/daily.json').then(function(r){return r.json()}).then(function(d){"
+            "var day=window.Maxims42Daily.utcToday();window.Maxims42Daily.render(root,d,window.Maxims42Daily.pick(d,day),day,site+'/');"
+            "var c=root.querySelector('.m42');if(c&&(theme==='light'||theme==='dark'))c.classList.add(theme);"
+            "}).catch(function(){var p=document.createElement('p');p.appendChild(document.createTextNode('Maxim of the day: '));"
+            "var a=document.createElement('a');a.href=site+'/maxim-of-the-day/';a.textContent='42maxims.com';p.appendChild(a);root.appendChild(p)});})();\n")
+
+
+def write_widgets():
+    write("widget.js", widget_js())
+    embed = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><meta name="robots" content="noindex,follow">
+<title>Maxim of the Day — {SITE_NAME}</title><link rel="canonical" href="{SITE_URL}/maxim-of-the-day/">
+<style>html,body{{margin:0;padding:0;background:transparent}}#m42{{padding:2px}}</style></head><body>
+<div id="m42"><p style="font:16px Georgia,serif;padding:1rem"><a href="{SITE_URL}/maxim-of-the-day/" target="_blank" rel="noopener">Maxim of the day — {SITE_NAME}</a></p></div>
+<script>{DAILY_JS}</script>
+<script>(function(){{var t=new URLSearchParams(location.search).get("theme");
+fetch("/daily.json").then(function(r){{return r.json()}}).then(function(d){{var root=document.getElementById("m42"),day=Maxims42Daily.utcToday();
+root.textContent="";var st=document.createElement("style");st.textContent={json.dumps(DAILY_CSS.replace(':host{all:initial;display:block}', ''))};root.appendChild(st);
+Maxims42Daily.render(root,d,Maxims42Daily.pick(d,day),day,"{SITE_URL}/");var c=root.querySelector(".m42");
+if(c&&(t==="light"||t==="dark"))c.classList.add(t);c&&(c.style.maxWidth="none");}}).catch(function(){{}});}})();</script>
+</body></html>"""
+    write("embed/index.html", embed)
+
+    snip_js = f'<script src="{SITE_URL}/widget.js" async></script>'
+    snip_if = (f'<iframe src="{SITE_URL}/embed/" title="Maxim of the day from {SITE_NAME}" width="100%" height="260" '
+               'style="border:0;max-width:36rem" loading="lazy"></iframe>')
+    body = f"""<h1>Use 42 Maxims anywhere</h1>
+<p class="lede">Show the <a href="../maxim-of-the-day/">maxim of the day</a> on your own site, blog or feed reader. It is the same maxim for everyone and changes at midnight UTC.</p>
+<h2>Widget (one script tag)</h2>
+<p>Paste this where the maxim should appear:</p>
+<pre><code>{esc(snip_js)}</code></pre>
+<p>To choose the spot yourself, give an element an id and point the script at it with <code>data-target</code>. Add <code>data-theme="light"</code> or <code>data-theme="dark"</code> to fix the colours; otherwise the widget follows the visitor's light or dark setting.</p>
+<pre><code>{esc('<div id="maxim"></div>' + chr(10) + '<script src="' + SITE_URL + '/widget.js" data-target="maxim" data-theme="dark" async></script>')}</code></pre>
+<h2>Embed (iframe)</h2>
+<p>If your site builder allows iframes but not scripts:</p>
+<pre><code>{esc(snip_if)}</code></pre>
+<p>Add <code>?theme=light</code> or <code>?theme=dark</code> to the iframe address to fix the colours.</p>
+<h2>Feeds</h2>
+<ul>
+<li><a href="../feed.xml">feed.xml</a>: RSS 2.0 feed of the daily maxims for the past year, newest first. Subscribe in any feed reader.</li>
+<li><a href="../daily.json">daily.json</a>: today's maxim and a schedule of dates to maxims, for apps and scripts. Pick the entry for today's UTC date from <code>schedule.days</code>.</li>
+</ul>
+<h2>How the daily maxim is chosen</h2>
+<p class="note">The maxims that are not on hold and have a verified quote are sorted by slug. The maxim for a UTC date is the one at position (days since 1 January 1970) modulo the length of that list, the same rule as the <a href="../maxim-of-the-day/">Maxim of the Day</a> page. Adding a maxim changes the list, so <code>daily.json</code> also carries a schedule fixed at the last build.</p>
+<p class="note">The widget and embed load only <code>daily.json</code> from this site. They set no cookies, use no tracking and load nothing from third parties. Our own writing is licensed <a href="{LICENSE_URL}">CC BY-SA 4.0</a>; please keep the link back to the maxim page.</p>"""
+    write("anywhere/index.html", page(f"Use {SITE_NAME} anywhere — {SITE_NAME}", body, 1, "anywhere/",
+          "Put the 42 Maxims maxim of the day on your site with a widget or iframe, or follow it by RSS or JSON feed.", crumbs=[]))
+
+write_daily()
+write_widgets()
 write("style.css", CSS)
 write("404.html", page("Not found — 42 Maxims", "<h1>Page not found</h1><p>That page isn't here. <a href='/'>Back to The 42</a>.</p>", 0))
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

@@ -20,7 +20,8 @@ def build(token):
 
 
 def pages(tmp):
-    found = glob.glob(os.path.join(tmp, "**", "index.html"), recursive=True)
+    found = [f for f in glob.glob(os.path.join(tmp, "**", "index.html"), recursive=True)
+             if os.path.relpath(f, tmp) != "embed/index.html"]  # embed frame carries no analytics on purpose
     four = os.path.join(tmp, "404.html")
     if os.path.isfile(four):
         found.append(four)

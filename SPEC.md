@@ -73,6 +73,18 @@ The long-term feel is a mix of Wikipedia (sourced, neutral, readable), Obsidian 
 7. **Themes** (`/themes/` and `/themes/<slug>/`): a small, hand-curated set of topics (anger and conflict, speech, kindness, justice, work, contentment, family and community, worry and calm, humility, hardship and mortality) defined in `data/themes.json` (theme slug → `title`, `intro`, `maxims`). Each page has an intro in our own words, then every listed maxim strongest-supported first with one sample quote (its seed) and full citation. A maxim may sit in several themes; maxim pages link back to their themes. Themes stay honest: a theme is only added when the maxims on it really address it, and intros make no claims the quotes don't support.
 8. **Traditions** (`/traditions/` and `/traditions/<slug>/`): every tradition with at least one quote, the maxims it supports (strongest-supported first, with that tradition's strongest quote for each) and its `derives_from` note. Pages for traditions supporting fewer than 2 maxims are `noindex` until they fill out. Tradition names on maxim pages link here.
 9. 404 page; light and dark colour schemes; serif reading typography.
+10. **Maxim of the Day** (`/maxim-of-the-day/`): one maxim a day, the same for everyone, changing at midnight UTC. Rotation: the maxims not on hold that have a verified quote, sorted by slug; the maxim for a UTC date is the one at index (whole days since 1970-01-01) mod (list length).
+11. **Daily maxim outside the site** (see §3.3): `/daily.json`, `/feed.xml` (RSS 2.0), `/widget.js`, `/embed/` and `/anywhere/`, linked from the footer and discoverable through an RSS `<link>` tag on every page.
+
+### 3.3 Daily maxim outside the site [Built]
+- **Rotation:** the same as the Maxim of the Day page (§3.1 item 10), so the page, the feeds and the widgets always agree on a given UTC date. It is not limited to The 42: Emerging maxims with a verified quote are included. Adding or removing a maxim changes the list length and so shifts which maxim falls on later dates.
+- **`/daily.json`:** `maxims` (the rotation list, in slug order, each with its maxim, page URL and one verified quote with attribution), `rotation` (the rule), and `schedule.days`, a map from UTC date (YYYY-MM-DD) to an index into `maxims`, from one year before to three years after the fixed anchor date `DAILY_FROM` in `build.py`. Clients look up today's UTC date in `schedule.days`; outside the schedule they can fall back to the rule. The file holds no build timestamp, so the committed output does not change from one day to the next and CI's "committed output matches build" check stays valid.
+- **`/feed.xml`:** RSS 2.0, one item per day for the year up to `DAILY_FROM`, newest first, each titled with its date and maxim and carrying the quote, attribution and a link to the maxim page. No future-dated items. Every page has an RSS alternate link tag.
+- **`/widget.js`:** a standalone script for other sites: `<script src="https://42maxims.com/widget.js" async></script>`. It renders today's maxim, the quote with attribution and links back, inside a shadow root so host styles do not leak in. Optional `data-target="<id>"` and `data-theme="light|dark"`; otherwise it follows `prefers-color-scheme`. It picks the day client-side from `daily.json`.
+- **`/embed/`:** the same card as an iframe page (noindex, no analytics), with `?theme=light|dark`.
+- **`/anywhere/`:** "Use 42 Maxims anywhere", with copy-paste snippets, the feed URLs and the rotation rule. Linked from the footer.
+- No cookies, tracking or third-party requests in the widget or embed. No scheduled rebuild: the schedule covers three years ahead, and every content change rebuilds it.
+- Checks: `scripts/validate.py` checks the generated daily files when present; `tests/test_daily_feeds.py`.
 
 ### 3.2 Planned
 - Per-quote pages (`/quotes/<slug>/`) with original text, translation, explanation (80–250 words), siblings.
@@ -82,7 +94,7 @@ The long-term feel is a mix of Wikipedia (sourced, neutral, readable), Obsidian 
 - Graph view (`/graph/`): interactive graph of maxims, quotes, voices and traditions; local graphs on maxim pages.
 - **Misattributed** page (`/misattributed/`) collecting the `misattributed` quotes with their true origins.
 - References beyond quotes: video clips with start/end times, songs, stories.
-- Newsletter signup, RSS feed.
+- Newsletter signup.
 
 ---
 

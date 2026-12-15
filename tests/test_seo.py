@@ -10,6 +10,8 @@ def pages():
     out = {}
     for f in glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True):
         rel = os.path.relpath(f, ROOT)
+        if rel == "embed/index.html":
+            continue  # embeddable iframe card: no site chrome, noindex (tests/test_daily_feeds.py)
         out[rel] = open(f, encoding="utf-8").read()
     return out
 
