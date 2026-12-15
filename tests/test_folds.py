@@ -152,7 +152,7 @@ class Folds(unittest.TestCase):
             h = read(ROOT, c["slug"])
             # check tags, not quote text (a verse may say "open thine eyes")
             for tag in re.findall(r"<details\b[^>]*>", h):
-                if tag != '<details class="story-more">':  # the story teaser has its own test (tests/test_stories.py)
+                if tag not in ('<details class="story-more">', '<details class="langs-menu">'):  # story teaser and language menu have their own tests
                     self.assertEqual(tag, "<details>")
             for d in re.findall(r"<details>.*?</details>", h, re.S):
                 self.assertNotRegex(d, r"<[^>]*\bonclick\b")

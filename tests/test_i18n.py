@@ -155,6 +155,22 @@ class Switcher(unittest.TestCase):
                 cur = [x[1] for x in links if x[2]]
                 self.assertEqual(cur, [LANGS.get(lang, "en")])
 
+    def test_switcher_is_a_dropdown_menu(self):
+        """A native <details> menu (keyboard-usable, no JS) at the end of the header, labelled, showing the current language."""
+        for rel, cur in (("index.html", "English"), ("es/index.html", "Español"), ("fr/maxims/courage/index.html", "Français"),
+                         ("zh/themes/index.html", "中文"), ("voices/confucius/index.html", "English")):
+            h = read(rel)
+            with self.subTest(page=rel):
+                m = re.search(r'<nav class="langs" aria-label="([^"]+)"><details class="langs-menu"><summary><span class="vh">([^<]+): </span>'
+                              r'<span lang="[^"]+">([^<]+)</span></summary><ul>(<li><a [^>]+>[^<]+</a></li>){4}</ul></details></nav></header>', h)
+                self.assertTrue(m)
+                self.assertEqual(m.group(1), m.group(2))
+                self.assertEqual(m.group(3), cur)
+                self.assertNotRegex(m.group(0), r"\bon[a-z]+=")
+        css = read("style.css")
+        self.assertIn(".langs{position:absolute;top:0;right:0", css)
+        self.assertIn(".langs summary:focus-visible", css)
+
     def test_switcher_targets_same_page(self):
         m = self.SW.search(read("fr/maxims/forgiveness/index.html"))
         hrefs = re.findall(r'href="([^"]+)"', m.group(1))

@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
             for slug in slugs:  # every voice exactly once, in the section of its displayed label, with a linked chip
                 self.assertEqual(sec.count(f'<li><a href="{slug}/">'), 1, slug)
             self.assertEqual(sec.count('class="chip chip-link"'), len(slugs))
-        self.assertEqual(idx.count('<li><a href="'), len(VOICES))
+        self.assertEqual(idx.split("<main>", 1)[1].count('<li><a href="'), len(VOICES))  # not the header's language menu
         # individual voice page: kind chip links back to the filtered index
         self.assertIn('href="../#scripture">Scripture</a>', self.read("voices/psalmists/index.html"))
         self.assertIn('href="../#person">Person</a>', self.read("voices/confucius/index.html"))
