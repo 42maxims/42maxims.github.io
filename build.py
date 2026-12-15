@@ -1,5 +1,6 @@
 """Builds the static site from data/maxims.json. Run: python3 build.py (no dependencies)."""
-import json, os, html, math, re, datetime, unicodedata, email.utils
+import json, os, html, math, re, datetime, types, unicodedata, email.utils
+import i18n
 from urllib.parse import quote, unquote
 from scoring import evidence, moral_rank, ancestors, VER, REL, W_Q, W_K, W_T, W_R
 
@@ -11,6 +12,7 @@ THEMES = json.load(open(os.path.join(ROOT, "data/themes.json")))  # theme slug -
 FORMAL = json.load(open(os.path.join(ROOT, "lean/theorems.json"), encoding="utf-8"))  # Lean theorem list; SPEC §5.6, /formal/
 FORMAL_MAXIMS = {s for t in FORMAL["theorems"] for s in t["maxims"]}  # maxims in the Lean deontic model get a "Formalized in Lean" link
 TR = D["traditions"]
+COVERED = i18n.covered(D, THEMES)  # base paths with /es/, /fr/ and /zh/ versions (SPEC §3.5)
 esc = html.escape
 TOP_N = 42
 ERA_ORDER = ["axial", "classical", "medieval", "early-modern", "modern", "contemporary"]
@@ -124,7 +126,17 @@ main h2.entry-title{margin:2rem 0 .75rem;font-size:1.25rem}.entry-title a{color:
 .books p{margin:0}.book cite{font-style:italic;font-size:1.05rem}.book a{text-decoration:none}.book a:hover{text-decoration:underline}
 .book-where{font-size:.9rem;color:var(--muted)}.books .why{margin:.3rem 0 .4rem}.books .meta a{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .books .meta a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.deeper .label{margin-top:1.25rem}.deeper .links{font-size:.9rem}
-footer{margin-top:4rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}"""
+footer{margin-top:4rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.langs{display:flex;flex-wrap:wrap;gap:.2rem .9rem;width:100%;justify-content:flex-end;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.78rem}
+.langs a{color:var(--muted);text-decoration:none}.langs a:hover{color:var(--accent)}.langs a[aria-current]{color:var(--accent);text-decoration:underline;text-underline-offset:.3em}
+@media (max-width:37.5em){header .langs{justify-content:flex-start;margin:.15rem 0 0}header .langs a{min-height:32px;display:inline-flex;align-items:center}}
+.tr-note{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.78rem;color:var(--muted);margin:0 0 1.25rem}
+.qlang{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.72rem;color:var(--muted);margin:.15rem 0 .2rem;letter-spacing:.02em}
+.pd{margin:.35rem 0 .25rem;font-size:1rem;line-height:1.6}.pd-src{font-size:.8rem;color:var(--muted)}.seed .pd{font-size:1.1rem}
+html:lang(zh-Hans) body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"Noto Serif SC","Source Han Serif SC","Source Han Serif CN","Songti SC","STSong","SimSun",serif}
+html:lang(zh-Hans) .share,html:lang(zh-Hans) .story-more summary,html:lang(zh-Hans) .pill,html:lang(zh-Hans) .langs,html:lang(zh-Hans) .tr-note,html:lang(zh-Hans) .qlang,html:lang(zh-Hans) .fold summary{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",sans-serif}
+html:lang(zh-Hans) .label,html:lang(zh-Hans) th{font-variant:normal;letter-spacing:.02em}
+html:lang(zh-Hans) em,html:lang(zh-Hans) .echoes{font-style:normal}html:lang(zh-Hans) .story p,html:lang(zh-Hans) .summary{line-height:1.85}"""
 
 
 SITE_URL = "https://42maxims.com"  # canonical origin; GitHub Pages custom domain (issue #5)
@@ -311,7 +323,7 @@ def nav_html(up, path):
     return f'<nav aria-label="Main">{links}</nav>'
 
 
-def page(title, body, depth, path=None, desc=None, kind="website", noindex=False, jsonld=(), crumbs=None, crumb=None):
+def page(title, body, depth, path=None, desc=None, kind="website", noindex=False, jsonld=(), crumbs=None, crumb=None, lang="en"):
     """path: canonical path ("" = home, "voices/x/"); None means no canonical or sitemap entry (e.g. 404)."""
     up = "../" * depth
     tag = f"<script>{globals().get('CLIP_JS', '')}</script>"  # one bind script per page, however many clips it holds
@@ -321,10 +333,12 @@ def page(title, body, depth, path=None, desc=None, kind="website", noindex=False
     head = f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">' + verification_tag()
     if noindex or path is None:
         head += '<meta name="robots" content="noindex,follow">'
+    base = i18n.split_lang(path)[1]
     if path is not None:
         url = f"{SITE_URL}/{path}"
         head += (f'<link rel="canonical" href="{url}">'
-                 f'<meta property="og:site_name" content="{SITE_NAME}"><meta property="og:locale" content="en_IE">'
+                 + (i18n.alternates(SITE_URL, base) if base in COVERED else "") +
+                 f'<meta property="og:site_name" content="{SITE_NAME}"><meta property="og:locale" content="{i18n.OG_LOCALE[lang]}">'
                  f'<meta property="og:type" content="{kind}"><meta property="og:title" content="{esc(title)}">'
                  f'<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
                  f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}">'
@@ -336,16 +350,32 @@ def page(title, body, depth, path=None, desc=None, kind="website", noindex=False
             SITEMAP.append(path)
             graph = list(jsonld)
             if crumbs is not None:
-                items = [("Home", "")] + list(crumbs) + [(crumb or title.split(" — ")[0].split(" | ")[0], path)]
+                items = [(i18n.t(lang, "nav.home"), i18n.prefixed(lang, ""))] + list(crumbs) + [(crumb or title.split(" — ")[0].split(" | ")[0], path)]
                 graph.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": n + 1, "name": nm, "item": f"{SITE_URL}/{p}"} for n, (nm, p) in enumerate(items)]})
             head += "".join(ld(g) for g in graph)
+    if lang == "en":
+        navh, foot_pre = nav_html(up, path), ""
+    else:
+        cur = nav_section(base)
+        navh = i18n.nav(lang, up, base, cur, NAV)
+        body = i18n.translated_note(lang, base, SITE_URL) + body
+    langs = i18n.switcher(lang, base, COVERED) if path is not None else ""  # 404: no switcher (served at any URL)
+    if lang != "en":
+        return f"""<!doctype html><html lang="{i18n.HREFLANG[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+{head}
+{FEED_LINK}
+<link rel="stylesheet" href="{up}style.css"></head><body>
+<header><p class="brand"><a href="{up}{lang}/">42 Maxims</a></p>{navh}{langs}</header>
+<main>{body}</main>
+<footer>{i18n.footer(lang, up, SITE_URL)}</footer>{analytics_snippet()}</body></html>"""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 {head}
 {FEED_LINK}
 <link rel="stylesheet" href="{up}style.css"></head><body>
-<header><p class="brand"><a href="{up}">42 Maxims</a></p>{nav_html(up, path)}</header>
+<header><p class="brand"><a href="{up}">42 Maxims</a></p>{navh}{langs}</header>
 <main>{body}</main>
 <footer>Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Quotes remain the property of their authors and translators.
 Found an error? <a href="https://github.com/42maxims/42maxims.github.io">Open an issue or pull request</a>.
@@ -371,7 +401,7 @@ def strength_key(q, i):
 
 
 def tradition_folds(qs, si):
-    """Related expressions as (tradition, visible quote or None, folded quotes), groups ordered by their strongest quote.
+    """Other voices (Related expressions) as (tradition, visible quote or None, folded quotes), groups ordered by their strongest quote.
     One visible quote per tradition; the rest fold. The seed already shows its tradition, so if that tradition has two or
     more other quotes they all fold; a tradition with a single remaining quote shows it without a fold."""
     groups = {}
@@ -692,7 +722,7 @@ def story_block(story):
     paras = [f"<p>{esc(p.strip())}</p>" for p in re.split(r"\n\s*\n", story) if p.strip()]
     # heading + first paragraph as a teaser; the rest sits in a native <details> (no JavaScript, full text stays in the HTML)
     more = (f'<details class="story-more"><summary>Read the full story</summary>{"".join(paras[1:])}</details>' if len(paras) > 1 else "")
-    return f'<section class="story" aria-labelledby="story-h"><h2 id="story-h">The story</h2>{paras[0]}{more}</section>'
+    return f'<section class="story" aria-labelledby="story-h"><h2 id="story-h">Story</h2>{paras[0]}{more}</section>'
 
 
 for c in D["concepts"]:
@@ -721,7 +751,7 @@ for c in D["concepts"]:
             items += (f'<li class="fold"><details><summary>More from {esc(TR[t]["name"])} ({len(fold)})</summary>'
                       f'<ul class="quotes">{"".join(related(q) for q in fold)}</ul></details></li>')
     if rest:
-        body += f'<h2>Related expressions</h2><ul class="quotes">{items}</ul>'
+        body += f'<h2>Other voices</h2><ul class="quotes">{items}</ul>'
     body += (f'<h2>Score</h2><p>Moral Rank <strong>{MR[c["slug"]]:.1f}</strong> · Evidence E = {b["E"]:.2f}</p>'
              + f'<p class="formula"><code>E = ln(1+{b["Q"]:.2f}) + √{b["K"]:.2f} + 3·{b["T"]:.2f} + 1.5·{b["R"]} = {b["E"]:.2f}</code></p>'
              + '<p class="howto"><small><a href="../../method/">How this is scored</a>'
@@ -1362,6 +1392,7 @@ if(c&&(t==="light"||t==="dark"))c.classList.add(t);c&&(c.style.maxWidth="none");
 
 write_daily()
 write_widgets()
+i18n.build(types.SimpleNamespace(**globals()))  # /es/, /fr/, /zh/ mirrors of the main pages (SPEC §3.5); adds to SITEMAP
 write("style.css", CSS)
 write("404.html", page("Not found — 42 Maxims", "<h1>Page not found</h1><p>That page isn't here. <a href='/'>Back to The 42</a>.</p>", 0))
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

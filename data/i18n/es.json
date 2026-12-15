@@ -1,0 +1,328 @@
+{
+ "_about": "Translations of our own writing into es: maxim lines, summaries and stories (by concept slug), theme titles and intros, tradition names. AI-assisted, reviewed by the maintainers. Quotes are never translated here (SPEC §3.4).",
+ "maxims": {
+  "golden-rule": {
+   "maxim": "Trata a los demás como quisieras que te trataran.",
+   "summary": "Quizá la regla para la vida más compartida. Mucho antes de que estas tradiciones pudieran leerse unas a otras, cada una llegó a la misma prueba sencilla: antes de actuar, ponte en el lugar del otro.",
+   "story": "Aquí tienes una prueba que cabe en una sola frase: antes de actuar, pregúntate cómo te sentirías si alguien te lo hiciera a ti. Muchas tradiciones llegan a esta prueba, y cada una la dice con sus propias palabras.\n\nConfucio la formuló en negativo: lo que no quieras para ti, no se lo hagas a los demás. Hillel el Anciano, en el Talmud de Babilonia, dijo algo muy parecido y fue más allá: no hagas a otro lo que te resulta odioso; esa es toda la Torá, y el resto es comentario. El Mahabharata, la gran epopeya hindú, pone en boca de Brihaspati que nunca debemos hacer a otro lo que consideramos dañino para nosotros mismos, y que esa es, en breve, la regla de la rectitud.\n\nOtras voces la expresan como una instrucción positiva. Jesús, en el evangelio de Mateo, dice que todo lo que queramos que los demás hagan por nosotros, debemos hacerlo nosotros por ellos, y que en eso consisten la ley y los profetas. En un hadiz recogido en el Sahih al-Bujari, el profeta Mahoma dice que nadie tiene verdadera fe hasta que desea para su hermano lo que desea para sí mismo. El estoico Séneca, en sus Cartas morales, la aplica a quienes tienen menos poder que nosotros: trata a tus inferiores como querrías que te trataran tus superiores.\n\nVale la pena fijarse en las dos formas. La negativa, no hagas a otros lo que odiarías, es un suelo: nos impide hacer daño. La positiva, haz por otros lo que querrías para ti, es un alcance: nos pide buscar ocasiones de ayudar. Las dos parten del mismo lugar, de nuestros propios sentimientos usados como guía para los sentimientos de otro.\n\nPor eso la regla viaja tan bien. No necesita conocimientos especiales ni largos argumentos. Todo el mundo sabe ya lo que es ser ignorado, engañado o tratado como alguien sin importancia, y lo que es ser escuchado y tratado con justicia. La regla solo nos pide usar lo que ya sabemos.\n\nNo es perfecta, claro. Las personas son distintas, y lo que nosotros querríamos no siempre es lo que otro quiere. Un buen hábito es usar la regla como punto de partida y luego, cuando se pueda, preguntar.\n\nPruébalo hoy. Elige una decisión que afecte a otra persona, como un correo, una petición o la manera de hablar a un niño, a un colega o a un desconocido. Haz una pausa y ponte en el lugar de quien lo recibe. Si te haría estremecer, cámbialo. Si te alegraría, adelante."
+  },
+  "life-is-suffering": {
+   "maxim": "La vida contiene sufrimiento; empieza por aceptarlo.",
+   "summary": "No es un consejo de desesperanza, sino un punto de partida. Nombrar con honestidad lo duro de la vida nos deja libres para responder con valor en lugar de con sorpresa."
+  },
+  "desire-is-the-root-of-suffering": {
+   "maxim": "El anhelo es la raíz del sufrimiento.",
+   "summary": "Buena parte de nuestro dolor no viene de lo que ocurre, sino de aferrarnos a que las cosas sean de otra manera. Afloja la mano y el peso se aligera."
+  },
+  "be-present": {
+   "maxim": "Vive el presente: la vida ocurre aquí y ahora.",
+   "summary": "El pasado ya se fue y el futuro aún no ha llegado. El momento presente es el único lugar donde de verdad podemos vivir, actuar y disfrutar."
+  },
+  "take-care-of-yourself": {
+   "maxim": "Trátate como a alguien a quien tienes la responsabilidad de ayudar.",
+   "summary": "A menudo cuidamos mejor de los demás que de nosotros mismos. Dirige hacia dentro la misma amabilidad y la misma disciplina."
+  },
+  "embrace-the-struggle": {
+   "maxim": "Encuentra sentido en la lucha misma.",
+   "summary": "Sísifo empuja su roca cuesta arriba para siempre. En el mito antiguo era un castigo; la lectura moderna se pregunta si el propio esfuerzo puede bastar."
+  },
+  "leave-it-better": {
+   "maxim": "Deja las cosas mejor de como las encontraste.",
+   "summary": "Una medida sencilla para un día, un campamento o una vida: ¿salió el mundo un poco ganando por haber pasado tú por él?"
+  },
+  "keep-it-simple": {
+   "maxim": "Hazlo sencillo.",
+   "summary": "La complejidad es cara y frágil. El diseño más sencillo que funciona suele ser el que perdura."
+  },
+  "vital-few": {
+   "maxim": "Unas pocas causas producen la mayoría de los resultados (la regla del 80/20).",
+   "summary": "El esfuerzo y el resultado rara vez son proporcionales. Encuentra las pocas cosas vitales que importan y dales tu mejor atención."
+  },
+  "peter-principle": {
+   "maxim": "Las personas ascienden hasta su nivel de incompetencia.",
+   "summary": "Una observación sobre las organizaciones que invita a la humildad: solemos ascender hasta llegar a un puesto que ya no desempeñamos bien. Conoce tus fortalezas."
+  },
+  "happiness-and-expectations": {
+   "maxim": "La felicidad es la realidad menos las expectativas.",
+   "summary": "Una fórmula popular moderna. Cuando las expectativas van por delante de la realidad, la decepción llena el hueco; sostenerlas con ligereza deja espacio para el contento."
+  },
+  "mastery": {
+   "maxim": "Haz tu trabajo de todo corazón y con destreza.",
+   "summary": "Sea lo que sea lo que tengas delante, dale toda tu fuerza. La destreza crece en silencio a partir del esfuerzo repetido y cuidadoso, y con el tiempo abre puertas."
+  },
+  "pursue-meaning": {
+   "maxim": "Busca lo que tiene sentido, no solo lo que es rentable.",
+   "summary": "Persigue lo que de verdad te importa en lugar de la recompensa rápida. Una vida construida en torno al sentido suele llevar su propio impulso."
+  },
+  "growth-mindset": {
+   "maxim": "La capacidad crece con el esfuerzo; mídete con quien eras ayer.",
+   "summary": "El talento es un punto de partida, no un veredicto. La comparación útil es con tu propio yo del pasado, y cada esfuerzo honesto mueve la línea."
+  },
+  "paradox-of-choice": {
+   "maxim": "Más opciones no siempre significan más felicidad.",
+   "summary": "Un menú interminable puede dejarnos inquietos y llenos de dudas. A veces lo más sabio es elegir algo lo bastante bueno y soltar lo demás."
+  },
+  "a-time-for-everything": {
+   "maxim": "Todo tiene su tiempo; dale un ritmo a tus días.",
+   "summary": "La vida avanza por estaciones y ciclos. Un ritmo estable de levantarse, trabajar, comer y descansar deja sitio para todo lo demás."
+  },
+  "tell-the-truth": {
+   "maxim": "Di la verdad o, al menos, no mientas.",
+   "summary": "La honestidad nos da un suelo firme. Cada pequeña verdad hace que el mundo, y nosotros mismos, seamos un poco más dignos de confianza.",
+   "story": "La mayoría no nos consideramos mentirosos. Y sin embargo, pequeñas falsedades se nos escapan a todas horas: la excusa educada, la pequeña exageración, la historia que nos deja un poco mejor. Cada una parece inofensiva. Juntas desgastan algo valioso: ser alguien a quien los demás pueden creer.\n\nMuchas tradiciones lo vieron con claridad. El libro de los Proverbios dice que quienes obran con verdad son el deleite de Dios. En el Dhammapada, el Buda aconseja decir la verdad y no ceder a la ira. La Taittiriya Upanishad, en las palabras de despedida de un maestro a su discípulo, dice simplemente: di lo que es verdad y cumple tu deber. En su carta a los Efesios, Pablo apóstol da una razón muy de andar por casa: que cada uno hable con verdad a su prójimo, porque somos miembros los unos de los otros. Una mentira, desde ese punto de vista, es una pequeña grieta en lo que nos mantiene unidos.\n\nUn proverbio akan recogido por R. Sutherland Rattray añade una advertencia sobre lo que puede costar una sola mentira: una falsedad echa a perder mil verdades. Si te pillan en una mentira, empiezan a dudar de todo lo demás.\n\nHay otra clase de mentira, y quizá sea la más difícil: la que nos contamos a nosotros mismos. Dostoievski, en Los hermanos Karamázov, pone en boca del padre Zósima el consejo de que, ante todo, no nos mintamos a nosotros mismos.\n\nQuizá hayas notado que la máxima está formulada con modestia: di la verdad o, al menos, no mientas. Jordan Peterson usa esas mismas palabras como regla 8 de 12 reglas para vivir. La honestidad plena puede ser difícil. Exige valor, y a veces decirlo todo es poco amable o poco sensato. Aleksandr Solzhenitsyn, en Vivir sin mentiras, pone el listón en el mismo sitio. Escribió que no se nos pide salir a la plaza a gritar la verdad, pero que al menos nos neguemos a decir lo que no pensamos. El suelo es sencillo: no digas lo que sabes que es falso.\n\nEso la convierte en una máxima fácil para empezar, porque empieza por lo que no harás. Hoy, presta atención a una pequeña falsedad en tu propia manera de hablar, quizá una excusa o una historia inflada. Cuando la notes, usa en su lugar una frase sencilla y verdadera. Si la verdad fuera innecesariamente hiriente, di menos, o no digas nada, pero no digas lo que es falso."
+  },
+  "thoughts-shape-life": {
+   "maxim": "Tus pensamientos dan forma a tu vida.",
+   "summary": "Aquello en lo que nos detenemos se convierte en la lente con la que miramos y luego en el suelo que pisamos. Cuidar la mente es cuidar la vida."
+  },
+  "moderation": {
+   "maxim": "Busca el término medio; evita los extremos.",
+   "summary": "El exceso y la falta nos desvían por igual. Una y otra vez, los antiguos maestros señalan un camino equilibrado entre los extremos, más difícil de encontrar que cualquiera de ellos, pero más firme para andar."
+  },
+  "overcome-hatred-with-love": {
+   "maxim": "Responde al odio con amor y al mal con bien.",
+   "summary": "Responder al daño con daño solo mantiene la rueda girando. Muchas tradiciones piden algo más difícil y más valiente: romper el ciclo devolviendo bondad, incluso a un enemigo.",
+   "story": "Cuando alguien nos hace daño, el primer impulso es devolvérselo. Parece justicia, o al menos alivio. Pero quien se ha visto atrapado en una larga riña sabe cómo funciona en realidad: una palabra áspera responde a otra, y la rueda gira cada vez un poco más deprisa.\n\nEl Dhammapada, una colección budista de dichos, plantea el problema con sencillez: el odio nunca cesa con odio; el odio cesa con amor, y esa es una ley antigua. En otro lugar de la misma colección, el Buda añade que hay que vencer la ira con amor y el mal con el bien.\n\nLa misma idea aparece una y otra vez, en voces muy distintas. El libro de los Proverbios aconseja dar pan al enemigo si tiene hambre, y agua si tiene sed. Jesús, en el evangelio de Mateo, pide amar a los enemigos, bendecir a quienes nos maldicen y hacer el bien a quienes nos odian. El Corán va un paso más allá y dice lo que puede ocurrir: si rechazas el mal con algo mejor, aquel con quien había enemistad puede volverse como un amigo cercano. El Tao Te Ching describe el camino del Tao como responder a la ofensa con bondad.\n\nLos filósofos llegan al mismo lugar por medio del argumento y no del sermón. Spinoza escribe en la Ética que el odio crece cuando es correspondido, y que el amor, en cambio, puede destruirlo. Y Marco Aurelio, el estoico, propone una prueba muy práctica: la mejor manera de vengarse es no volverse como quien nos hizo el mal.\n\nFíjate en lo que ninguna de estas frases pide. No nos pide fingir que no nos hicieron daño, ni dice que la ofensa no importara. Nos pide que no dejemos que el daño decida en quién nos convertimos. El odio necesita odio a cambio para sobrevivir. Quítale eso, y a menudo se queda sin nada de qué alimentarse.\n\nAsí que la idea tiene menos que ver con ser blando y más con ser difícil de provocar. Responder a la falta de amabilidad con amabilidad es una elección que rompe un ciclo, y esa elección está a nuestro alcance en cada pequeño momento.\n\nAlgo para probar esta semana. La próxima vez que alguien sea grosero contigo, en el tráfico, en un mensaje o en casa, haz una pausa antes de responder y pregúntate: ¿qué es lo más pequeño y amable que podría hacer o decir ahora? Puede ser una respuesta tranquila, un gracias o simplemente dejarle la última palabra. Luego observa qué le pasa a la temperatura del momento."
+  },
+  "know-yourself": {
+   "maxim": "Conócete a ti mismo.",
+   "summary": "Entender el mundo empieza cerca de casa. Mirar con honestidad nuestros motivos, nuestros límites y nuestra ignorancia es una tarea de toda la vida, y quizá el comienzo de cualquier otra sabiduría."
+  },
+  "humility": {
+   "maxim": "Sé humilde; el orgullo precede a la caída.",
+   "summary": "Quienes se ensalzan a sí mismos suelen acabar humillados, mientras que quienes se toman a sí mismos con ligereza inspiran confianza y se les recuerda. La humildad no es pensar menos de uno mismo, sino verse tal como uno es."
+  },
+  "master-your-anger": {
+   "maxim": "Sé lento para la ira; domínate.",
+   "summary": "La ira llega deprisa y deja daños a su paso. La verdadera fuerza, coinciden estas voces, no está tanto en imponerse a los demás como en sujetar las riendas del propio carácter."
+  },
+  "remember-death": {
+   "maxim": "Recuerda que vas a morir y vive bien hoy.",
+   "summary": "Nuestros días están contados, y recordarlo no es morboso sino esclarecedor. Tener la muerte a la vista empequeñece las riñas mezquinas y nos devuelve a lo bueno mientras aún podemos."
+  },
+  "guard-your-tongue": {
+   "maxim": "Habla con amabilidad o guarda silencio.",
+   "summary": "Las palabras pueden curar o herir, y una vez dichas no se pueden retirar. Un poco de contención al hablar ahorra dolor a los demás y bastantes problemas a nosotros."
+  },
+  "gratitude": {
+   "maxim": "Da gracias.",
+   "summary": "La gratitud convierte lo que tenemos en suficiente y repara en la bondad que de otro modo daríamos por sentada. Dar las gracias, a las personas y a la vida, ablanda el corazón y deja sitio a la alegría."
+  },
+  "forgiveness": {
+   "maxim": "Perdona, y sigue perdonando.",
+   "summary": "Todos tropezamos, y todos necesitamos perdón en algún momento. Soltar un agravio libera tanto a quien perdona como a quien es perdonado.",
+   "story": "Todos nos equivocamos. Decimos la palabra descuidada, olvidamos la promesa, decepcionamos a alguien. Tarde o temprano cada uno de nosotros necesita perdón, y tarde o temprano a cada uno se nos pide que lo demos.\n\nLa dificultad es que guardar un agravio puede parecer una forma de poder. Si mantengo viva la ofensa, quizá no se olvide. Pero los rencores pesan, y sobre todo pesan sobre quien los carga. El perdón es la manera de dejar ese peso en el suelo.\n\nMuchas tradiciones lo dicen, y varias con una generosidad sorprendente. En el evangelio de Mateo, Pedro pregunta cuántas veces debe perdonar, y Jesús responde que no siete veces, sino setenta veces siete. El Corán pide perdonar y ser indulgentes, y pregunta si no deseamos nosotros mismos que Dios nos perdone. El libro de los Proverbios dice que pasar por alto una ofensa es la gloria de una persona. Desde un rincón muy distinto, un proverbio yoruba recogido en el siglo XIX dice que quien perdona pone fin a la disputa.\n\nTambién lo dicen filósofos y poetas. Marco Aurelio escribe que es propio del ser humano amar incluso a quienes obran mal. Alexander Pope, en su Ensayo sobre la crítica, lo resume en un solo verso: errar es humano; perdonar, divino. Y Søren Kierkegaard, en Las obras del amor, describe cómo es perdonar de todo corazón: quien ama perdona, olvida, borra el pecado y se vuelve con amor hacia el perdonado.\n\nFíjate en la forma de estos dichos. No hablan de que el otro lo merezca. Hablan de lo que hace el perdón: termina la disputa, es una gloria, es humano. Perdonar no es decir que lo ocurrido estuvo bien, y no siempre significa volver a como eran las cosas. Significa decidir que la ofensa ya no va a gobernar nuestros días.\n\nFíjate también en la segunda mitad de la máxima: sigue perdonando. A menudo perdonamos una vez y a la mañana siguiente la herida ha vuelto. Es normal. El viejo consejo es sencillamente perdonar otra vez, tantas veces como haga falta.\n\nUna pequeña manera de empezar. Piensa en un agravio que llevas encima ahora mismo. No hace falta hablar con nadie. Dite en silencio que lo sueltas, y luego haz algo pequeño y amable, como enviar un mensaje cordial o preparar un té a esa persona. Si mañana vuelve el agravio, vuelve a decírtelo."
+  },
+  "generosity": {
+   "maxim": "Da con generosidad; la generosidad enriquece a quien da.",
+   "summary": "Lo que regalamos tiene una manera extraña de volver en forma de una vida más plena. Una mano abierta deja sitio a los vínculos y afloja el control que las posesiones pueden ejercer sobre nosotros."
+  },
+  "everything-passes": {
+   "maxim": "Todo pasa; sostén las cosas con ligereza.",
+   "summary": "Nada de lo que vemos permanece igual: ni nuestros problemas, ni nuestros triunfos, ni el mundo que nos rodea. Recordarlo puede sostenernos en los tiempos difíciles y mantenernos amables en los buenos."
+  },
+  "courage": {
+   "maxim": "Haz lo correcto, aunque tengas miedo.",
+   "summary": "El valor no es la ausencia de miedo, sino la decisión de obrar bien a pesar de él. Casi todo el bien que hacemos nos pide un poco de valentía."
+  },
+  "patience": {
+   "maxim": "Ten paciencia; resiste y deja que las cosas maduren.",
+   "summary": "Mucho de lo que importa crece despacio y no se puede apresurar. La paciencia es la fuerza callada que se mantiene firme en la dificultad y espera el momento oportuno."
+  },
+  "small-beginnings": {
+   "maxim": "Las grandes cosas empiezan con pasos pequeños.",
+   "summary": "Toda gran obra empieza siendo algo diminuto y fácil de pasar por alto. Dar el siguiente paso pequeño, y ser fiel en lo poco, es como se construye todo lo que vale la pena."
+  },
+  "examine-yourself-first": {
+   "maxim": "Mira tus propias faltas antes de juzgar a los demás.",
+   "summary": "Es fácil ver lo que otros hacen mal y difícil ver nuestros propios fallos. Dirigir primero la luz hacia nosotros nos hace a la vez más sabios y más amables."
+  },
+  "choose-your-friends": {
+   "maxim": "Elige bien a tus compañeros.",
+   "summary": "Poco a poco nos parecemos a las personas con quienes pasamos los días. Buscar amigos buenos y honestos es una de las formas más seguras de llegar a ser mejor persona."
+  },
+  "welcome-the-stranger": {
+   "maxim": "Acoge al extranjero.",
+   "summary": "Casi todas las tradiciones tratan al huésped y al viajero como alguien digno de honra. Abrir nuestra puerta, y nuestra mesa, nos recuerda que también nosotros hemos sido extranjeros en algún lugar."
+  },
+  "honour-your-parents": {
+   "maxim": "Honra a tu padre y a tu madre.",
+   "summary": "Quienes nos criaron nos dieron nuestro primer mundo, aunque fuera de manera imperfecta. Muchas tradiciones nos piden tratarlos con cuidado y respeto, no solo por deber, y dejar que esa gratitud se note en cómo los tratamos a medida que envejecen."
+  },
+  "actions-over-words": {
+   "maxim": "Que tus actos estén a la altura de tus palabras.",
+   "summary": "Las palabras bonitas cuestan poco; lo que hacemos muestra lo que de verdad creemos. Vivir lo que decimos, en silencio y antes que nada, es como se construye la confianza, en los demás y en nosotros mismos."
+  },
+  "keep-learning": {
+   "maxim": "Sigue aprendiendo toda la vida.",
+   "summary": "Aprender no es una etapa que se termina, sino una manera de mantenerse despierto ante el mundo. Tradiciones muy lejanas entre sí lo describen como un placer sereno, la señal de quien es lo bastante sabio para saber que siempre queda algo más por escuchar."
+  },
+  "listen-first": {
+   "maxim": "Escucha más de lo que hablas.",
+   "summary": "Escuchar de verdad es una forma de generosidad, y también de humildad. Cuando suponemos que el otro puede saber algo que nosotros no sabemos, las conversaciones dejan de ser competiciones y empiezan a enseñarnos."
+  },
+  "justice": {
+   "maxim": "Haz lo que es justo, aunque te cueste.",
+   "summary": "La justicia nos pide ser equitativos cuando la equidad resulta incómoda: con nuestros rivales, con los desconocidos y contra nuestro propio interés. Muchas tradiciones sostienen que es mejor sufrir una injusticia que cometerla, y que un corazón justo vale más que cualquier ventaja."
+  },
+  "be-merciful": {
+   "maxim": "Sé misericordioso con todo ser vivo.",
+   "summary": "La misericordia es una bondad ofrecida donde no se ha ganado. Tradiciones de todo el mundo nos piden ampliar nuestro cuidado, de la familia al desconocido y a toda criatura que respira, y descubren que un corazón más blando es también un corazón más libre."
+  },
+  "be-a-peacemaker": {
+   "maxim": "Busca la paz y síguela.",
+   "summary": "La paz rara vez llega sola; hay que ir tras ella, tanto en las riñas de casa como entre naciones. Ser quien baja la temperatura y quien acepta la mano tendida es algo que honran casi todas las tradiciones."
+  },
+  "do-no-harm": {
+   "maxim": "Ante todo, no hagas daño.",
+   "summary": "Antes de intentar ayudar, al menos podemos negarnos a hacer daño. Esta contención sencilla, compartida por sanadores, monjes y moralistas, nos pide recordar que todo ser vivo, como nosotros, teme el dolor y ama la vida."
+  },
+  "keep-your-word": {
+   "maxim": "Cumple tus promesas; que tu sí sea sí.",
+   "summary": "Una promesa es un pequeño trozo de futuro que entregamos a otra persona. Cumplirla, o no hacerla a la ligera, es como crece la confianza y como nuestras palabras llegan a tener peso."
+  },
+  "be-still": {
+   "maxim": "Haz tiempo para la quietud.",
+   "summary": "Buena parte de nuestra inquietud viene de no detenernos nunca. Contemplativos, filósofos y salmistas señalan por igual un lugar tranquilo en nuestro interior, siempre disponible, donde podemos descansar, ver con claridad y volver renovados."
+  },
+  "own-your-mistakes": {
+   "maxim": "Reconoce tus errores y repáralos.",
+   "summary": "Todos fallamos; lo que importa es lo que hacemos después. Asumir una falta, en lugar de esconderla, es el primer paso para enmendarla, y una falta enmendada puede dejarnos mejor que antes."
+  },
+  "get-back-up": {
+   "maxim": "Cuando caigas, levántate.",
+   "summary": "Caer no es el fracaso; quedarse en el suelo sí. Tradiciones muy alejadas en el tiempo y en el espacio honran a quien tropieza, se recompone y vuelve a levantarse, tantas veces como haga falta."
+  },
+  "matthew-effect": {
+   "maxim": "La ventaja tiende a acumularse: al que tiene, se le dará más.",
+   "summary": "Las ventajas tempranas (una buena salida, un buen nombre, un poco de capital) tienden a atraer más de lo mismo, mientras que quienes tienen poco a menudo ven cómo incluso eso se les escapa. El evangelio de Mateo enuncia el patrón dos veces, y en 1968 los sociólogos Robert K. Merton y Harriet Zuckerman lo llamaron efecto Mateo. Verlo con claridad nos invita a compartir con generosidad la ventaja de partida y a levantar a quienes empiezan rezagados."
+  },
+  "be-kind-to-animals": {
+   "maxim": "Sé bondadoso con los animales.",
+   "summary": "Los animales sienten hambre, miedo y dolor, y muchos viven a nuestro cuidado o a nuestra merced. Tradiciones muy distantes ven en cómo los tratamos una medida silenciosa de nuestro carácter, y en la bondad hacia una criatura sedienta una buena obra por derecho propio."
+  },
+  "rise-to-your-work": {
+   "maxim": "Levántate para hacer tu trabajo.",
+   "summary": "En las mañanas en que preferiríamos quedarnos en la cama, el trabajo que tenemos delante sigue siendo nuestro. Muchas tradiciones ven la ociosidad como una pérdida lenta y el esfuerzo honesto como parte de lo que significa vivir plenamente."
+  },
+  "you-reap-what-you-sow": {
+   "maxim": "Recoges lo que siembras.",
+   "summary": "Lo que hacemos no desaparece sin más; vuelve para dar forma a nuestra propia vida. Tradiciones de todo el mundo imaginan que nuestros actos regresan a nosotros, tan seguro como la cosecha sigue a la semilla o la sombra sigue al cuerpo."
+  },
+  "deal-honestly-in-trade": {
+   "maxim": "Da la medida justa: comercia con honradez.",
+   "summary": "Las pesas justas y las medidas honradas están entre las reglas morales más antiguas que conocemos. Engañar en lo pequeño, una medida escasa aquí o algo falso mezclado con lo auténtico allá, desgasta la confianza de la que depende todo intercambio."
+  },
+  "seek-counsel": {
+   "maxim": "Pide consejo: no decidas solo las cosas importantes.",
+   "summary": "Nadie ve todos los lados de una cuestión difícil. Antes de una decisión de peso, es sensato preguntar a quienes saben más, o a quienes nos dirán sin rodeos en qué nos equivocamos, y escuchar lo que dicen."
+  },
+  "dont-backbite": {
+   "maxim": "No hables mal de nadie a sus espaldas.",
+   "summary": "Hablar de alguien que no está para responder puede herirle en silencio y dividir a los amigos. Muchas tradiciones señalan la murmuración y el chisme como una falta en sí misma: lo que no diríamos a alguien a la cara, o lo que se nos contó en confianza, es mejor no decirlo."
+  },
+  "defend-the-vulnerable": {
+   "maxim": "Defiende a la viuda, al huérfano y al pobre.",
+   "summary": "Quienes no tienen quien los proteja son los más fáciles de olvidar y de agraviar. De los códigos legales de Babilonia y las instrucciones de los reyes egipcios a los profetas hebreos, el Corán y Mencio, la medida de una persona o un gobernante justo es cómo trata a la viuda, al huérfano y al necesitado, y si alza la voz por ellos."
+  },
+  "cheerfulness": {
+   "maxim": "Mantén un corazón alegre.",
+   "summary": "Un corazón alegre es su propia medicina: aligera la carga, nos sostiene en los tiempos difíciles y da calor a quienes nos rodean. La alegría no es fingir que nada duele, sino recibir el día, y a quien venga con él, con buen humor y esperanza.",
+   "story": "La alegría tiene a veces mala fama. Puede sonar a poner buena cara o a ignorar los problemas. Pero los viejos dichos no quieren decir eso. Tratan la alegría como una fuerza tranquila, una manera de recibir el día, y a las personas que hay en él, con buen humor y esperanza.\n\nEl libro de los Proverbios la llama medicina: el corazón alegre hace bien como una medicina, mientras que el espíritu abatido seca los huesos. Shakespeare lo dice con más ligereza, en una canción de Cuento de invierno: un corazón alegre camina todo el día, y uno triste se cansa a la primera milla. Un compañero alegre hace que el camino parezca más corto.\n\nFíjate en que muchas de estas voces hablan de alegría en los tiempos difíciles. En el evangelio de Juan, Jesús dice a los suyos que tengan ánimo, porque él ha vencido al mundo. El Tirukkural aconseja recibir la desgracia con la mejor de las sonrisas. En las Analectas, Confucio alaba a Hui, que vivía en una callejuela estrecha y pobre con un solo cuenco de arroz y aun así no dejaba que eso apagara su alegría. Y Marco Aurelio, el estoico, escribe que estemos alegres y no busquemos ayuda de fuera ni la tranquilidad que dan otros. Quiere decir que la alegría puede ser algo que construimos desde dentro en lugar de esperar a que llegue.\n\nLa alegría es también un regalo para los demás. En el Sahih Muslim, el profeta Mahoma enseña que no hay que despreciar ninguna buena acción, aunque solo sea recibir al hermano con un rostro alegre. Una sonrisa no nos cuesta nada, y puede ser lo mejor que alguien reciba en todo el día.\n\nY cuando la alegría llega sin avisar, Schopenhauer aconseja dejarla entrar: si la alegría llama a nuestra puerta, hay que abrirla de par en par, porque nunca llega a destiempo. Tantas veces dudamos en dejarla pasar, como si hubiera llegado en mal momento.\n\nLa máxima no te pide sentirte alegre por encargo, ni negar que algo duele. Te pide una inclinación hacia el buen humor: una pequeña decisión, repetida, sobre cómo recibimos lo que viene.\n\nPara probarlo hoy, elige un momento corriente, como la primera conversación de la mañana, una cola o una llamada difícil, y recíbelo con una sonrisa y una palabra cálida. Luego fíjate en lo que eso hace por ti, además de por la otra persona."
+  },
+  "avoid-debt": {
+   "maxim": "No vivas endeudado.",
+   "summary": "Quien debe responde ante quien le prestó, así que cada préstamo cambia en silencio algo de la libertad de mañana por la comodidad de hoy. Desde los Proverbios hasta Plutarco y el Pobre Richard, muchos autores nos animan a vivir según nuestros medios, para que nuestro tiempo y nuestras decisiones sigan siendo nuestros."
+  },
+  "mind-your-own-business": {
+   "maxim": "Ocúpate de tus asuntos.",
+   "summary": "Buena parte de nuestra inquietud viene de dirigir en la cabeza la vida de los demás, y buena parte de su resentimiento, de consejos que nunca pidieron. Los Proverbios, Pablo, Confucio, Marco Aurelio y el hadiz aconsejan ceñirnos a nuestra propia tarea y soltar lo que no nos concierne."
+  }
+ },
+ "themes": {
+  "anger-and-conflict": {
+   "title": "Ira, conflicto y perdón",
+   "intro": "Cómo manejar la ira, las riñas y las heridas es una de las preguntas más antiguas de la escritura moral. Estas máximas reúnen lo que aconsejan escrituras, filósofos y sabios de muchas tradiciones: sé lento para la ira, responde al odio con algo mejor que el odio, perdona y trabaja por la paz."
+  },
+  "speech": {
+   "title": "El habla: honestidad, chismes y escucha",
+   "intro": "Muchas tradiciones dedican un tiempo sorprendente a la lengua. Estas máximas recogen sus consejos sobre el hablar: di la verdad, habla con amabilidad o guarda silencio, no critiques a nadie a sus espaldas, escucha antes de responder y que tus palabras y tus actos coincidan."
+  },
+  "kindness": {
+   "title": "Bondad y compasión",
+   "intro": "Tratar a los demás como quisieras que te trataran es la regla para la vida más conocida, pero tiene muchas vecinas. Estas máximas reúnen los dichos sobre la bondad, la misericordia y la generosidad, hacia desconocidos y animales tanto como hacia los amigos."
+  },
+  "justice": {
+   "title": "Justicia y equidad",
+   "intro": "Códigos legales, profetas y filósofos vuelven una y otra vez a la equidad: juzga con justicia aunque te cueste, protege a quienes no tienen a nadie que hable por ellos y trata con honradez a los demás. Estas máximas recogen lo que dijeron."
+  },
+  "work": {
+   "title": "Trabajo, esfuerzo y aprendizaje",
+   "intro": "Los consejos sobre el trabajo van desde los antiguos libros de sabiduría hasta los textos modernos de gestión. Estas máximas los reúnen: haz tu trabajo con destreza y con el corazón, empieza por poco, sigue aprendiendo, levántate cuando caigas y observa cómo los resultados y las ventajas tienden a acumularse."
+  },
+  "contentment": {
+   "title": "Deseo, contento y sencillez",
+   "intro": "Muchas tradiciones atribuyen la infelicidad a desear demasiado. Estas máximas recogen sus consejos sobre el anhelo, la gratitud, la moderación y la vida sencilla, desde el Buda y los estoicos hasta la psicología moderna."
+  },
+  "family-and-community": {
+   "title": "Familia, amigos y comunidad",
+   "intro": "Cómo tratamos a los padres, los amigos, los vecinos y los lugares que compartimos es un tema de casi todas las tradiciones. Estas máximas reúnen esos consejos: honra a tus padres, elige con cuidado a tus compañeros, pide consejo, acoge al extranjero y deja las cosas mejor de como las encontraste."
+  },
+  "worry-and-calm": {
+   "title": "Preocupación, quietud y momento presente",
+   "intro": "Las tradiciones antiguas tenían mucho que decir sobre la preocupación: no tomes prestados los problemas de mañana, haz tiempo para la quietud, recuerda que todo pasa y observa cuánto depende de tu manera de pensar. Son reglas para la vida tomadas de las escrituras y la filosofía, no consejo médico; si la ansiedad te desborda, habla con un médico o con alguien de confianza."
+  },
+  "humility-and-self-knowledge": {
+   "title": "Humildad y conocimiento de uno mismo",
+   "intro": "Conócete a ti mismo estaba grabado en Delfos, y muchas tradiciones dicen algo muy parecido. Estas máximas reúnen sus consejos sobre la humildad: mira primero tus propias faltas, reconoce y repara tus errores, y cuida de ti como de alguien de quien eres responsable."
+  },
+  "hardship-and-mortality": {
+   "title": "Adversidad, valor y mortalidad",
+   "intro": "El sufrimiento, el miedo y la muerte son los temas en que muchas tradiciones hablan con más franqueza. Estas máximas recogen lo que dicen: acepta que la vida contiene sufrimiento, encuentra sentido en la lucha, haz lo correcto aunque tengas miedo, recuerda que vas a morir y dale un ritmo a tus días."
+  }
+ },
+ "traditions": {
+  "confucianism": "Confucianismo",
+  "judaism": "Judaísmo",
+  "christianity": "Cristianismo",
+  "buddhism": "Budismo",
+  "stoicism": "Estoicismo",
+  "existentialism": "Existencialismo y absurdismo",
+  "zen-western": "Intérpretes occidentales del zen y el taoísmo",
+  "modern-psychology": "Psicología moderna y autoayuda",
+  "scouting": "Movimiento scout",
+  "management": "Gestión e ingeniería",
+  "popular": "Dichos populares y anónimos",
+  "rationalism": "Racionalismo",
+  "transcendentalism": "Trascendentalismo",
+  "philosophy-history": "Filosofía divulgativa",
+  "taoism": "Taoísmo",
+  "greek-philosophy": "Filosofía griega",
+  "hinduism": "Hinduismo",
+  "islam": "Islam",
+  "english-poetry": "Poesía y literatura inglesas",
+  "greek-epic": "Épica y teatro de la Grecia antigua",
+  "jainism": "Jainismo",
+  "hippocratic": "Medicina hipocrática",
+  "enlightenment": "Pensamiento ilustrado",
+  "renaissance": "Arte y ciencia del Renacimiento",
+  "russian-literature": "Literatura y pensamiento rusos",
+  "german-philosophy": "Filosofía alemana del siglo XIX",
+  "renaissance-humanism": "Humanismo renacentista",
+  "comparative-mythology": "Mitología comparada",
+  "computer-science": "Informática",
+  "ancient-egypt": "Literatura sapiencial del antiguo Egipto",
+  "dakota": "Tradición dakota (sioux)",
+  "tamil-ethics": "Ética tamil (Tirukkural)",
+  "persian-literature": "Poesía y literatura persas",
+  "bahai": "Fe bahá’í",
+  "zoroastrianism": "Zoroastrismo",
+  "yoruba": "Tradición yoruba",
+  "akan": "Tradición akan (ashanti)",
+  "mohism": "Mohismo",
+  "japanese-thought": "Pensamiento japonés antiguo (Shōtoku)",
+  "haudenosaunee": "Tradición haudenosaunee (iroquesa)",
+  "mesopotamia": "Antigua Mesopotamia (derecho babilónico)",
+  "american-statecraft": "Arte de gobierno estadounidense"
+ }
+}

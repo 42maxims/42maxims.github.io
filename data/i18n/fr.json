@@ -1,0 +1,328 @@
+{
+ "_about": "Translations of our own writing into fr: maxim lines, summaries and stories (by concept slug), theme titles and intros, tradition names. AI-assisted, reviewed by the maintainers. Quotes are never translated here (SPEC §3.4).",
+ "maxims": {
+  "golden-rule": {
+   "maxim": "Traite les autres comme tu voudrais être traité.",
+   "summary": "Sans doute la règle de vie la plus partagée. Bien avant que ces traditions puissent se lire les unes les autres, chacune est arrivée au même test discret : avant d’agir, mets-toi à la place de l’autre.",
+   "story": "Voici un test qui tient en une seule phrase : avant d’agir, demande-toi ce que tu ressentirais si quelqu’un te le faisait. Bien des traditions arrivent à ce test, et chacune le formule à sa façon.\n\nConfucius l’a énoncé par la négative : ce que tu ne veux pas qu’on te fasse, ne le fais pas aux autres. Hillel l’Ancien, dans le Talmud de Babylone, a dit à peu près la même chose et est allé plus loin : ce qui t’est odieux, ne le fais pas à autrui ; c’est toute la Torah, et le reste en est le commentaire. Le Mahabharata, la grande épopée hindoue, fait dire à Brihaspati qu’il ne faut jamais faire à autrui ce que l’on juge nuisible pour soi-même, et que telle est, en bref, la règle de la droiture.\n\nD’autres voix en font une consigne positive. Jésus, dans l’évangile de Matthieu, dit que tout ce que nous voulons que les autres fassent pour nous, nous devons le faire pour eux, et que c’est là la loi et les prophètes. Dans un hadith rapporté par le Sahih al-Bukhari, le prophète Mahomet dit que nul n’a vraiment la foi tant qu’il ne souhaite pas pour son frère ce qu’il aime pour lui-même. Le stoïcien Sénèque, dans ses Lettres à Lucilius, l’applique à ceux qui ont moins de pouvoir que nous : traite tes inférieurs comme tu voudrais être traité par tes supérieurs.\n\nIl vaut la peine de remarquer les deux formes. La forme négative, ne pas faire aux autres ce que l’on détesterait, est un plancher : elle nous empêche de nuire. La forme positive, faire pour les autres ce que l’on voudrait pour soi, est une portée : elle nous invite à chercher des occasions d’aider. Les deux partent du même point, nos propres sentiments pris comme guide pour ceux d’autrui.\n\nC’est aussi pour cela que la règle voyage si bien. Elle ne demande aucun savoir particulier ni de longs raisonnements. Chacun sait déjà ce que c’est d’être ignoré, trompé ou traité comme quelqu’un sans importance, et ce que c’est d’être écouté et traité avec justice. La règle nous demande seulement de nous servir de ce que nous savons déjà.\n\nElle n’est pas parfaite, bien sûr. Les gens sont différents, et ce que nous voudrions n’est pas toujours ce que l’autre veut. Une bonne habitude consiste à prendre la règle comme point de départ, puis, quand c’est possible, à demander.\n\nEssaie-la aujourd’hui. Choisis une décision qui touche quelqu’un d’autre, un courriel, une demande, ou la façon de parler à un enfant, à un collègue ou à un inconnu. Marque une pause et mets-toi à la place de celui qui reçoit. Si tu grimacerais, change-la. Si tu serais content, vas-y."
+  },
+  "life-is-suffering": {
+   "maxim": "La vie comporte de la souffrance ; commence par l’accepter.",
+   "summary": "Ce n’est pas un conseil de désespoir, mais un point de départ. Nommer honnêtement la dureté de la vie nous laisse libres d’y répondre avec courage plutôt qu’avec surprise."
+  },
+  "desire-is-the-root-of-suffering": {
+   "maxim": "La soif de désirs est la racine de la souffrance.",
+   "summary": "Une grande part de notre peine ne vient pas de ce qui arrive, mais de notre acharnement à vouloir que les choses soient autrement. Desserre l’étreinte, et le poids s’allège."
+  },
+  "be-present": {
+   "maxim": "Sois présent : c’est ici et maintenant que la vie se passe.",
+   "summary": "Le passé s’en est allé et l’avenir n’est pas encore là. Le moment présent est le seul lieu où nous pouvons vraiment vivre, agir et nous réjouir."
+  },
+  "take-care-of-yourself": {
+   "maxim": "Traite-toi comme quelqu’un que tu as la charge d’aider.",
+   "summary": "Nous prenons souvent mieux soin des autres que de nous-mêmes. Tourne vers toi la même bonté et la même discipline."
+  },
+  "embrace-the-struggle": {
+   "maxim": "Trouve du sens dans la lutte elle-même.",
+   "summary": "Sisyphe pousse son rocher vers le sommet, éternellement. Dans le mythe antique, c’était un châtiment ; la lecture moderne se demande si l’effort lui-même peut suffire."
+  },
+  "leave-it-better": {
+   "maxim": "Laisse les choses en meilleur état que tu ne les as trouvées.",
+   "summary": "Une mesure simple pour une journée, un campement ou une vie : le monde a-t-il un peu gagné à ton passage ?"
+  },
+  "keep-it-simple": {
+   "maxim": "Fais simple.",
+   "summary": "La complexité coûte cher et se brise facilement. La conception la plus simple qui fonctionne est souvent celle qui dure."
+  },
+  "vital-few": {
+   "maxim": "Quelques causes produisent la plupart des résultats (la règle des 80/20).",
+   "summary": "L’effort et le résultat sont rarement proportionnés. Repère les quelques choses essentielles qui comptent et accorde-leur ta meilleure attention."
+  },
+  "peter-principle": {
+   "maxim": "Chacun s’élève jusqu’à son niveau d’incompétence.",
+   "summary": "Une observation sur les organisations qui rend humble : nous avons tendance à être promus jusqu’à atterrir à un poste que nous ne tenons plus bien. Connais tes points forts."
+  },
+  "happiness-and-expectations": {
+   "maxim": "Le bonheur, c’est la réalité moins les attentes.",
+   "summary": "Une formule moderne populaire. Quand les attentes dépassent la réalité, la déception comble l’écart ; les tenir avec légèreté laisse de la place au contentement."
+  },
+  "mastery": {
+   "maxim": "Fais ton travail de tout ton cœur et avec habileté.",
+   "summary": "Quoi que tu aies devant toi, donne-y toute ta force. L’habileté grandit sans bruit à force d’efforts répétés et attentifs, et avec le temps elle ouvre des portes."
+  },
+  "pursue-meaning": {
+   "maxim": "Poursuis ce qui a du sens, pas seulement ce qui rapporte.",
+   "summary": "Cours après ce qui compte pour toi plutôt qu’après la récompense rapide. Une vie bâtie autour du sens porte souvent son propre élan."
+  },
+  "growth-mindset": {
+   "maxim": "Les capacités grandissent avec l’effort ; mesure-toi à celui que tu étais hier.",
+   "summary": "Les talents sont un point de départ, pas un verdict. La comparaison utile se fait avec ton propre passé, et chaque effort honnête fait bouger la ligne."
+  },
+  "paradox-of-choice": {
+   "maxim": "Plus de choix ne veut pas toujours dire plus de bonheur.",
+   "summary": "Un menu sans fin peut nous laisser anxieux et pleins de doutes. Il est parfois plus sage de choisir ce qui est assez bien et de lâcher prise."
+  },
+  "a-time-for-everything": {
+   "maxim": "Il y a un temps pour tout ; donne un rythme à tes journées.",
+   "summary": "La vie avance par saisons et par cycles. Un rythme régulier, se lever, travailler, manger, se reposer, fait de la place pour tout le reste."
+  },
+  "tell-the-truth": {
+   "maxim": "Dis la vérité, ou du moins ne mens pas.",
+   "summary": "L’honnêteté garde notre pas assuré. Chaque petite vérité rend le monde, et nous-mêmes, un peu plus dignes de confiance.",
+   "story": "La plupart d’entre nous ne se considèrent pas comme des menteurs. Pourtant, de petits mensonges nous échappent sans cesse : l’excuse polie, la petite exagération, l’histoire qui nous montre un peu à notre avantage. Chacun semble inoffensif. Ensemble, ils usent quelque chose de précieux : être quelqu’un que les autres peuvent croire.\n\nBien des traditions l’ont vu clairement. Le livre des Proverbes dit que ceux qui agissent avec vérité font la joie de Dieu. Dans le Dhammapada, le Bouddha conseille de dire la vérité et de ne pas céder à la colère. La Taittiriya Upanishad, dans les paroles d’adieu d’un maître à son élève, dit simplement : dis ce qui est vrai, fais ton devoir. Dans sa lettre aux Éphésiens, l’apôtre Paul donne une raison qui convient à la vie de tous les jours : que chacun dise la vérité à son prochain, car nous sommes membres les uns des autres. Un mensonge, de ce point de vue, est une petite fissure dans ce qui nous tient ensemble.\n\nUn proverbe akan recueilli par R. Sutherland Rattray ajoute un avertissement sur ce que peut coûter un seul mensonge : une seule fausseté gâte mille vérités. Si l’on te prend à mentir une fois, on se met à douter de tout le reste.\n\nIl existe encore une autre sorte de mensonge, et c’est peut-être la plus difficile : celui que l’on se fait à soi-même. Dostoïevski, dans Les Frères Karamazov, fait dire au starets Zosime qu’il faut avant tout ne pas se mentir à soi-même.\n\nTu as peut-être remarqué que la maxime est formulée modestement : dis la vérité, ou du moins ne mens pas. Jordan Peterson en fait, avec ces mêmes mots, la règle 8 de 12 règles pour une vie. L’honnêteté complète peut être difficile. Elle demande du courage, et il est parfois peu charitable ou peu sage de tout dire. Alexandre Soljénitsyne, dans Ne pas vivre selon le mensonge, place la barre au même endroit. Il écrivait qu’on ne nous demande pas d’aller crier la vérité sur la place publique, mais qu’au moins nous refusions de dire ce que nous ne pensons pas. Le plancher est simple : ne dis pas ce que tu sais être faux.\n\nC’est donc une maxime facile pour commencer, puisqu’elle commence par ce que tu ne feras pas. Aujourd’hui, guette un petit mensonge dans ta propre façon de parler, une excuse peut-être, ou une histoire gonflée. Quand tu le remarques, mets à sa place une phrase simple et vraie. Si la vérité devait blesser inutilement, dis moins, ou ne dis rien, mais ne dis pas ce qui est faux."
+  },
+  "thoughts-shape-life": {
+   "maxim": "Tes pensées façonnent ta vie.",
+   "summary": "Ce sur quoi nous nous attardons devient la lentille à travers laquelle nous voyons, puis le sol sur lequel nous nous tenons. Prendre soin de l’esprit, c’est prendre soin de la vie."
+  },
+  "moderation": {
+   "maxim": "Cherche la voie du milieu ; évite les extrêmes.",
+   "summary": "Le trop et le trop peu nous égarent tous deux. Sans cesse, les anciens maîtres désignent un chemin d’équilibre entre les extrêmes, plus difficile à trouver que l’un ou l’autre, mais plus sûr à suivre."
+  },
+  "overcome-hatred-with-love": {
+   "maxim": "Réponds à la haine par l’amour, et au mal par le bien.",
+   "summary": "Répondre au mal par le mal ne fait que faire tourner la roue. Bien des traditions demandent quelque chose de plus difficile et de plus courageux : briser le cycle en rendant la bonté, même à un ennemi.",
+   "story": "Quand quelqu’un nous blesse, le premier réflexe est de rendre le coup. Cela ressemble à de la justice, ou du moins à un soulagement. Mais quiconque s’est retrouvé pris dans une longue querelle sait comment cela se passe vraiment : un mot dur répond à un autre, et la roue tourne chaque fois un peu plus vite.\n\nLe Dhammapada, un recueil bouddhique de sentences, pose le problème simplement : la haine ne cesse jamais par la haine ; la haine cesse par l’amour, et c’est une loi ancienne. Ailleurs dans le même recueil, le Bouddha ajoute qu’il faut vaincre la colère par l’amour et le mal par le bien.\n\nLa même idée revient sans cesse, dans des voix très différentes. Le livre des Proverbes conseille de donner du pain à son ennemi s’il a faim, et de l’eau s’il a soif. Jésus, dans l’évangile de Matthieu, demande d’aimer ses ennemis, de bénir ceux qui nous maudissent et de faire du bien à ceux qui nous haïssent. Le Coran va un pas plus loin et dit ce qui peut arriver : repousse le mal par ce qui est meilleur, et celui avec qui tu étais en inimitié pourra devenir comme un ami chaleureux. Le Tao Te King décrit la voie du Tao comme le fait de répondre à l’offense par la bonté.\n\nLes philosophes arrivent au même endroit par l’argument plutôt que par le sermon. Spinoza écrit dans l’Éthique que la haine s’accroît quand elle est rendue, et qu’elle peut au contraire être détruite par l’amour. Et Marc Aurèle, le stoïcien, propose un test très pratique : la meilleure façon de se venger, c’est de ne pas devenir semblable à celui qui nous a fait du tort.\n\nRemarque ce qu’aucune de ces phrases ne demande. Elles ne nous demandent pas de faire semblant de ne pas avoir été blessés, et elles ne disent pas que le tort était sans importance. Elles nous demandent de ne pas laisser le mal décider de qui nous devenons. La haine a besoin de haine en retour pour survivre. Retire-lui cela, et souvent elle n’a plus de quoi se nourrir.\n\nL’idée tient donc moins à être doux qu’à être difficile à provoquer. Répondre à la dureté par la bonté est un choix qui brise un cycle, et ce choix est à notre portée à chaque petit moment.\n\nVoici quelque chose à essayer cette semaine. La prochaine fois que quelqu’un est grossier avec toi, dans la circulation, dans un message ou à la maison, marque une pause avant de répondre et demande-toi : quelle est la plus petite chose bienveillante que je pourrais faire ou dire maintenant ? Ce peut être une réponse calme, un merci, ou simplement lui laisser le dernier mot. Puis observe ce qui arrive à la température du moment."
+  },
+  "know-yourself": {
+   "maxim": "Connais-toi toi-même.",
+   "summary": "Comprendre le monde commence près de chez soi. Regarder honnêtement nos motivations, nos limites et notre ignorance est la tâche de toute une vie, et peut-être le commencement de toute autre sagesse."
+  },
+  "humility": {
+   "maxim": "Sois humble ; l’orgueil précède la chute.",
+   "summary": "Ceux qui s’élèvent eux-mêmes finissent souvent abaissés, tandis que ceux qui se prennent avec légèreté inspirent confiance et laissent un souvenir. L’humilité, ce n’est pas se juger moins, c’est se voir tel que l’on est."
+  },
+  "master-your-anger": {
+   "maxim": "Sois lent à la colère ; maîtrise-toi.",
+   "summary": "La colère arrive vite et laisse des dégâts derrière elle. La vraie force, s’accordent à dire ces voix, tient moins à l’emporter sur les autres qu’à tenir les rênes de son propre tempérament."
+  },
+  "remember-death": {
+   "maxim": "Souviens-toi que tu mourras, et vis bien aujourd’hui.",
+   "summary": "Nos jours sont comptés, et s’en souvenir n’a rien de morbide : cela éclaire. Garder la mort en vue rapetisse les querelles mesquines et nous ramène vers le bien tant qu’il en est encore temps."
+  },
+  "guard-your-tongue": {
+   "maxim": "Parle avec bienveillance, ou tais-toi.",
+   "summary": "Les mots peuvent guérir ou blesser, et une fois dits, ils ne se reprennent pas. Un peu de retenue dans nos paroles épargne de la peine aux autres et bien des ennuis à nous-mêmes."
+  },
+  "gratitude": {
+   "maxim": "Rends grâce.",
+   "summary": "La gratitude fait de ce que nous avons assez, et elle remarque la bonté que nous tiendrions sinon pour acquise. Dire merci, aux autres et à la vie, adoucit le cœur et fait de la place à la joie."
+  },
+  "forgiveness": {
+   "maxim": "Pardonne, et continue de pardonner.",
+   "summary": "Tout le monde trébuche, et chacun a un jour besoin de pardon. Renoncer à une rancune libère celui qui pardonne autant que celui qui est pardonné.",
+   "story": "Tout le monde se trompe. Nous disons le mot maladroit, oublions la promesse, décevons quelqu’un. Tôt ou tard, chacun de nous a besoin de pardon, et tôt ou tard, on nous demande d’en accorder.\n\nLa difficulté, c’est que garder une rancune peut donner l’impression de garder du pouvoir. Si je maintiens le tort en vie, peut-être ne sera-t-il pas oublié. Mais les rancunes sont lourdes à porter, et elles pèsent surtout sur celui qui les porte. Le pardon est la manière de poser ce poids.\n\nBien des traditions le disent, et plusieurs avec une générosité étonnante. Dans l’évangile de Matthieu, Pierre demande combien de fois il doit pardonner, et Jésus répond : non pas sept fois, mais soixante-dix fois sept fois. Le Coran demande de pardonner et de se montrer indulgent, et demande si nous ne désirons pas, nous aussi, que Dieu nous pardonne. Le livre des Proverbes dit que c’est la gloire d’un homme de passer sur une offense. D’un tout autre horizon, un proverbe yoruba recueilli au XIXe siècle dit que celui qui pardonne met fin à la querelle.\n\nLes philosophes et les poètes le disent aussi. Marc Aurèle écrit qu’il est propre à l’homme d’aimer même ceux qui font le mal. Alexander Pope, dans son Essai sur la critique, le dit en un seul vers : l’erreur est humaine, le pardon divin. Et Søren Kierkegaard, dans Les Œuvres de l’amour, décrit à quoi ressemble le pardon quand il est donné de tout cœur : celui qui aime pardonne, oublie, efface le péché et se tourne avec amour vers celui qu’il pardonne.\n\nRemarque la forme de ces sentences. Elles ne parlent pas de ce que l’autre mérite. Elles parlent de ce que fait le pardon : il met fin à la querelle, il est une gloire, il est humain. Pardonner, ce n’est pas dire que ce qui s’est passé était acceptable, et cela ne veut pas toujours dire revenir à ce qui était avant. Cela veut dire décider que le tort ne gouvernera plus nos journées.\n\nRemarque aussi la seconde moitié de la maxime : continue de pardonner. Souvent, nous pardonnons une fois, puis la blessure revient le lendemain matin. C’est normal. Le vieux conseil est simplement de pardonner encore, autant de fois qu’il le faut.\n\nVoici une petite façon de commencer. Pense à une rancune que tu portes en ce moment. Tu n’as besoin de parler à personne. Dis-toi simplement, à voix basse, que tu la laisses aller, puis fais un petit geste aimable, comme envoyer un message amical ou préparer une tasse de thé à cette personne. Si la rancune revient demain, redis-le-toi."
+  },
+  "generosity": {
+   "maxim": "Donne sans compter ; la générosité enrichit celui qui donne.",
+   "summary": "Ce que nous donnons a une étrange façon de nous revenir sous la forme d’une vie plus pleine. Une main ouverte fait de la place aux liens, et elle desserre l’emprise que les possessions peuvent avoir sur nous."
+  },
+  "everything-passes": {
+   "maxim": "Tout passe ; tiens les choses avec légèreté.",
+   "summary": "Rien de ce que nous voyons ne reste pareil, ni nos ennuis, ni nos triomphes, ni le monde autour de nous. S’en souvenir peut nous affermir dans les temps durs et nous garder doux dans les temps heureux."
+  },
+  "courage": {
+   "maxim": "Fais ce qui est juste, même quand tu as peur.",
+   "summary": "Le courage n’est pas l’absence de peur, mais le choix de bien agir en sa présence. La plupart du bien que nous faisons nous demande un peu de bravoure."
+  },
+  "patience": {
+   "maxim": "Sois patient ; tiens bon, et laisse les choses mûrir.",
+   "summary": "Une grande part de ce qui compte grandit lentement et ne se laisse pas presser. La patience est la force tranquille qui tient bon dans la difficulté et attend le bon moment."
+  },
+  "small-beginnings": {
+   "maxim": "Les grandes choses commencent par de petits pas.",
+   "summary": "Toute grande œuvre commence par quelque chose de minuscule, facile à négliger. Faire le petit pas suivant, et être fidèle dans les petites choses, voilà comment se construit tout ce qui en vaut la peine."
+  },
+  "examine-yourself-first": {
+   "maxim": "Regarde tes propres fautes avant de juger les autres.",
+   "summary": "Il est facile de voir les torts des autres et difficile de voir nos propres défauts. Tourner d’abord la lumière vers nous-mêmes nous rend à la fois plus sages et plus bienveillants."
+  },
+  "choose-your-friends": {
+   "maxim": "Choisis bien tes compagnons.",
+   "summary": "Nous finissons peu à peu par ressembler aux gens avec qui nous passons nos journées. Rechercher des amis bons et honnêtes est l’un des moyens les plus sûrs de devenir meilleur."
+  },
+  "welcome-the-stranger": {
+   "maxim": "Accueille l’étranger.",
+   "summary": "Presque toutes les traditions voient dans l’hôte et le voyageur quelqu’un à honorer. Ouvrir notre porte, et notre table, nous rappelle que nous aussi avons été étrangers quelque part."
+  },
+  "honour-your-parents": {
+   "maxim": "Honore ton père et ta mère.",
+   "summary": "Ceux qui nous ont élevés nous ont donné notre premier monde, si imparfaitement que ce soit. Bien des traditions nous demandent de les traiter avec soin et respect, pas seulement par devoir, et de laisser cette gratitude se voir dans notre façon de les traiter quand ils vieillissent."
+  },
+  "actions-over-words": {
+   "maxim": "Que tes actes soient à la hauteur de tes paroles.",
+   "summary": "Les belles paroles coûtent peu ; ce que nous faisons montre ce que nous croyons vraiment. Vivre ce que nous disons, sans bruit et en premier, c’est ainsi que se bâtit la confiance, chez les autres et en nous-mêmes."
+  },
+  "keep-learning": {
+   "maxim": "Continue d’apprendre, toute ta vie.",
+   "summary": "Apprendre n’est pas une étape que l’on termine, mais une façon de rester éveillé au monde. Des traditions très éloignées le décrivent comme un plaisir tranquille, la marque de qui est assez sage pour savoir qu’il y a toujours davantage à entendre."
+  },
+  "listen-first": {
+   "maxim": "Écoute plus que tu ne parles.",
+   "summary": "Écouter vraiment est une forme de générosité, et aussi d’humilité. Quand nous supposons que l’autre sait peut-être quelque chose que nous ignorons, les conversations cessent d’être des joutes et commencent à nous instruire."
+  },
+  "justice": {
+   "maxim": "Fais ce qui est juste, même quand il t’en coûte.",
+   "summary": "La justice nous demande d’être équitables quand l’équité dérange : envers nos rivaux, envers les inconnus, et contre notre propre intérêt. Bien des traditions tiennent qu’il vaut mieux subir une injustice que la commettre, et qu’un cœur juste vaut plus que n’importe quel avantage."
+  },
+  "be-merciful": {
+   "maxim": "Sois miséricordieux envers tout être vivant.",
+   "summary": "La miséricorde est une bonté offerte là où elle n’a pas été méritée. Des traditions du monde entier nous demandent d’élargir notre sollicitude, de la famille à l’étranger et à toute créature qui respire, et découvrent qu’un cœur plus tendre est aussi un cœur plus libre."
+  },
+  "be-a-peacemaker": {
+   "maxim": "Recherche la paix et poursuis-la.",
+   "summary": "La paix arrive rarement d’elle-même ; il faut aller la chercher, dans les querelles de la maison autant qu’entre les nations. Être celui qui fait baisser la température, et qui saisit la main tendue, est honoré dans presque toutes les traditions."
+  },
+  "do-no-harm": {
+   "maxim": "D’abord, ne pas nuire.",
+   "summary": "Avant de chercher à aider, nous pouvons au moins refuser de faire du mal. Cette retenue simple, partagée par les guérisseurs, les moines et les moralistes, nous demande de nous souvenir que tout être vivant, comme nous, craint la douleur et aime la vie."
+  },
+  "keep-your-word": {
+   "maxim": "Tiens tes promesses ; que ton oui soit oui.",
+   "summary": "Une promesse est un petit morceau d’avenir que nous confions à quelqu’un. La tenir, ou ne pas la faire à la légère, c’est ainsi que grandit la confiance et que nos paroles finissent par peser."
+  },
+  "be-still": {
+   "maxim": "Prends le temps du calme.",
+   "summary": "Une bonne part de notre agitation vient de ce que nous ne nous arrêtons jamais. Contemplatifs, philosophes et psalmistes désignent tous un lieu paisible au-dedans de nous, toujours accessible, où l’on peut se reposer, voir clair et revenir ressourcé."
+  },
+  "own-your-mistakes": {
+   "maxim": "Reconnais tes erreurs et répare-les.",
+   "summary": "Tout le monde faillit ; ce qui compte, c’est ce que nous faisons ensuite. Assumer une faute, au lieu de la cacher, est le premier pas pour la réparer, et une faute réparée peut nous laisser plus lumineux qu’avant."
+  },
+  "get-back-up": {
+   "maxim": "Quand tu tombes, relève-toi.",
+   "summary": "Tomber n’est pas l’échec ; rester à terre, si. Des traditions éloignées dans le temps et l’espace honorent celui qui trébuche, se ressaisit et se relève, autant de fois qu’il le faut."
+  },
+  "matthew-effect": {
+   "maxim": "L’avantage tend à s’accumuler : à celui qui a, on donnera davantage.",
+   "summary": "Les avantages précoces (une longueur d’avance, un bon nom, un peu de capital) tendent à en attirer d’autres, tandis que ceux qui ont peu voient souvent même ce peu leur échapper. L’évangile de Matthieu énonce ce schéma deux fois, et en 1968 les sociologues Robert K. Merton et Harriet Zuckerman l’ont nommé effet Matthieu. Le voir clairement nous invite à partager généreusement notre longueur d’avance et à relever ceux qui partent derrière."
+  },
+  "be-kind-to-animals": {
+   "maxim": "Sois bon envers les animaux.",
+   "summary": "Les animaux ressentent la faim, la peur et la douleur, et beaucoup vivent sous notre garde ou à notre merci. Des traditions très éloignées voient dans notre façon de les traiter une mesure discrète de notre caractère, et dans la bonté envers une bête assoiffée une bonne action à part entière."
+  },
+  "rise-to-your-work": {
+   "maxim": "Lève-toi pour ton ouvrage.",
+   "summary": "Les matins où nous préférerions rester au lit, le travail qui nous attend reste le nôtre. Bien des traditions voient dans l’oisiveté une lente perte, et dans l’effort honnête une part de ce que signifie vivre pleinement."
+  },
+  "you-reap-what-you-sow": {
+   "maxim": "On récolte ce que l’on sème.",
+   "summary": "Ce que nous faisons ne disparaît pas simplement ; cela revient façonner notre propre vie. Des traditions du monde entier se représentent nos actes nous revenant, aussi sûrement que la moisson suit la semence ou que l’ombre suit le corps."
+  },
+  "deal-honestly-in-trade": {
+   "maxim": "Donne la juste mesure : commerce honnêtement.",
+   "summary": "Des poids justes et des mesures honnêtes figurent parmi les plus anciennes règles morales connues. Tricher sur de petites choses, une mesure trop courte ici, du faux mêlé au vrai là, use la confiance dont dépend tout échange."
+  },
+  "seek-counsel": {
+   "maxim": "Prends conseil : ne décide pas seul des grandes choses.",
+   "summary": "Personne ne voit toutes les faces d’une question difficile. Avant une décision importante, il est sage de consulter des gens qui en savent plus, ou qui nous diront franchement où nous nous trompons, et d’écouter ce qu’ils disent."
+  },
+  "dont-backbite": {
+   "maxim": "Ne dis pas de mal des gens derrière leur dos.",
+   "summary": "Parler de quelqu’un qui n’est pas là pour répondre peut le blesser sans bruit et diviser des amis. Bien des traditions désignent la médisance et le colportage comme une faute à part entière : ce que nous ne dirions pas en face, ou ce qu’on nous a confié, mieux vaut le taire."
+  },
+  "defend-the-vulnerable": {
+   "maxim": "Défends la veuve, l’orphelin et le pauvre.",
+   "summary": "Ceux qui n’ont pas de protecteur sont les plus faciles à oublier et à léser. Des codes de lois de Babylone et des instructions des rois d’Égypte aux prophètes hébreux, au Coran et à Mencius, la mesure d’une personne ou d’un dirigeant juste est sa manière de traiter la veuve, l’orphelin et le nécessiteux, et le fait de prendre leur parti."
+  },
+  "cheerfulness": {
+   "maxim": "Garde un cœur joyeux.",
+   "summary": "Un cœur joyeux est son propre remède : il allège la charge, nous affermit dans les temps durs et réchauffe ceux qui nous entourent. La gaieté, ce n’est pas faire semblant que rien ne fait mal, c’est accueillir la journée, et ceux qu’elle amène, avec bonne humeur et espérance.",
+   "story": "La gaieté a parfois mauvaise réputation. Elle peut faire penser à un sourire de façade, ou à une façon d’ignorer les problèmes. Mais les anciennes sentences ne l’entendent pas ainsi. Elles voient dans la gaieté une force tranquille, une manière d’accueillir la journée, et ceux qui s’y trouvent, avec bonne humeur et espérance.\n\nLe livre des Proverbes l’appelle un remède : un cœur joyeux fait du bien comme un remède, tandis qu’un esprit abattu dessèche les os. Shakespeare le dit plus légèrement, dans une chanson du Conte d’hiver : un cœur joyeux marche toute la journée, un cœur triste se lasse au bout d’un mille. Un compagnon joyeux raccourcit la route.\n\nRemarque que beaucoup de ces voix parlent de gaieté dans les temps difficiles. Dans l’évangile de Jean, Jésus dit aux siens de prendre courage, car il a vaincu le monde. Le Tirukkural conseille d’accueillir le malheur avec son plus beau sourire. Dans les Entretiens, Confucius loue Hui, qui vivait dans une ruelle étroite et misérable avec un seul bol de riz, sans laisser cela entamer sa joie. Et Marc Aurèle, le stoïcien, écrit qu’il faut être joyeux, sans chercher d’aide extérieure ni la tranquillité que donnent les autres. Il veut dire que la gaieté peut se construire de l’intérieur au lieu d’être attendue.\n\nLa gaieté est aussi un cadeau pour les autres. Dans le Sahih Muslim, le prophète Mahomet enseigne qu’il ne faut mépriser aucune bonne action, même celle d’accueillir son frère avec un visage souriant. Un sourire ne nous coûte rien, et c’est peut-être la meilleure chose que quelqu’un recevra de la journée.\n\nEt quand la gaieté arrive sans prévenir, Schopenhauer conseille de la laisser entrer : si la gaieté frappe à notre porte, il faut lui ouvrir grand, car elle ne vient jamais mal à propos. Nous hésitons si souvent à la laisser entrer, comme si elle tombait au mauvais moment.\n\nLa maxime ne te demande pas d’être joyeux sur commande, ni de nier que quelque chose fait mal. Elle demande un penchant vers la bonne humeur : une petite décision, répétée, sur la façon d’accueillir ce qui vient.\n\nPour l’essayer aujourd’hui, choisis un moment ordinaire, la première conversation du matin, une file d’attente ou un appel difficile, et accueille-le avec un sourire et un mot chaleureux. Puis remarque ce que cela fait pour toi autant que pour l’autre."
+  },
+  "avoid-debt": {
+   "maxim": "Ne vis pas à crédit.",
+   "summary": "Celui qui doit a des comptes à rendre à son créancier ; chaque emprunt échange donc discrètement un peu de la liberté de demain contre le confort d’aujourd’hui. Des Proverbes à Plutarque et au Bonhomme Richard, bien des auteurs nous pressent de vivre selon nos moyens, pour que notre temps et nos choix restent les nôtres."
+  },
+  "mind-your-own-business": {
+   "maxim": "Occupe-toi de tes affaires.",
+   "summary": "Une bonne part de notre agitation vient de ce que nous menons dans notre tête la vie des autres, et une bonne part de leur ressentiment, de conseils qu’ils n’ont jamais demandés. Les Proverbes, Paul, Confucius, Marc Aurèle et le hadith conseillent tous de s’en tenir à sa propre tâche et de laisser aller ce qui ne nous regarde pas."
+  }
+ },
+ "themes": {
+  "anger-and-conflict": {
+   "title": "Colère, conflit et pardon",
+   "intro": "Comment faire face à la colère, aux querelles et aux blessures est l’une des plus anciennes questions de la littérature morale. Ces maximes rassemblent les conseils des écritures, des philosophes et des sages de nombreuses traditions : sois lent à la colère, réponds à la haine par mieux que la haine, pardonne, et œuvre pour la paix."
+  },
+  "speech": {
+   "title": "La parole : honnêteté, médisance et écoute",
+   "intro": "Bien des traditions consacrent un temps étonnant à la langue. Ces maximes réunissent leurs conseils sur la parole : dis la vérité, parle avec bienveillance ou tais-toi, ne dénigre personne derrière son dos, écoute avant de répondre, et accorde tes paroles à tes actes."
+  },
+  "kindness": {
+   "title": "Bonté et compassion",
+   "intro": "Traiter les autres comme on voudrait être traité est la règle de vie la plus connue, mais elle a bien des voisines. Ces maximes rassemblent les paroles sur la bonté, la miséricorde et la générosité, envers les étrangers et les animaux autant qu’envers les amis."
+  },
+  "justice": {
+   "title": "Justice et équité",
+   "intro": "Codes de lois, prophètes et philosophes reviennent sans cesse à l’équité : juge avec justice même quand il t’en coûte, protège ceux qui n’ont personne pour parler en leur nom, et traite honnêtement avec les autres. Ces maximes recueillent ce qu’ils ont dit."
+  },
+  "work": {
+   "title": "Travail, effort et apprentissage",
+   "intro": "Les conseils sur le travail vont des anciens livres de sagesse aux écrits modernes sur le management. Ces maximes les rassemblent : fais ton travail avec habileté et avec cœur, commence petit, continue d’apprendre, relève-toi quand tu tombes, et remarque comme les résultats et les avantages tendent à s’accumuler."
+  },
+  "contentment": {
+   "title": "Désir, contentement et simplicité",
+   "intro": "Bien des traditions font remonter le malheur au fait de trop désirer. Ces maximes rassemblent leurs conseils sur la soif de désirs, la gratitude, la modération et la vie simple, du Bouddha et des stoïciens à la psychologie moderne."
+  },
+  "family-and-community": {
+   "title": "Famille, amis et communauté",
+   "intro": "La façon dont nous traitons nos parents, nos amis, nos voisins et les lieux que nous partageons est un thème de presque toutes les traditions. Ces maximes rassemblent ces conseils : honore tes parents, choisis tes compagnons avec soin, prends conseil, accueille l’étranger et laisse les choses en meilleur état que tu ne les as trouvées."
+  },
+  "worry-and-calm": {
+   "title": "Inquiétude, calme et instant présent",
+   "intro": "Les traditions anciennes avaient beaucoup à dire sur l’inquiétude : n’emprunte pas les soucis de demain, prends le temps du calme, souviens-toi que tout passe, et remarque combien de choses dépendent de ta façon de penser. Ce sont des règles de vie tirées des écritures et de la philosophie, non des conseils médicaux ; si l’angoisse te submerge, parles-en à un médecin ou à une personne de confiance."
+  },
+  "humility-and-self-knowledge": {
+   "title": "Humilité et connaissance de soi",
+   "intro": "Connais-toi toi-même était gravé à Delphes, et bien des traditions disent quelque chose de très proche. Ces maximes rassemblent leurs conseils sur l’humilité : regarde d’abord tes propres fautes, reconnais et répare tes erreurs, et prends soin de toi comme de quelqu’un dont tu as la charge."
+  },
+  "hardship-and-mortality": {
+   "title": "Épreuves, courage et mortalité",
+   "intro": "La souffrance, la peur et la mort sont les sujets sur lesquels bien des traditions parlent le plus franchement. Ces maximes recueillent ce qu’elles en disent : accepte que la vie comporte de la souffrance, trouve du sens dans la lutte, fais ce qui est juste même quand tu as peur, souviens-toi que tu mourras, et donne un rythme à tes journées."
+  }
+ },
+ "traditions": {
+  "confucianism": "Confucianisme",
+  "judaism": "Judaïsme",
+  "christianity": "Christianisme",
+  "buddhism": "Bouddhisme",
+  "stoicism": "Stoïcisme",
+  "existentialism": "Existentialisme et absurde",
+  "zen-western": "Interprètes occidentaux du zen et du taoïsme",
+  "modern-psychology": "Psychologie moderne et développement personnel",
+  "scouting": "Mouvement scout",
+  "management": "Management et ingénierie",
+  "popular": "Dictons populaires et anonymes",
+  "rationalism": "Rationalisme",
+  "transcendentalism": "Transcendantalisme",
+  "philosophy-history": "Philosophie grand public",
+  "taoism": "Taoïsme",
+  "greek-philosophy": "Philosophie grecque",
+  "hinduism": "Hindouisme",
+  "islam": "Islam",
+  "english-poetry": "Poésie et littérature anglaises",
+  "greek-epic": "Épopée et théâtre de la Grèce antique",
+  "jainism": "Jaïnisme",
+  "hippocratic": "Médecine hippocratique",
+  "enlightenment": "Pensée des Lumières",
+  "renaissance": "Art et science de la Renaissance",
+  "russian-literature": "Littérature et pensée russes",
+  "german-philosophy": "Philosophie allemande du XIXe siècle",
+  "renaissance-humanism": "Humanisme de la Renaissance",
+  "comparative-mythology": "Mythologie comparée",
+  "computer-science": "Informatique",
+  "ancient-egypt": "Littérature sapientiale de l’Égypte ancienne",
+  "dakota": "Tradition dakota (sioux)",
+  "tamil-ethics": "Éthique tamoule (Tirukkural)",
+  "persian-literature": "Poésie et littérature persanes",
+  "bahai": "Foi bahá’íe",
+  "zoroastrianism": "Zoroastrisme",
+  "yoruba": "Tradition yoruba",
+  "akan": "Tradition akan (ashanti)",
+  "mohism": "Mohisme",
+  "japanese-thought": "Pensée japonaise ancienne (Shōtoku)",
+  "haudenosaunee": "Tradition haudenosaunee (iroquoise)",
+  "mesopotamia": "Mésopotamie ancienne (droit babylonien)",
+  "american-statecraft": "Art de gouverner américain"
+ }
+}

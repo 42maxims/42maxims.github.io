@@ -21,7 +21,7 @@ class Build(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tmp = tempfile.mkdtemp()
-        for f in ("build.py", "scoring.py"):
+        for f in ("build.py", "scoring.py", "i18n.py"):
             shutil.copy(os.path.join(ROOT, f), cls.tmp)
         shutil.copytree(os.path.join(ROOT, "data"), os.path.join(cls.tmp, "data"))
         shutil.copytree(os.path.join(ROOT, "lean"), os.path.join(cls.tmp, "lean"), ignore=shutil.ignore_patterns(".lake"))  # /formal/ reads lean/
@@ -51,7 +51,7 @@ class Build(unittest.TestCase):
 
     def test_seed_and_related_both_show_it(self):
         page = self.read(f"maxims/{self.probed[0]['concept']}/index.html")
-        seed, rest = page.split("Related expressions", 1)
+        seed, rest = page.split("<h2>Other voices</h2>", 1)
         self.assertIn(f"Echoes {PROBE}", seed)
         self.assertIn(f"Echoes {PROBE}", rest)
 
