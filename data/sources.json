@@ -1832,5 +1832,47 @@
       "https://en.wikipedia.org/wiki/Majjhima_Nikaya",
       "https://suttacentral.net/mn"
     ]
+  },
+  "golden-verses-of-pythagoras": {
+    "title": "The Golden Verses of Pythagoras",
+    "voice": "pythagoras",
+    "kind": "book",
+    "dates": "date uncertain; possibly known by the 3rd century BCE; present form attested from the 5th century CE",
+    "tradition": "greek-philosophy",
+    "period": "axial",
+    "summary": "A short poem of 71 lines of moral advice, traditionally attributed to Pythagoras, though scholars regard it as a later work of the Pythagorean school whose exact origin and date are unknown. It was widely read in late antiquity, when Neoplatonist teachers used it for moral instruction. The English quoted here is from Florence M. Firth's 1904 collection of Pythagorean texts.",
+    "confidence": "uncertain",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Golden_Verses",
+      "https://archive.sacred-texts.com/cla/gvp/index.htm"
+    ]
+  },
+  "poor-richard-improved-1748": {
+    "title": "Poor Richard Improved, 1748",
+    "voice": "benjamin-franklin",
+    "kind": "book",
+    "dates": "1748",
+    "tradition": "enlightenment",
+    "period": "early-modern",
+    "summary": "Benjamin Franklin's almanac for the year 1748, published under the title Poor Richard Improved in the name of his invented almanac-maker Richard Saunders, or Poor Richard. Franklin issued the almanac every year from 1732 to 1758, mixing calendars and weather forecasts with short sayings, many of them older proverbs he gathered or reworked.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Poor_Richard%27s_Almanack",
+      "https://founders.archives.gov/documents/Franklin/01-03-02-0103"
+    ]
+  },
+  "archetypes-and-the-collective-unconscious": {
+    "title": "The Archetypes and the Collective Unconscious",
+    "voice": "carl-jung",
+    "kind": "book",
+    "dates": "English edition 1959; 2nd edition 1968",
+    "tradition": "modern-psychology",
+    "period": "modern",
+    "summary": "Volume 9, part I of the Collected Works of C. G. Jung, translated by R. F. C. Hull, which gathers Jung's essays on archetypes and the collective unconscious. It includes “The Psychology of the Child Archetype”, first published in German in 1940 in Das göttliche Kind, a small volume that also held an essay by the classical scholar Karl Kerényi.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/The_Collected_Works_of_C._G._Jung",
+      "https://archive.org/details/c.-g.-jung-collected-works-volume-9i-the-archetypes-of-the-collective-unconscious"
+    ]
   }
 }

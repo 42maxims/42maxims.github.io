@@ -778,6 +778,14 @@
   "shimon-ben-gamliel": {
    "summary": "Simon ben Gamaliel, ein Urenkel Hillels, war ein Weiser und Führer des jüdischen Volkes kurz vor der Zerstörung des Zweiten Tempels. Die Sprüche der Väter (Pirke Awot) überliefern einen Spruch eines Simon, seines Sohnes, den man herkömmlich mit ihm gleichsetzt; der Spruch stellt das Tun über das Studium und über viele Worte.",
    "dates": "ca. 10 v. Chr. – ca. 70 n. Chr. (traditionelle Datierung)"
+  },
+  "pythagoras": {
+   "summary": "Pythagoras von Samos war ein griechischer Philosoph und der Begründer des Pythagoreismus. Um 530 v. Chr. ließ er sich in Kroton in Süditalien nieder und gründete eine Schule, deren Mitglieder ein diszipliniertes, gemeinschaftliches Leben teilten. Von ihm selbst sind keine Schriften erhalten; das meiste, was über ihn erzählt wird, stammt aus Berichten, die Jahrhunderte nach seinem Tod entstanden.",
+   "dates": "um 570–um 495 v. Chr."
+  },
+  "carl-jung": {
+   "summary": "Carl Gustav Jung war ein Schweizer Psychiater und Psychologe und der Begründer der Analytischen Psychologie. Bekannt ist er vor allem für seine Lehre von den Archetypen und dem kollektiven Unbewussten. Auf Englisch liegen seine Schriften in den Collected Works vor, übersetzt von R. F. C. Hull.",
+   "dates": "1875–1961"
   }
  },
  "sources": {
@@ -1317,6 +1325,18 @@
   "majjhima-nikaya": {
    "summary": "Die zweite der fünf Sammlungen von Lehrreden im Pali-Kanon, mit 152 Lehrreden mittlerer Länge, die dem Buddha und seinen Hauptschülern zugeschrieben werden. Sie enthält das Bhaddāli-Sutta (MN 65), in dem der Buddha es lobt, nur einmal am Tag zu essen.",
    "dates": "mündliche Überlieferung ab etwa 5. Jh. v. Chr.; schriftlich festgehalten um 1. Jh. v. Chr."
+  },
+  "golden-verses-of-pythagoras": {
+   "summary": "Ein kurzes Gedicht aus 71 Versen mit sittlichen Ratschlägen, traditionell Pythagoras zugeschrieben; die Forschung hält es jedoch für ein späteres Werk der pythagoreischen Schule, dessen genaue Herkunft und Datierung unbekannt sind. In der Spätantike war es weit verbreitet, und neuplatonische Lehrer nutzten es für die sittliche Unterweisung. Der hier zitierte englische Text stammt aus Florence M. Firths Sammlung pythagoreischer Texte von 1904.",
+   "dates": "Datierung unsicher; vielleicht schon im 3. Jh. v. Chr. bekannt; heutige Form ab dem 5. Jh. n. Chr. bezeugt"
+  },
+  "poor-richard-improved-1748": {
+   "summary": "Benjamin Franklins Almanach für das Jahr 1748, erschienen unter dem Titel Poor Richard Improved im Namen seines erfundenen Verfassers Richard Saunders, genannt Poor Richard. Franklin gab den Almanach von 1732 bis 1758 jedes Jahr heraus und verband Kalender und Wettervorhersagen mit kurzen Sprüchen, oft älteren Sprichwörtern, die er sammelte oder umformte.",
+   "dates": "1748"
+  },
+  "archetypes-and-the-collective-unconscious": {
+   "summary": "Band 9, Teil I der Collected Works von C. G. Jung in der Übersetzung von R. F. C. Hull, der Jungs Aufsätze über die Archetypen und das kollektive Unbewusste versammelt. Er enthält The Psychology of the Child Archetype, zuerst 1940 auf Deutsch in Das göttliche Kind erschienen, einem schmalen Band, der auch einen Aufsatz des klassischen Philologen Karl Kerényi enthielt.",
+   "dates": "englische Ausgabe 1959; 2. Auflage 1968"
   }
  }
 }

@@ -6154,6 +6154,21 @@
       "source": "https://www.gutenberg.org/ebooks/340"
     },
     {
+      "concept": "generosity",
+      "rel": "similar",
+      "conf": 0.75,
+      "ver": "verified",
+      "text": "When you’re good to others, you are best to yourself.",
+      "thinker": "Benjamin Franklin (as Poor Richard)",
+      "voice": "benjamin-franklin",
+      "tradition": "enlightenment",
+      "era": "early-modern",
+      "work": "Poor Richard Improved, 1748; a saying printed under Poor Richard's name; checked on Founders Online (read via its Internet Archive copy)",
+      "source_id": "poor-richard-improved-1748",
+      "translation": "public domain",
+      "source": "https://founders.archives.gov/documents/Franklin/01-03-02-0103"
+    },
+    {
       "concept": "courage",
       "rel": "similar",
       "conf": 0.75,
@@ -7514,6 +7529,21 @@
       "source": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A29&version=KJV"
     },
     {
+      "concept": "take-care-of-yourself",
+      "rel": "similar",
+      "conf": 0.7,
+      "ver": "verified",
+      "text": "But above all things respect thyself.",
+      "thinker": "Pythagoras (attributed)",
+      "voice": "pythagoras",
+      "tradition": "greek-philosophy",
+      "era": "axial",
+      "work": "Golden Verses of Pythagoras, verse 12, in The Golden Verses of Pythagoras and Other Pythagorean Fragments, selected and arranged by Florence M. Firth (1904); a Pythagorean text traditionally attributed to Pythagoras",
+      "source_id": "golden-verses-of-pythagoras",
+      "translation": "public-domain translation (Firth collection, 1904)",
+      "source": "https://archive.sacred-texts.com/cla/gvp/gvp03.htm"
+    },
+    {
       "concept": "keep-it-simple",
       "rel": "partial",
       "conf": 0.5,
@@ -8504,6 +8534,20 @@
       "source_id": "pirkei-avot",
       "translation": "Sefaria / Mishnah Yomit by Dr. Joshua Kulp (CC BY)",
       "source": "https://www.sefaria.org/Pirkei_Avot.1.17"
+    },
+    {
+      "concept": "actions-over-words",
+      "rel": "similar",
+      "conf": 0.75,
+      "ver": "verified",
+      "text": "Children are educated by what the grownup is and not by what he says.",
+      "thinker": "Carl Jung",
+      "voice": "carl-jung",
+      "tradition": "modern-psychology",
+      "era": "modern",
+      "work": "The Psychology of the Child Archetype (1940), in Collected Works vol. 9, part I, The Archetypes and the Collective Unconscious, §293, tr. R. F. C. Hull; checked in the Internet Archive scan",
+      "source_id": "archetypes-and-the-collective-unconscious",
+      "source": "https://archive.org/details/c.-g.-jung-collected-works-volume-9i-the-archetypes-of-the-collective-unconscious"
     }
   ]
 }
