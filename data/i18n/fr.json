@@ -778,6 +778,14 @@
   "shimon-ben-gamliel": {
    "summary": "Shimon ben Gamliel, arrière-petit-fils de Hillel, fut un sage et un dirigeant du peuple juif peu avant la destruction du Second Temple. Les Pirkei Avot rapportent une sentence de Shimon, son fils, que l’on identifie traditionnellement à lui, et qui place l’action au-dessus de l’étude et des longs discours.",
    "dates": "v. 10 av. J.-C. – v. 70 apr. J.-C. (dates traditionnelles)"
+  },
+  "pythagoras": {
+   "summary": "Pythagore de Samos était un philosophe grec, fondateur du pythagorisme. Vers 530 av. J.-C., il s’installa à Crotone, dans le sud de l’Italie, et y fonda une école dont les membres partageaient une vie disciplinée et communautaire. Aucun de ses écrits ne nous est parvenu, et l’essentiel de ce que l’on raconte de lui vient de récits écrits des siècles après sa mort.",
+   "dates": "v. 570–v. 495 av. J.-C."
+  },
+  "carl-jung": {
+   "summary": "Carl Gustav Jung était un psychiatre et psychologue suisse, fondateur de la psychologie analytique. Il est surtout connu pour ses notions d’archétypes et d’inconscient collectif. Ses écrits paraissent en anglais dans les Collected Works, traduites par R. F. C. Hull.",
+   "dates": "1875–1961"
   }
  },
  "sources": {
@@ -1317,6 +1325,18 @@
   "majjhima-nikaya": {
    "summary": "Le deuxième des cinq recueils de discours du canon pali, comprenant 152 discours de longueur moyenne attribués au Bouddha et à ses principaux disciples. Il contient le Bhaddāli Sutta (MN 65), dans lequel le Bouddha recommande de ne prendre qu’un repas par jour.",
    "dates": "tradition orale dès le 5e siècle av. J.-C. env. ; mise par écrit v. 1er siècle av. J.-C."
+  },
+  "golden-verses-of-pythagoras": {
+   "summary": "Un court poème de 71 vers de conseils moraux, traditionnellement attribué à Pythagore, mais que les spécialistes tiennent pour une œuvre plus tardive de l’école pythagoricienne, d’origine et de date inconnues. Il fut très lu dans l’Antiquité tardive, où les maîtres néoplatoniciens s’en servaient pour l’enseignement moral. L’anglais cité ici provient du recueil de textes pythagoriciens publié par Florence M. Firth en 1904.",
+   "dates": "date incertaine ; peut-être connus dès le IIIe siècle av. J.-C. ; forme actuelle attestée à partir du Ve siècle apr. J.-C."
+  },
+  "poor-richard-improved-1748": {
+   "summary": "L’almanach de Benjamin Franklin pour l’année 1748, publié sous le titre Poor Richard Improved au nom de son auteur fictif, Richard Saunders, dit le Pauvre Richard. Franklin publia l’almanach chaque année de 1732 à 1758, mêlant calendriers et prévisions météorologiques à de courtes sentences, dont beaucoup sont des proverbes anciens qu’il recueillit ou remania.",
+   "dates": "1748"
+  },
+  "archetypes-and-the-collective-unconscious": {
+   "summary": "Volume 9, partie I, des Collected Works de C. G. Jung, traduit par R. F. C. Hull, qui réunit les essais de Jung sur les archétypes et l’inconscient collectif. Il comprend The Psychology of the Child Archetype, paru d’abord en allemand en 1940 dans Das göttliche Kind, un petit volume qui contenait aussi un essai du philologue classique Karl Kerényi.",
+   "dates": "édition anglaise 1959 ; 2e édition 1968"
   }
  }
 }

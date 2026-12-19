@@ -1299,5 +1299,31 @@
       "https://en.wikipedia.org/wiki/Shimon_ben_Gamliel",
       "https://www.sefaria.org/Pirkei_Avot.1.17"
     ]
+  },
+  "pythagoras": {
+    "name": "Pythagoras",
+    "kind": "person",
+    "dates": "c. 570–c. 495 BCE",
+    "tradition": "greek-philosophy",
+    "period": "axial",
+    "summary": "Pythagoras of Samos was a Greek philosopher and the founder of Pythagoreanism. Around 530 BCE he settled in Croton in southern Italy and founded a school whose members shared a disciplined, communal way of life. No writings of his survive, and most of what is told about him comes from accounts written centuries after his death.",
+    "confidence": "thin",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Pythagoras",
+      "https://plato.stanford.edu/entries/pythagoras/"
+    ]
+  },
+  "carl-jung": {
+    "name": "Carl Gustav Jung",
+    "kind": "person",
+    "dates": "1875–1961",
+    "tradition": "modern-psychology",
+    "period": "modern",
+    "summary": "Carl Gustav Jung was a Swiss psychiatrist and psychologist who founded analytical psychology. He is best known for his ideas of archetypes and the collective unconscious. His writings appear in English in the Collected Works, translated by R. F. C. Hull.",
+    "confidence": "solid",
+    "refs": [
+      "https://en.wikipedia.org/wiki/Carl_Jung",
+      "https://en.wikipedia.org/wiki/The_Collected_Works_of_C._G._Jung"
+    ]
   }
 }

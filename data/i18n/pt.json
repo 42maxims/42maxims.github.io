@@ -778,6 +778,14 @@
   "shimon-ben-gamliel": {
    "summary": "Shimon ben Gamliel, bisneto de Hillel, foi um sábio e líder do povo judeu pouco antes da destruição do Segundo Templo. O Pirkei Avot registra um dito de Shimon, seu filho, convencionalmente identificado com ele, que valoriza a ação acima do estudo e das muitas palavras.",
    "dates": "c. 10 a.C. – c. 70 d.C. (datas tradicionais)"
+  },
+  "pythagoras": {
+   "summary": "Pitágoras de Samos foi um filósofo grego e o fundador do pitagorismo. Por volta de 530 a.C. estabeleceu-se em Crotona, no sul da Itália, e fundou uma escola cujos membros compartilhavam uma vida disciplinada e comunitária. Nenhum escrito seu sobreviveu, e quase tudo o que se conta sobre ele vem de relatos escritos séculos depois de sua morte.",
+   "dates": "c. 570–c. 495 a.C."
+  },
+  "carl-jung": {
+   "summary": "Carl Gustav Jung foi um psiquiatra e psicólogo suíço, fundador da psicologia analítica. É mais conhecido por suas ideias de arquétipos e de inconsciente coletivo. Seus escritos foram publicados em inglês nas Collected Works, traduzidas por R. F. C. Hull.",
+   "dates": "1875–1961"
   }
  },
  "sources": {
@@ -1317,6 +1325,18 @@
   "majjhima-nikaya": {
    "summary": "A segunda das cinco coleções de discursos do Cânone Páli, com 152 discursos de extensão média atribuídos ao Buda e a seus principais discípulos. Inclui o Bhaddāli Sutta (MN 65), no qual o Buda recomenda comer uma vez por dia.",
    "dates": "tradição oral desde c. século 5 a.C.; posta por escrito c. século 1 a.C."
+  },
+  "golden-verses-of-pythagoras": {
+   "summary": "Um breve poema de 71 versos de conselhos morais, tradicionalmente atribuído a Pitágoras, embora os estudiosos o considerem uma obra posterior da escola pitagórica, de origem e data incertas. Foi muito lido na Antiguidade tardia, quando mestres neoplatônicos o usavam no ensino moral. O texto em inglês citado aqui vem da coletânea de textos pitagóricos publicada por Florence M. Firth em 1904.",
+   "dates": "data incerta; talvez já conhecidos no século 3 a.C.; forma atual atestada a partir do século 5 d.C."
+  },
+  "poor-richard-improved-1748": {
+   "summary": "Almanaque de Benjamin Franklin para o ano de 1748, publicado com o título Poor Richard Improved em nome de seu autor inventado, Richard Saunders, o Pobre Ricardo. Franklin publicou o almanaque todos os anos de 1732 a 1758, combinando calendários e previsões do tempo com ditos curtos, muitos deles provérbios antigos que ele reuniu ou reformulou.",
+   "dates": "1748"
+  },
+  "archetypes-and-the-collective-unconscious": {
+   "summary": "Volume 9, parte I, das Collected Works de C. G. Jung, traduzido por R. F. C. Hull, que reúne os ensaios de Jung sobre os arquétipos e o inconsciente coletivo. Inclui The Psychology of the Child Archetype, publicado pela primeira vez em alemão em 1940 em Das göttliche Kind, um pequeno volume que trazia também um ensaio do filólogo clássico Karl Kerényi.",
+   "dates": "edição inglesa 1959; 2ª edição 1968"
   }
  }
 }
