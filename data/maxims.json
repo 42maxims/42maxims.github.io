@@ -6649,6 +6649,21 @@
       "source": "https://en.wikisource.org/wiki/Nihongi/Book_XXII"
     },
     {
+      "concept": "master-your-anger",
+      "rel": "similar",
+      "conf": 0.8,
+      "ver": "verified",
+      "text": "He who fights with most good will / To rage makes no resort.",
+      "thinker": "Laozi",
+      "voice": "laozi",
+      "tradition": "taoism",
+      "era": "axial",
+      "work": "Tao Te Ching, ch. 68, tr. James Legge (Legge's verse rendering); verse line break shown as /",
+      "source_id": "tao-te-ching",
+      "translation": "public-domain translation (Legge)",
+      "source": "https://www.gutenberg.org/ebooks/216"
+    },
+    {
       "concept": "be-a-peacemaker",
       "rel": "similar",
       "conf": 0.7,
