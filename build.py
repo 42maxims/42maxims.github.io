@@ -408,7 +408,7 @@ def page(title, body, depth, path=None, desc=None, kind="website", noindex=False
 <main>{body}</main>
 <footer>Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Quotes remain the property of their authors and translators.
 Found an error? <a href="https://github.com/42maxims/42maxims.github.io">Open an issue or pull request</a>.
-<a href="{up}anywhere/">Use 42 Maxims anywhere</a> · <a href="{up}feed.xml">RSS</a> · <a href="https://github.com/42maxims/maxims-for-ai">For AI builders</a>.</footer>{analytics_snippet()}</body></html>"""
+<a href="{up}anywhere/">Use 42 Maxims anywhere</a> · <a href="{up}feed.xml">RSS</a> · <a href="https://x.com/42maxims" rel="me">X (@42maxims)</a> · <a href="https://github.com/42maxims/maxims-for-ai">For AI builders</a>.</footer>{analytics_snippet()}</body></html>"""
 
 
 def write(rel, txt):

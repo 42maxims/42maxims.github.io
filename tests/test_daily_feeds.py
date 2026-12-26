@@ -117,6 +117,15 @@ class WidgetTests(unittest.TestCase):
             self.assertIn('anywhere/">Use 42 Maxims anywhere</a>', rd(p), p)
             self.assertIn('feed.xml">RSS</a>', rd(p), p)
 
+    def test_footer_links_the_x_profile_in_every_language(self):
+        link = '<a href="https://x.com/42maxims" rel="me">X (@42maxims)</a>'
+        pages = ["index.html", "about/index.html", "maxims/mastery/index.html", "404.html"]
+        pages += [f"{l}/{p}" for l in ("es", "fr", "de", "pt", "ru", "zh", "ja", "hi", "ar") for p in ("index.html", "maxims/mastery/index.html")]
+        for p in pages:
+            foot = re.search(r"<footer>(.*?)</footer>", rd(p), re.S).group(1)
+            self.assertEqual(foot.count(link), 1, p)
+            self.assertLess(foot.index('feed.xml">RSS</a>'), foot.index(link), p)
+
 
 NODE = subprocess.run(["node", "--version"], capture_output=True).returncode == 0 if os.environ.get("PATH") else False
 
