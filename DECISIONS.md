@@ -449,3 +449,7 @@ Upgrade rule applied: a quote becomes `verified` only when its exact wording was
 - **Neutral book title:** the Mark Manson book is described as having a deliberately provocative title in es, fr, pt and de (as the earlier Spanish story already did) rather than printing a vulgar title.
 - **Guard:** `tests/test_nav_i18n.py` fails if a translated page links its nav, brand or footer outside its language, if any page's language menu target is missing or is not the same page, if hreflang is incomplete, or if a menu page is missing in a language. `validate.py` requires every voice and source to be translated in every language.
 - **Still English on translated pages:** video clips and Go deeper links (as on maxim pages). No quotes, scores or `scoring.py` changed.
+
+## 2026-12-26: X profile link in the footer (branch `add-x-footer-link`)
+
+- **Footer link to X:** every page's footer link row now links the project's X profile, `<a href="https://x.com/42maxims" rel="me">X (@42maxims)</a>`, placed after RSS: English pages read "Use 42 Maxims anywhere · RSS · X (@42maxims) · For AI builders", and the nine translated languages (footer strings in `data/i18n/ui.json`) read their "anywhere" link · RSS · X (@42maxims). The label is the same in every language, as RSS is. On Arabic (RTL) pages the plain link renders "X (@42maxims)" correctly without a direction mark, matching how RSS is written there. Guard: `tests/test_daily_feeds.py` checks the link on English and translated pages. No quotes, scores or `scoring.py` changed.
