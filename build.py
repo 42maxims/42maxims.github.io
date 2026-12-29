@@ -126,7 +126,15 @@ main h2.entry-title{margin:2rem 0 .75rem;font-size:1.25rem}.entry-title a{color:
 .books p{margin:0}.book cite{font-style:italic;font-size:1.05rem}.book a{text-decoration:none}.book a:hover{text-decoration:underline}
 .book-where{font-size:.9rem;color:var(--muted)}.books .why{margin:.3rem 0 .4rem}.books .meta a{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .books .meta a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.deeper .label{margin-top:1.25rem}.deeper .links{font-size:.9rem}
-footer{margin-top:4rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+footer{margin-top:3rem;padding-top:.75rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);line-height:1.4}
+.footer-row{display:block}
+.footer-row a,.footer-row .footer-social{white-space:nowrap}
+.footer-row+.footer-row{margin-top:.25rem}
+.footer-social{display:inline-flex;align-items:center;gap:.15rem;vertical-align:middle}
+footer .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:28px;border-radius:4px;text-decoration:none}
+footer .footer-social a:hover,footer .footer-social a:focus-visible{background:var(--chip)}
+footer .footer-social a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.footer-social svg{display:block}
 .tr-note{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.78rem;color:var(--muted);margin:0 0 1.25rem}
 .qlang{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.72rem;color:var(--muted);margin:.15rem 0 .2rem;letter-spacing:.02em}
 .pd{margin:.35rem 0 .25rem;font-size:1rem;line-height:1.6}.pd-src{font-size:.8rem;color:var(--muted)}.seed .pd{font-size:1.1rem}
@@ -406,9 +414,7 @@ def page(title, body, depth, path=None, desc=None, kind="website", noindex=False
 <link rel="stylesheet" href="{up}style.css"></head><body>
 <header><p class="brand"><a href="{up}">42 Maxims</a></p>{navh}{langs}</header>
 <main>{body}</main>
-<footer>Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Quotes remain the property of their authors and translators.
-Found an error? <a href="https://github.com/42maxims/42maxims.github.io">Open an issue or pull request</a>.
-<a href="{up}anywhere/">Use 42 Maxims anywhere</a> · <a href="{up}feed.xml">RSS</a> · <a href="https://x.com/42maxims" rel="me">X (@42maxims)</a> · <a href="https://github.com/42maxims/maxims-for-ai">For AI builders</a>.</footer>{analytics_snippet()}</body></html>"""
+<footer><div class="footer-row"><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <span>Quotes belong to their authors and translators</span>. <a href="https://github.com/42maxims/42maxims.github.io">Report an error</a></div><div class="footer-row"><a href="{up}anywhere/">Use anywhere</a>&nbsp;· <a href="{up}feed.xml">RSS</a>&nbsp;· <a href="https://github.com/42maxims/maxims-for-ai">For AI builders</a> {i18n.social_links()}</div></footer>{analytics_snippet()}</body></html>"""
 
 
 def write(rel, txt):

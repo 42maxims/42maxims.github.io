@@ -460,3 +460,7 @@ Upgrade rule applied: a quote becomes `verified` only when its exact wording was
 - **Hadith source:** Sunan Ibn Majah 77 (graded sahih by Darussalam on sunnah.com, narrated by Zayd ibn Thabit) was chosen over al-Nawawi's Forty Hadith no. 19 because Nawawi's additional narration containing the "won't pass you by" line is ungraded on sunnah.com.
 - **Left out:** the *Huainanzi* story of the old man who lost his horse was left out for lack of a verified public-domain English translation; Tao Te Ching ch. 58 was used instead. Optional extras (Psalm 30:5, Ecclesiastes 3:11, and a cross-link of Marcus Aurelius IV.23) were not added.
 - **Video exemption:** `trust-the-timing` is listed in `NO_VIDEO` in `tests/test_refs.py` pending a video. No scoring rules or `scoring.py` changed.
+
+## 2026-12-29: Compact footer with X and YouTube icons (branch `footer-social-icons`)
+
+- **Footer:** shortened the wording in all ten languages and arranged the remaining text and links in two wrapping groups. The licence and quote-rights notice, GitHub, anywhere and RSS links remain in every language, as does the English "For AI builders" link. X and the new YouTube channel link use shared inline SVG icons with accessible labels; no external icon assets were added.
