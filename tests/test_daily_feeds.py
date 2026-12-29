@@ -114,17 +114,63 @@ class WidgetTests(unittest.TestCase):
             self.assertIn(s, h)
         self.assertIn("https://42maxims.com/anywhere/", rd("sitemap.xml"))
         for p in ("index.html", "about/index.html", "maxims/mastery/index.html", "voices/seneca/index.html"):
-            self.assertIn('anywhere/">Use 42 Maxims anywhere</a>', rd(p), p)
+            self.assertIn('anywhere/">Use anywhere</a>', rd(p), p)
             self.assertIn('feed.xml">RSS</a>', rd(p), p)
 
-    def test_footer_links_the_x_profile_in_every_language(self):
-        link = '<a href="https://x.com/42maxims" rel="me">X (@42maxims)</a>'
+    def test_footer_links_the_social_profiles_in_every_language(self):
+        from html.parser import HTMLParser
+
+        class FooterParser(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.links = []
+                self.in_title = False
+
+            def handle_starttag(self, tag, attrs):
+                attrs = dict(attrs)
+                if tag == "a":
+                    self.links.append({"attrs": attrs, "svg": []})
+                elif tag == "svg" and self.links:
+                    self.links[-1]["svg"].append(attrs)
+                elif tag == "title" and self.links:
+                    self.in_title = True
+                    self.links[-1]["svg_title"] = ""
+
+            def handle_endtag(self, tag):
+                if tag == "title":
+                    self.in_title = False
+
+            def handle_data(self, data):
+                if self.in_title:
+                    self.links[-1]["svg_title"] += data
+
         pages = ["index.html", "about/index.html", "maxims/mastery/index.html", "404.html"]
         pages += [f"{l}/{p}" for l in ("es", "fr", "de", "pt", "ru", "zh", "ja", "hi", "ar") for p in ("index.html", "maxims/mastery/index.html")]
         for p in pages:
-            foot = re.search(r"<footer>(.*?)</footer>", rd(p), re.S).group(1)
-            self.assertEqual(foot.count(link), 1, p)
-            self.assertLess(foot.index('feed.xml">RSS</a>'), foot.index(link), p)
+            with self.subTest(page=p):
+                foot = re.search(r"<footer>(.*?)</footer>", rd(p), re.S).group(1)
+                parser = FooterParser()
+                parser.feed(foot)
+                hrefs = [link["attrs"].get("href", "") for link in parser.links]
+                for url, label in (("https://x.com/42maxims", "X (@42maxims)"),
+                                   ("https://www.youtube.com/@42maxims", "YouTube (@42maxims)")):
+                    matches = [link for link in parser.links if link["attrs"].get("href") == url]
+                    self.assertEqual(len(matches), 1, (p, url))
+                    link = matches[0]
+                    self.assertEqual(link["attrs"].get("rel"), "me")
+                    self.assertEqual(link["attrs"].get("aria-label"), label)
+                    self.assertEqual(link["attrs"].get("title"), label)
+                    self.assertEqual(len(link["svg"]), 1)
+                    self.assertEqual(link["svg"][0].get("aria-label"), label)
+                    self.assertNotIn("<title>", foot)  # Keep document title parsing unambiguous.
+                self.assertLess(foot.index('feed.xml">RSS</a>'), foot.index("https://x.com/42maxims"))
+                self.assertLess(foot.index("https://x.com/42maxims"), foot.index("https://www.youtube.com/@42maxims"))
+                for url in ("https://creativecommons.org/licenses/by-sa/4.0/", "https://github.com/42maxims/42maxims.github.io"):
+                    self.assertEqual(hrefs.count(url), 1, (p, url))
+                self.assertEqual(sum(h.endswith("anywhere/") for h in hrefs), 1)
+                self.assertEqual(sum(h.endswith("feed.xml") for h in hrefs), 1)
+                self.assertNotRegex(foot, r"\{(?:license|repo|anywhere|rss|social)\}")
+                self.assertNotRegex(foot, r"<(?:script|img|iframe|use)\b")
 
 
 NODE = subprocess.run(["node", "--version"], capture_output=True).returncode == 0 if os.environ.get("PATH") else False
