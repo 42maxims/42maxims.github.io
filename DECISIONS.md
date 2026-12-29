@@ -464,3 +464,7 @@ Upgrade rule applied: a quote becomes `verified` only when its exact wording was
 ## 2026-12-29: Compact footer with X and YouTube icons (branch `footer-social-icons`)
 
 - **Footer:** shortened the wording in all ten languages and arranged the remaining text and links in two wrapping groups. The licence and quote-rights notice, GitHub, anywhere and RSS links remain in every language, as does the English "For AI builders" link. X and the new YouTube channel link use shared inline SVG icons with accessible labels; no external icon assets were added.
+
+## 2026-12-29: Installable Progressive Web App
+
+- **Installable app:** a web app manifest, app icons and favicons, and home-screen metadata in all ten languages let readers install 42 Maxims on Android and iOS. A first-party service worker fetches HTML from the network first and uses saved pages offline; static assets are cache-first. Each build versions the caches by content. No new dependencies or third-party scripts.
