@@ -1,5 +1,5 @@
 {
- "_about": "Public-domain Bible translations shown beside the verified KJV text on translated pages: Reina-Valera 1909 (es), Louis Segond 1910 (fr) and the Chinese Union Version 1919 in simplified characters (zh). Whole verses as published, fetched from Bible Gateway by scripts/fetch_bible_pd.py; es and fr cross-checked against getbible.net. Keyed by the KJV reference at the start of a quote's work field. Never edit by hand.",
+ "_about": "Public-domain Bible translations shown beside the verified KJV text on translated pages (es: Reina-Valera 1909; fr: Louis Segond 1910; zh: 和合本 1919（简体）). Whole verses as published, fetched by scripts/fetch_bible_pd.py with each URL recorded and cross-checked against getbible.net where it has the same edition; Arabic, German and Russian by scripts/fetch_bible_ebible.py from eBible.org. Keyed by the KJV reference at the start of a quote's work field. Never edit by hand.",
  "verses": {
   "1 Corinthians 15:33": {
    "es": {
@@ -443,12 +443,6 @@
     "ref": "التثنية 16:20",
     "version": "ترجمة فاندايك (1865)",
     "url": "https://ebible.org/arb-vd/DEU16.htm"
-   },
-   "de": {
-    "text": "Was recht ist, dem sollst du nachjagen, auf daß du leben und einehmen mögest das Land, das dir der HERR, dein Gott, geben wird.",
-    "ref": "5. Mose 16:20",
-    "version": "Lutherbibel 1912",
-    "url": "https://ebible.org/deu1912/DEU16.htm"
    },
    "ru": {
     "text": "правды, правды ищи, дабы ты был жив и овладел землею, которую Господь, Бог твой, дает тебе.",
@@ -900,12 +894,6 @@
     "version": "ترجمة فاندايك (1865)",
     "url": "https://ebible.org/arb-vd/EXO20.htm"
    },
-   "de": {
-    "text": "Du sollst deinen Vater und deine Mutter ehren, auf daß du lange lebest in dem Lande, daß dir der HERR, dein Gott, gibt.",
-    "ref": "2. Mose 20:12",
-    "version": "Lutherbibel 1912",
-    "url": "https://ebible.org/deu1912/EXO20.htm"
-   },
    "ru": {
     "text": "Почитай отца твоего и мать твою, чтобы тебе было хорошо и чтобы продлились дни твои на земле, которую Господь, Бог твой, дает тебе.",
     "ref": "Исход 20:12",
@@ -937,12 +925,6 @@
     "ref": "الخروج 20:9-10",
     "version": "ترجمة فاندايك (1865)",
     "url": "https://ebible.org/arb-vd/EXO20.htm"
-   },
-   "de": {
-    "text": "Sechs Tage sollst du arbeiten und alle dein Dinge beschicken; aber am siebenten Tage ist der Sabbat des HERRN, deines Gottes; da sollst du kein Werk tun noch dein Sohn noch deine Tochter noch dein Knecht noch deine Magd noch dein Vieh noch dein Fremdling, der in deinen Toren ist.",
-    "ref": "2. Mose 20:9-10",
-    "version": "Lutherbibel 1912",
-    "url": "https://ebible.org/deu1912/EXO20.htm"
    },
    "ru": {
     "text": "шесть дней работай и делай в них всякие дела твои, а день седьмой - суббота Господу, Богу твоему: не делай в оный никакого дела ни ты, ни сын твой, ни дочь твоя, ни раб твой, ни рабыня твоя, ни вол твой, ни осел твой, ни всякий скот твой, ни пришлец, который в жилищах твоих;",
@@ -1101,6 +1083,44 @@
     "ref": "Бытие 2:15",
     "version": "Синодальный перевод (1876)",
     "url": "https://ebible.org/russyn/GEN02.htm"
+   }
+  },
+  "Genesis 50:20": {
+   "es": {
+    "text": "Vosotros pensasteis mal sobre mí, mas Dios lo encaminó á bien, para hacer lo que vemos hoy, para mantener en vida á mucho pueblo.",
+    "ref": "Génesis 50:20",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A20&version=RVA"
+   },
+   "fr": {
+    "text": "Vous aviez médité de me faire du mal: Dieu l'a changé en bien, pour accomplir ce qui arrive aujourd'hui, pour sauver la vie à un peuple nombreux.",
+    "ref": "Genèse 50:20",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A20&version=LSG"
+   },
+   "zh": {
+    "text": "从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命，成就今日的光景。",
+    "ref": "创世记50:20",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A20&version=CUVS"
+   },
+   "ar": {
+    "text": "أَنْتُمْ قَصَدْتُمْ لِي شَرًّا، أَمَّا ٱللهُ فَقَصَدَ بِهِ خَيْرًا، لِكَيْ يَفْعَلَ كَمَا ٱلْيَوْمَ، لِيُحْيِيَ شَعْبًا كَثِيرًا.",
+    "ref": "التكوين 50:20",
+    "version": "ترجمة فاندايك (1865)",
+    "url": "https://ebible.org/arb-vd/GEN50.htm"
+   },
+   "de": {
+    "text": "Ihr gedachtet's böse mit mir zu machen; aber Gott gedachte es gut zu machen, daß er täte, wie es jetzt am Tage ist, zu erhalten viel Volks.",
+    "ref": "1. Mose 50:20",
+    "version": "Lutherbibel 1912",
+    "url": "https://ebible.org/deu1912/GEN50.htm"
+   },
+   "ru": {
+    "text": "вот, вы умышляли против меня зло; но Бог обратил это в добро, чтобы сделать то, что теперь есть: сохранить жизнь великому числу людей;",
+    "ref": "Бытие 50:20",
+    "version": "Синодальный перевод (1876)",
+    "url": "https://ebible.org/russyn/GEN50.htm"
    }
   },
   "Hebrews 13:2": {
@@ -4379,6 +4399,44 @@
     "ref": "К Римлянам 5:3-4",
     "version": "Синодальный перевод (1876)",
     "url": "https://ebible.org/russyn/ROM05.htm"
+   }
+  },
+  "Romans 8:28": {
+   "es": {
+    "text": "Y sabemos que á los que á Dios aman, todas las cosas les ayudan á bien, es á saber, á los que conforme al propósito son llamados.",
+    "ref": "Romanos 8:28",
+    "version": "Reina-Valera 1909",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+8%3A28&version=RVA"
+   },
+   "fr": {
+    "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+    "ref": "Romains 8:28",
+    "version": "Louis Segond 1910",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+8%3A28&version=LSG"
+   },
+   "zh": {
+    "text": "我们晓得万事都互相效力，叫爱神的人得益处，就是按他旨意被召的人。",
+    "ref": "罗马书8:28",
+    "version": "和合本 1919（简体）",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+8%3A28&version=CUVS"
+   },
+   "ar": {
+    "text": "وَنَحْنُ نَعْلَمُ أَنَّ كُلَّ ٱلْأَشْيَاءِ تَعْمَلُ مَعًا لِلْخَيْرِ لِلَّذِينَ يُحِبُّونَ ٱللهَ، ٱلَّذِينَ هُمْ مَدْعُوُّونَ حَسَبَ قَصْدِهِ.",
+    "ref": "رومية 8:28",
+    "version": "ترجمة فاندايك (1865)",
+    "url": "https://ebible.org/arb-vd/ROM08.htm"
+   },
+   "de": {
+    "text": "Wir wissen aber, daß denen, die Gott lieben, alle Dinge zum Besten dienen, denen, die nach dem Vorsatz berufen sind.",
+    "ref": "Römer 8:28",
+    "version": "Lutherbibel 1912",
+    "url": "https://ebible.org/deu1912/ROM08.htm"
+   },
+   "ru": {
+    "text": "Притом знаем, что любящим Бога, призванным по Его изволению, все содействует ко благу.",
+    "ref": "К Римлянам 8:28",
+    "version": "Синодальный перевод (1876)",
+    "url": "https://ebible.org/russyn/ROM08.htm"
    }
   },
   "Zechariah 4:10": {

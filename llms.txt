@@ -61,11 +61,11 @@ When citing, link the maxim page and quote the wording exactly as shown there, w
 - [Seek peace, and pursue it.](https://42maxims.com/maxims/be-a-peacemaker/): 6 traditions, 7 quotes
 - [Craving is the root of suffering.](https://42maxims.com/maxims/desire-is-the-root-of-suffering/): 5 traditions, 7 quotes
 - [Keep your promises; let your yes mean yes.](https://42maxims.com/maxims/keep-your-word/): 5 traditions, 5 quotes
+- [Trust the timing: what is for you will not pass you by.](https://42maxims.com/maxims/trust-the-timing/): 5 traditions, 7 quotes
 - [Seek the middle way; avoid extremes.](https://42maxims.com/maxims/moderation/): 5 traditions, 6 quotes
 - [Listen more than you speak.](https://42maxims.com/maxims/listen-first/): 4 traditions, 5 quotes
 - [Find meaning in the struggle itself.](https://42maxims.com/maxims/embrace-the-struggle/): 5 traditions, 6 quotes
 - [Keep learning, all your life.](https://42maxims.com/maxims/keep-learning/): 4 traditions, 6 quotes
-- [Great things begin with small steps.](https://42maxims.com/maxims/small-beginnings/): 4 traditions, 5 quotes
 
 ## Themes
 
@@ -82,6 +82,7 @@ When citing, link the maxim page and quote the wording exactly as shown there, w
 
 ## Optional
 
+- [Great things begin with small steps.](https://42maxims.com/maxims/small-beginnings/): 4 traditions, 5 quotes (Emerging)
 - [Do what is just, even when it costs you.](https://42maxims.com/maxims/justice/): 4 traditions, 6 quotes (Emerging)
 - [There is a time for everything; give your days a rhythm.](https://42maxims.com/maxims/a-time-for-everything/): 4 traditions, 5 quotes (Emerging)
 - [Don't live in debt.](https://42maxims.com/maxims/avoid-debt/): 5 traditions, 5 quotes (Emerging)
