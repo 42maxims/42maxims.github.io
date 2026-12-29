@@ -20,6 +20,8 @@ _Owner: the maintainers (from 14 Oct 2026). Update after every PR._
 - **Ten languages (15 Dec 2026, PRs #51–#54):** every Spanish, French and Chinese string reviewed with Claude Code (253 fixes); German, Portuguese (Brazil), Russian, Japanese, Hindi and Arabic (right to left) added at `/de/`, `/pt/`, `/ru/`, `/ja/`, `/hi/`, `/ar/` with interface, maxims, summaries and all 58 stories, each given a second Claude review; dropdown with 10 languages, self-hosted font subsets, Bible verses also in Van Dyck, Luther 1912 and the Synodal (SPEC §3.5). Closes [#6](https://github.com/42maxims/42maxims.github.io/issues/6).
 - **Menu pages in every language (15 Dec 2026):** Voices and Sources, with every voice and source page, now exist in all ten languages, so every nav item and the language menu stay in the chosen language (before, Voices and Sources linked to English and their language menu led to the home page). New test `tests/test_nav_i18n.py` checks every nav, footer and language-menu link on every page.
 
+- **Installable app (29 Dec 2026):** Progressive Web App for Android and iOS, with app icons and offline reading of saved pages.
+
 ## Next (GitHub issues)
 - [#1](https://github.com/42maxims/42maxims.github.io/issues/1) YouTube clip embeds (start/end, no timeline)
 - [#2](https://github.com/42maxims/42maxims.github.io/issues/2) Sort options for The 42 and Emerging (deferred by the owner, 15 Oct 2026)
